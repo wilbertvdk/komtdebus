@@ -168,6 +168,9 @@ details.meer[open] summary { padding-bottom: 10px; }
 table.prov th:nth-child(2), table.prov td:nth-child(2) { text-align: right; }
 table.prov th, table.prov td { padding: 8px 4px; }
 table.prov td.telaat { color: var(--c-telaat); font-weight: 600; }
+table.alle th:nth-child(n+2), table.alle td:nth-child(n+2) { text-align: right; white-space: nowrap; }
+table.alle td .label { margin-left: 6px; }
+a.meld { font-size: 0.85rem; white-space: nowrap; }
 .dag-details { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 2px 16px; margin: 0 0 10px; }
 footer { margin-top: 40px; border-top: 1px solid var(--border); padding-top: 16px; font-size: 0.9rem; color: var(--muted); }
 
@@ -256,7 +259,7 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
 </header>
 
 <nav class="snel" aria-label="Op deze pagina"><div class="binnen">
-  <a href="#provincie">Vandaag</a><a href="#lijnen">Vier lijnen</a><a href="#melden">Melden</a><a href="#meer">Meer weten</a>
+  <a href="#provincie">Vandaag</a><a href="#lijnen">Vier lijnen</a><a href="#alle-lijnen" id="nav-alle" hidden>Alle lijnen</a><a href="#melden">Melden</a><a href="#meer">Meer weten</a>
 </div></nav>
 
 <main class="binnen">
@@ -272,6 +275,12 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
   <h2 id="h-lijnen">Lijn 272, 302, 315 en 376</h2>
   <p class="muted sub" id="lijnen-periode">Deze vier lijnen volgen we rit voor rit.</p>
   <div id="lijnen-box" class="lijn-grid"><p class="muted">Gegevens laden…</p></div>
+</section>
+
+<section id="alle-lijnen" aria-labelledby="h-alle" hidden>
+  <h2 id="h-alle">Alle U-OV-buslijnen</h2>
+  <p class="muted sub" id="alle-periode"></p>
+  <div id="alle-box"></div>
 </section>
 
 <section id="haltes" aria-labelledby="h-haltes" hidden>
@@ -1080,6 +1089,60 @@ function renderProvincie(data) {
   }
 }
 
+// Alle U-OV-buslijnen (data.uov, sinds 1 december 2026): per concessie een regel, daaronder de lijnen, slechtste eerst.
+const ALLE_ZICHTBAAR = 15;
+function alleRij(r, norm) {
+  const uitval = r.aantal["uitval, op tijd"] + r.aantal["uitval, te laat"];
+  const m = r.meldnorm;
+  return el("tr", null, [
+    el("td", null, [el("strong", { text: r.lijn + " " }), el("span", { cls: "muted", text: r.naam + " · " + (r.concessie === "Binnen" ? "Transdev" : "Keolis") }),
+      r.weinig_ritten ? el("span", { cls: "label", text: "weinig ritten" }) : null].filter(Boolean)),
+    el("td", { text: aantal(r.gemeten) }),
+    el("td", { text: aantal(uitval) + (uitval ? " (" + procent(100 * uitval / r.gemeten) + ")" : "") }),
+    el("td", { cls: r.aantal["uitval, te laat"] ? "telaat" : "", text: aantal(r.aantal["uitval, te laat"]) }),
+    el("td", { cls: m && m.percentage_op_tijd < norm ? "telaat" : "", text: m ? procent(m.percentage_op_tijd) : "–" }),
+  ]);
+}
+function alleTabel(lijnen, norm) {
+  const body = el("tbody");
+  lijnen.forEach(function (r) { body.appendChild(alleRij(r, norm)); });
+  return el("div", { cls: "scroll", attrs: { style: "border:0;background:transparent" } }, [el("table", { cls: "prov alle" }, [
+    el("thead", null, [el("tr", null, [
+      el("th", { text: "Lijn", attrs: { scope: "col" } }), el("th", { text: "Ritten", attrs: { scope: "col" } }),
+      el("th", { text: "Uitval", attrs: { scope: "col" } }), el("th", { text: "Te laat gemeld", attrs: { scope: "col" } }),
+      el("th", { text: "Haltes op tijd gemeld", attrs: { scope: "col" } })])]),
+    body])]);
+}
+function renderAlleLijnen(data) {
+  const u = data && data.uov;
+  const sectie = document.getElementById("alle-lijnen");
+  if (!u || !u.lijnen || !u.lijnen.length) { sectie.hidden = true; return; }
+  sectie.hidden = false;
+  document.getElementById("nav-alle").hidden = false;
+  const mp = u.meetperiode || {};
+  document.getElementById("alle-periode").textContent = "Sinds " + datumTekst(u.sinds) + " meten we alle buslijnen van U-OV" +
+    (mp.van ? " (" + periodeKort(mp.van, mp.tot) + ")" : "") + ". De tram telt niet mee." +
+    (stakingsdagenTekst(data) ? " Stakingsdagen tellen niet mee." : "");
+  const box = document.getElementById("alle-box");
+  leeg(box);
+  Object.keys(u.concessies).forEach(function (k) {
+    const c = u.concessies[k];
+    const uitval = c["uitval, op tijd"] + c["uitval, te laat"];
+    box.appendChild(el("p", null, [el("strong", { text: c.naam + ": " }), el("span", { text:
+      aantal(c.gemeten) + " ritten op " + c.lijnen + " lijnen, " + aantal(uitval) + " vervallen (" + procent(c.gemeten ? 100 * uitval / c.gemeten : null) + "). " +
+      (c.percentage_op_tijd == null ? "" : procent(c.percentage_op_tijd) + " van de haltes van vervallen ritten stond op tijd in de data (norm " + u.norm_percentage + "%).") })]));
+  });
+  box.appendChild(el("p", { cls: "muted", text: "Uitval is wat de vervoerder zelf als vervallen meldde. Ritten zonder bus en zonder melding tellen we alleen bij de vier lijnen hierboven: " +
+    "die hebben we nagelopen. Op de andere lijnen kan een rit zonder bus ook een kapot volgsysteem zijn. " +
+    "Haltes op tijd gemeld: van de haltes waar een vervallen rit langs had moeten komen, het deel dat vóór de geplande tijd als vervallen in de data stond." }));
+  box.appendChild(el("h3", { cls: "tabelkop", text: "Lijnen met de meeste uitval" }));
+  box.appendChild(alleTabel(u.lijnen.slice(0, ALLE_ZICHTBAAR), u.norm_percentage));
+  if (u.lijnen.length > ALLE_ZICHTBAAR) {
+    box.appendChild(el("details", null, [el("summary", { text: "Alle " + u.lijnen.length + " lijnen" }),
+      alleTabel(u.lijnen, u.norm_percentage)]));
+  }
+}
+
 function render(data) {
   const heeftMetingen = !!(data && data.lijnen && totaalGemeten(data) > 0);
   renderStatus(data, heeftMetingen);
@@ -1087,6 +1150,7 @@ function render(data) {
   renderMeldTeller(data);
   renderMeldLijst(data);
   renderLijnen(data, heeftMetingen);
+  renderAlleLijnen(data);
   renderHaltes(data);
   renderDagen(data, heeftMetingen);
   openAnker();
