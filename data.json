@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-11-29T15:50:26+01:00",
+  "bijgewerkt": "2026-11-29T16:05:17+01:00",
   "meetperiode": {
     "van": "2026-11-01",
     "tot": "2026-11-29"
@@ -143,12 +143,12 @@
       ]
     },
     "376": {
-      "gepland": 3254,
-      "gemeten": 3234,
+      "gepland": 3255,
+      "gemeten": 3235,
       "aantal": {
         "gereden": 3104,
         "ingekort": 47,
-        "uitval, op tijd": 46,
+        "uitval, op tijd": 47,
         "uitval, te laat": 13,
         "niet gemeld": 24,
         "geen meting": 20
@@ -156,24 +156,24 @@
       "percentage": {
         "gereden": 96.0,
         "ingekort": 1.5,
-        "uitval, op tijd": 1.4,
+        "uitval, op tijd": 1.5,
         "uitval, te laat": 0.4,
         "niet gemeld": 0.7
       },
       "meldnorm": {
         "norm_percentage": 95,
-        "ritten": 59,
-        "ritten_vooraf": 46,
+        "ritten": 60,
+        "ritten_vooraf": 47,
         "ritten_ingekort": 47,
-        "haltes": 2720,
-        "haltes_op_tijd": 2615,
-        "haltes_dicht": 1470,
-        "haltes_zonder": 1273,
-        "haltes_op_tijd_zonder": 1168,
-        "mediaan_min_na_vertrek": -22,
+        "haltes": 2744,
+        "haltes_op_tijd": 2639,
+        "haltes_dicht": 1471,
+        "haltes_zonder": 1296,
+        "haltes_op_tijd_zonder": 1191,
+        "mediaan_min_na_vertrek": -21.5,
         "ritten_na_vertrek": 13,
         "mediaan_min_na_vertrek_laat": 8,
-        "percentage_op_tijd": 96.1
+        "percentage_op_tijd": 96.2
       },
       "meetperiode": {
         "van": "2026-11-01",
@@ -1168,7 +1168,7 @@
       "lijn": "376",
       "gereden": 21,
       "ingekort": 0,
-      "uitval, op tijd": 0,
+      "uitval, op tijd": 1,
       "uitval, te laat": 1,
       "niet gemeld": 4,
       "geen meting": 0
@@ -1180,9 +1180,9 @@
   },
   "meetdekking": {
     "van": "2026-11-01T00:01:09+01:00",
-    "tot": "2026-11-29T15:49:23+01:00",
-    "gelukt": 20493,
-    "verwacht": 20635,
+    "tot": "2026-11-29T16:03:24+01:00",
+    "gelukt": 20500,
+    "verwacht": 20642,
     "aandeel": 0.9931
   },
   "haltesluitingen": [
@@ -1297,7 +1297,7 @@
         },
         {
           "eerst_gezien": "2026-11-27T18:50+01:00",
-          "laatst_gezien": "2026-11-29T15:50+01:00",
+          "laatst_gezien": "2026-11-29T16:00+01:00",
           "kop": "U-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.",
           "tekst": "Oorzaak : onbekend \nEffect : \nMaatregelen : \nU-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.\n",
           "geldig_van": "2026-12-05T06:00+01:00",
@@ -1674,16 +1674,24 @@
         "datum": "2026-11-29",
         "lijnen_gemeten": 52,
         "totaal": {
-          "ritten": 1513,
-          "uitval": 16,
-          "te_laat": 11
+          "ritten": 1580,
+          "uitval": 18,
+          "te_laat": 12
         },
         "lijnen": [
+          {
+            "lijn": "2",
+            "naam": "Utrecht CS – Museumkwartier – Utrecht CS",
+            "gevolgd": false,
+            "ritten": 13,
+            "uitval": 1,
+            "te_laat": 1
+          },
           {
             "lijn": "3",
             "naam": "Utrecht CS – Zuilen / Overvecht – Utrecht CS",
             "gevolgd": false,
-            "ritten": 23,
+            "ritten": 24,
             "uitval": 2,
             "te_laat": 1
           },
@@ -1691,7 +1699,7 @@
             "lijn": "3",
             "naam": "Utrecht CS – Overvecht / Zuilen – Utrecht CS",
             "gevolgd": false,
-            "ritten": 22,
+            "ritten": 23,
             "uitval": 2,
             "te_laat": 1
           },
@@ -1699,7 +1707,7 @@
             "lijn": "8",
             "naam": "Wilhelminapark – Utrecht CS – Lunetten",
             "gevolgd": false,
-            "ritten": 44,
+            "ritten": 46,
             "uitval": 2,
             "te_laat": 1
           },
@@ -1707,7 +1715,7 @@
             "lijn": "11",
             "naam": "Vleuten – Overvecht",
             "gevolgd": false,
-            "ritten": 24,
+            "ritten": 26,
             "uitval": 2,
             "te_laat": 2
           },
@@ -1715,7 +1723,7 @@
             "lijn": "17",
             "naam": "Amersfoort CS – Leusden",
             "gevolgd": false,
-            "ritten": 60,
+            "ritten": 62,
             "uitval": 2,
             "te_laat": 0
           },
@@ -1723,7 +1731,7 @@
             "lijn": "28",
             "naam": "Vleuterweide – Utrecht CS – Science Park",
             "gevolgd": false,
-            "ritten": 65,
+            "ritten": 68,
             "uitval": 2,
             "te_laat": 2
           },
@@ -1731,7 +1739,7 @@
             "lijn": "29",
             "naam": "Vleuterweide – Science Park – Bilthoven",
             "gevolgd": false,
-            "ritten": 23,
+            "ritten": 24,
             "uitval": 1,
             "te_laat": 1
           },
@@ -1739,7 +1747,7 @@
             "lijn": "73",
             "naam": "Maarssenbroek – Utrecht CS – Zeist",
             "gevolgd": false,
-            "ritten": 43,
+            "ritten": 45,
             "uitval": 1,
             "te_laat": 1
           },
@@ -1747,7 +1755,7 @@
             "lijn": "80",
             "naam": "Amersfoort – Veenendaal-De Klomp",
             "gevolgd": false,
-            "ritten": 27,
+            "ritten": 28,
             "uitval": 1,
             "te_laat": 1
           },
@@ -1766,8 +1774,8 @@
             "lijn": "376",
             "naam": "Science Park – Bunschoten-Spakenburg",
             "gevolgd": true,
-            "ritten": 26,
-            "uitval": 1,
+            "ritten": 27,
+            "uitval": 2,
             "te_laat": 1,
             "niet_gemeld": 4,
             "ingekort": 0,
