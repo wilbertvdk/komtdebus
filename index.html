@@ -154,10 +154,7 @@ ul.lijst li { margin-bottom: 4px; }
 .meld-top p { margin: 0; flex: 1 1 240px; }
 .meld-top .knop { margin: 0; }
 .knop.tweede { background: transparent; color: var(--accent); border: 2px solid var(--accent); padding: 12px 22px; }
-.prov-lijst { list-style: none; margin: 0; padding: 0; }
-.prov-lijst li { padding: 10px 0; border-top: 1px solid var(--border); }
-.prov-lijst li:first-child { border-top: 0; padding-top: 0; }
-.prov-lijst .klein, .klein { font-size: 0.85rem; margin-top: 4px; }
+.klein { font-size: 0.85rem; margin-top: 4px; }
 details.meer summary { cursor: pointer; padding: 10px 0 0; border-top: 1px solid var(--border); color: var(--accent); }
 details.meer[open] summary { padding-bottom: 10px; }
 .dag-details h4 { font-size: 0.95rem; margin: 14px 0 6px; }
@@ -808,13 +805,6 @@ function dagTekst(iso) {
   return WEEKDAGEN[new Date(Date.UTC(+m[1], +m[2] - 1, +m[3])).getUTCDay()] + " " + parseInt(m[3], 10) + " " + MAANDEN[+m[2] - 1];
 }
 
-// "2026-11-05T05:00+01:00" -> "5 november 05:00" (vandaag: alleen de tijd)
-function kortMoment(iso, vandaagIso) {
-  const m = /^(\d{4}-(\d{2})-(\d{2}))T(\d{2}:\d{2})/.exec(iso || "");
-  if (!m) return null;
-  return m[1] === vandaagIso ? m[4] : parseInt(m[3], 10) + " " + MAANDEN[+m[2] - 1] + " " + m[4];
-}
-
 function meldUrl(lijn, gevolgd) {
   const u = new URL(MELDFORMULIER_VOLLEDIG);
   if (gevolgd) {
@@ -851,48 +841,6 @@ function uitvalTabel(lijnen) {
 
 function opsomming(lijst) {
   return lijst.length < 2 ? lijst.join("") : lijst.slice(0, -1).join(", ") + " en " + lijst[lijst.length - 1];
-}
-
-// Haltes per plaats: ["Lopik, Zijdeweg", "Lopik, Gemeentehuis", "Cabauw, Provincialeweg"]
-// -> "Lopik: Zijdeweg, Gemeentehuis · Cabauw: Provincialeweg"
-function haltesPerPlaats(haltes) {
-  const per = new Map();
-  haltes.forEach(function (h) {
-    const i = h.indexOf(", ");
-    const plaats = i > 0 ? h.slice(0, i) : "";
-    if (!per.has(plaats)) per.set(plaats, []);
-    per.get(plaats).push(i > 0 ? h.slice(i + 2) : h);
-  });
-  return Array.from(per, function (e) { return (e[0] ? e[0] + ": " : "") + e[1].join(", "); }).join(" · ");
-}
-
-// Waar het bericht op het scherm staat: "Lijn 395 · Lopik: Zijdeweg, Gemeentehuis" of
-// "Lijn 395 · 35 haltes in Utrecht, IJsselstein, Lopik en 10 andere plaatsen"
-function berichtWaar(b) {
-  const delen = [];
-  if (b.lijnen && b.lijnen.length) delen.push((b.lijnen.length === 1 ? "Lijn " : "Lijnen ") + opsomming(b.lijnen));
-  if (b.haltes && b.haltes.length) {
-    delen.push(haltesPerPlaats(b.haltes));
-  } else if (b.haltes_aantal) {
-    const pl = b.plaatsen || [];
-    const toon = pl.slice(0, 4);
-    if (pl.length > toon.length) toon.push(pl.length - toon.length + " andere plaatsen");
-    delen.push(b.haltes_aantal + " haltes" + (toon.length ? " in " + opsomming(toon) : ""));
-  }
-  return delen.join(" · ");
-}
-
-function berichtItem(b, vandaagIso) {
-  // De einddatum alleen noemen als de tekst hem zelf niet al noemt
-  const tot = kortMoment(b.eind, vandaagIso);
-  const dag = /^\d{4}-(\d{2})-(\d{2})/.exec(b.eind || "");
-  const alGenoemd = dag && b.tekst.toLowerCase().indexOf(parseInt(dag[2], 10) + " " + MAANDEN[+dag[1] - 1]) >= 0;
-  const waarTekst = berichtWaar(b);
-  return el("li", null, [
-    el("span", { text: hoofdletter(b.tekst) }),
-    tot && !alGenoemd ? el("span", { cls: "muted", text: " Geldt tot " + tot + "." }) : null,
-    waarTekst ? el("div", { cls: "muted klein", text: waarTekst }) : null,
-  ]);
 }
 
 // "3 meldingen van reizigers (lijn 302)" voor één dag, of null
@@ -1086,14 +1034,6 @@ function renderProvincie(data) {
     }
   }
 
-  // Schermteksten die nu gelden
-  const nu = p.berichten_nu || [];
-  box.appendChild(el("details", null, nu.length ? [
-    el("summary", { text: "Op de schermen bij de halte: " + nu.length + (nu.length === 1 ? " bericht" : " berichten") }),
-    el("ul", { cls: "prov-lijst" }, nu.map(function (b) { return berichtItem(b, vandaagIso); })),
-  ] : [el("summary", { text: "Op de schermen bij de halte: geen berichten" }),
-       el("p", { text: "U-OV heeft op dit moment geen berichten op de schermen staan." })]));
-
   // Eerdere dagen
   const eerder = p.dagen.slice(isVandaag ? 1 : 0);
   if (eerder.length) {
@@ -1102,47 +1042,28 @@ function renderProvincie(data) {
       const t = d.totaal || {};
       const kop = hoofdletter(dagTekst(d.datum)) + (stakingsdag(data, d.datum) ? " (staking)" : "") + ": " + aantal(t.uitval) + " van " + aantal(t.ritten) + " ritten uitgevallen, " +
         aantal(t.te_laat) + " te laat gemeld";
-      const berichten = d.berichten || [];
       blok.appendChild(el("details", { cls: "dag-details" }, [
         el("summary", { text: kop }),
         uitvalTabel(d.lijnen) || el("p", { cls: "muted", text: "Geen uitval." }),
         meldingenZin(data, d.datum) ? el("p", { cls: "muted", text: hoofdletter(meldingenZin(data, d.datum)) + "." }) : null,
-        berichten.length ? el("h4", { text: "Nieuwe berichten op de schermen" }) : null,
-        berichten.length ? el("ul", { cls: "prov-lijst", attrs: { style: "margin-bottom:12px" } },
-          berichten.map(function (b) { return berichtItem(typeof b === "string" ? { tekst: b } : b, vandaagIso); })) : null,
       ]));
     });
     box.appendChild(blok);
   }
 }
 
-// Per regio: vandaag en de dagen ervoor, met de lijnen met uitval. Bij Utrecht ook de schermteksten (data.provincie);
-// voor de andere regio's is de koppeling van schermteksten aan haltes nog niet gebouwd.
+// Per regio: vandaag en de dagen ervoor, met de lijnen met uitval.
 function regioDagen(g, data) {
   const vandaagIso = (data.bijgewerkt || "").slice(0, 10);
   const meerdere = g.delen.length > 1;
-  const metBerichten = g.naam === "Utrecht" && data.provincie;
-  const berichtenOp = {};
-  if (metBerichten) (data.provincie.dagen || []).forEach(function (d) { berichtenOp[d.datum] = d.berichten || []; });
   const blok = el("div", null, [el("h4", { text: "Per dag" })]);
-  if (metBerichten) {
-    const nu = data.provincie.berichten_nu || [];
-    blok.appendChild(el("details", { cls: "dag-details" }, nu.length ? [
-      el("summary", { text: "Nu op de schermen bij de halte: " + nu.length + (nu.length === 1 ? " bericht" : " berichten") }),
-      el("ul", { cls: "prov-lijst" }, nu.map(function (b) { return berichtItem(b, vandaagIso); })),
-    ] : [el("summary", { text: "Nu op de schermen bij de halte: geen berichten" })]));
-  }
   (g.dagen || []).forEach(function (d) {
     const kop = hoofdletter(d.datum === vandaagIso ? "vandaag tot nu toe" : dagTekst(d.datum)) + (stakingsdag(data, d.datum) ? " (staking)" : "") + ": " +
       aantal(d.uitval) + " van " + aantal(d.ritten) + " ritten uitgevallen, " + aantal(d.te_laat) + " te laat gemeld";
     const lijnen = d.lijnen.map(function (r) { return Object.assign({}, r, { naam: meerdere ? [r.naam, r.deel].filter(Boolean).join(" · ") : r.naam }); });
-    const berichten = berichtenOp[d.datum] || [];
     blok.appendChild(el("details", { cls: "dag-details" }, [
       el("summary", { text: kop }),
       uitvalTabel(lijnen) || el("p", { cls: "muted", text: "Geen uitval." }),
-      berichten.length ? el("h4", { text: "Nieuwe berichten op de schermen" }) : null,
-      berichten.length ? el("ul", { cls: "prov-lijst", attrs: { style: "margin-bottom:12px" } },
-        berichten.map(function (b) { return berichtItem(typeof b === "string" ? { tekst: b } : b, vandaagIso); })) : null,
     ]));
   });
   return blok;
