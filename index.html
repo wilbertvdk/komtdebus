@@ -258,17 +258,11 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
 </header>
 
 <nav class="snel" aria-label="Op deze pagina"><div class="binnen">
-  <a href="#provincie">Vandaag</a><a href="#lijnen" id="nav-lijnen">Vier lijnen</a><a href="#melden">Melden</a><a href="#meer">Meer weten</a>
+  <a href="#lijnen" id="nav-lijnen">Vier lijnen</a><a href="#provincie">Utrecht</a><a href="#melden">Melden</a><a href="#meer">Meer weten</a>
 </div></nav>
 
 <main class="binnen">
 <noscript><p class="box warn">Voor deze pagina is JavaScript nodig om de cijfers te tonen.</p></noscript>
-
-<section id="provincie" aria-labelledby="h-provincie" hidden>
-  <h2 id="h-provincie">Vandaag in de provincie Utrecht</h2>
-  <p class="muted sub">Alle U-OV-lijnen. Bijgewerkt: <span id="provincie-tijd">onbekend</span>.</p>
-  <div id="provincie-box" class="vandaag"></div>
-</section>
 
 <section id="regios" aria-labelledby="h-regios" hidden>
   <h2 id="h-regios">Uitval per regio</h2>
@@ -276,6 +270,12 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
   <div id="regios-box" class="lijn-grid"></div>
   <div id="regios-lijnen" class="vandaag" style="margin-top:12px"></div>
   <p class="muted klein" id="regios-uitleg">Uitgevallen: de vervoerder meldde de rit als vervallen. Op tijd gemeld: die melding was er vóór de geplande vertrektijd. Ritten waarbij ik geen bus zag en ook geen melding, tellen hier niet mee: dat kan ook aan het volgsysteem van de bus liggen. Stakingsdagen tellen niet mee.</p>
+</section>
+
+<section id="provincie" aria-labelledby="h-provincie" hidden>
+  <h2 id="h-provincie">Vandaag in de provincie Utrecht</h2>
+  <p class="muted sub">Alle U-OV-lijnen. Bijgewerkt: <span id="provincie-tijd">onbekend</span>.</p>
+  <div id="provincie-box" class="vandaag"></div>
 </section>
 
 <section id="lijnen" aria-labelledby="h-lijnen">
@@ -1174,6 +1174,9 @@ function renderRegios(data) {
     ]));
     if (g.pct_norm != null) kaart.appendChild(el("p", { cls: "zin", text: "Haltes waar de bus niet kwam: " + procent(g.pct_norm) +
       " op tijd in de reisinformatie. De norm is 95%." }));
+    const v = g.vandaag;
+    if (v) kaart.appendChild(el("p", { cls: "zin", text: "Vandaag tot nu toe: " + aantal(v.gemeten) + " ritten afgerond" +
+      (v.gemeten ? ", " + aantal(v.uitval) + " uitgevallen" + (v.uitval ? ", waarvan " + aantal(v.te_laat) + " pas na de vertrektijd gemeld" : "") : "") + "." }));
     box.appendChild(kaart);
     const meer = el("details", null, [el("summary", { text: (REGIO_KOP[g.naam] || g.naam) + ": per " + (g.delen.length > 1 ? "gebied en per " : "") + "lijn" })]);
     if (g.delen.length > 1) meer.appendChild(deelTabel(g.delen));
