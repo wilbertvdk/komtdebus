@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="format-detection" content="telephone=no, address=no, date=no, email=no">
-<title>Komt de bus? – lijn 272, 302, 315 en 376</title>
-<meta name="description" content="Onafhankelijke meting: rijden de bussen van U-OV tussen Baarn, Amersfoort en Utrecht Science Park (lijn 272, 302, 315 en 376), en staat uitval op tijd in apps en op schermen bij de halte? Gebaseerd op open OV-data.">
+<title>Komt de bus? – uitval en reisinformatie per regio</title>
+<meta name="description" content="Onafhankelijke meting: rijden de bussen in Utrecht, Noord-Holland en Amsterdam, Zuidoost-Brabant en Twente, en staat uitval op tijd in apps en op schermen bij de halte? Gebaseerd op open OV-data.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://komtdebus.nl/">
-<meta property="og:title" content="Komt de bus? Lijn 272, 302, 315 en 376">
-<meta property="og:description" content="Onafhankelijke meting: rijden de bussen van U-OV tussen Baarn, Amersfoort en Utrecht Science Park, en staat uitval op tijd in apps en op schermen bij de halte? Meld ook wat jij meemaakt.">
+<meta property="og:title" content="Komt de bus? Uitval en reisinformatie per regio">
+<meta property="og:description" content="Onafhankelijke meting: rijden de bussen in Utrecht, Noord-Holland en Amsterdam, Zuidoost-Brabant en Twente, en staat uitval op tijd in apps en op schermen bij de halte? Meld ook wat jij meemaakt.">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:image" content="https://komtdebus.nl/og-image.jpg?v=5">
 <meta property="og:image:type" content="image/jpeg">
@@ -168,6 +168,8 @@ details.meer[open] summary { padding-bottom: 10px; }
 table.prov th:nth-child(2), table.prov td:nth-child(2) { text-align: right; }
 table.prov th, table.prov td { padding: 8px 4px; }
 table.prov td.telaat { color: var(--c-telaat); font-weight: 600; }
+table.regio-tabel td:nth-child(n+2), table.regio-tabel th:nth-child(n+2) { text-align: right; white-space: nowrap; }
+table.regio-tabel td.zwak { color: var(--muted); }
 .dag-details { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 2px 16px; margin: 0 0 10px; }
 footer { margin-top: 40px; border-top: 1px solid var(--border); padding-top: 16px; font-size: 0.9rem; color: var(--muted); }
 
@@ -249,14 +251,14 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
   <p class="credit">Foto: MxM Visuals</p>
   <div class="hero-tekst"><div class="binnen">
     <h1>Komt de bus?</h1>
-    <p class="lead">De app zegt dat hij komt, maar hij komt niet. Wij meten elke busrit van U-OV en laten zien hoe vaak uitval te laat in de reisinformatie staat.</p>
+    <p class="lead">De app zegt dat hij komt, maar hij komt niet. Wij meten elke busrit in Utrecht, Noord-Holland en Amsterdam, Zuidoost-Brabant en Twente, en laten zien hoe vaak uitval te laat in de reisinformatie staat.</p>
     <a class="knop" id="meld-top-knop" href="#melden">Meld een bus die niet kwam</a>
-    <a class="knop tweede deel-whatsapp" data-teller="whatsapp-boven" href="https://wa.me/?text=Wacht%20jij%20ook%20weleens%20op%20een%20bus%20van%20lijn%20272%2C%20302%2C%20315%20of%20376%20die%20niet%20komt%3F%20Op%20deze%20site%20zie%20je%20hoe%20vaak%20dat%20gebeurt%2C%20en%20kun%20je%20het%20melden%3A%20https%3A%2F%2Fkomtdebus.nl" rel="noopener">Deel via WhatsApp</a>
+    <a class="knop tweede deel-whatsapp" data-teller="whatsapp-boven" href="https://wa.me/?text=Wacht%20jij%20ook%20weleens%20op%20een%20bus%20die%20niet%20komt%3F%20Op%20deze%20site%20zie%20je%20hoe%20vaak%20dat%20gebeurt%20in%20jouw%20regio%2C%20en%20kun%20je%20het%20melden%3A%20https%3A%2F%2Fkomtdebus.nl" rel="noopener">Deel via WhatsApp</a>
   </div></div>
 </header>
 
 <nav class="snel" aria-label="Op deze pagina"><div class="binnen">
-  <a href="#provincie">Vandaag</a><a href="#lijnen">Vier lijnen</a><a href="#melden">Melden</a><a href="#meer">Meer weten</a>
+  <a href="#provincie">Vandaag</a><a href="#lijnen" id="nav-lijnen">Vier lijnen</a><a href="#melden">Melden</a><a href="#meer">Meer weten</a>
 </div></nav>
 
 <main class="binnen">
@@ -266,6 +268,14 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
   <h2 id="h-provincie">Vandaag in de provincie Utrecht</h2>
   <p class="muted sub">Alle U-OV-lijnen. Bijgewerkt: <span id="provincie-tijd">onbekend</span>.</p>
   <div id="provincie-box" class="vandaag"></div>
+</section>
+
+<section id="regios" aria-labelledby="h-regios" hidden>
+  <h2 id="h-regios">Uitval per regio</h2>
+  <p class="muted sub" id="regios-periode">Alle buslijnen, en in Amsterdam ook de tram. Alleen afgeronde ritten.</p>
+  <div id="regios-box" class="lijn-grid"></div>
+  <div id="regios-lijnen" class="vandaag" style="margin-top:12px"></div>
+  <p class="muted klein" id="regios-uitleg">Uitgevallen: de vervoerder meldde de rit als vervallen. Op tijd gemeld: die melding was er vóór de geplande vertrektijd. Ritten waarbij we geen bus zagen en ook geen melding, tellen hier niet mee: dat kan ook aan het volgsysteem van de bus liggen. Stakingsdagen tellen niet mee.</p>
 </section>
 
 <section id="lijnen" aria-labelledby="h-lijnen">
@@ -284,7 +294,7 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
   <h2 id="h-melden">Meld wat jij meemaakt</h2>
   <div class="melden-blok">
     <div>
-      <p>Bus niet gekomen, of klopte de informatie niet? Noem de datum, tijd, lijn en halte, en wat de app of het scherm liet zien. Ik leg meldingen over alle U-OV-lijnen naast de ritdata; over andere lijnen zijn ze ook welkom.</p>
+      <p>Bus niet gekomen, of klopte de informatie niet? Noem de datum, tijd, lijn en halte, en wat de app of het scherm liet zien. Ik leg meldingen over de bussen in Utrecht, Noord-Holland en Amsterdam, Zuidoost-Brabant en Twente naast de ritdata; over andere lijnen zijn ze ook welkom.</p>
       <div id="meld-box"></div>
       <p id="meld-teller" class="muted" hidden></p>
     </div>
@@ -294,7 +304,7 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
     </figure>
   </div>
   <div id="meld-lijst" hidden></div>
-  <p class="muted">Een klacht kun je ook bij U-OV indienen; dat telt mee in hoe de provincie de vervoerder beoordeelt.</p>
+  <p class="muted">Een klacht kun je ook bij de vervoerder indienen; dat telt mee in hoe de provincie de vervoerder beoordeelt.</p>
 </section>
 
 <section id="meer" aria-labelledby="h-meer">
@@ -318,7 +328,7 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
       <dt>Geen meting</dt>
       <dd>Te weinig metingen, bijvoorbeeld door een storing bij ons. Telt niet mee.</dd>
     </dl>
-    <p>Wat apps als de NS-app of 9292 laten zien, kan afwijken van de open data die wij lezen. De cijfers lopen vanaf 1 november 2026. Vanaf 13 december neemt 376 het grootste deel van 302 over.</p>
+    <p>Wat apps als de NS-app of 9292 laten zien, kan afwijken van de open data die wij lezen. <span id="telperiode-tekst">De cijfers lopen vanaf 1 november 2026.</span> Vanaf 13 december neemt 376 het grootste deel van 302 over.</p>
   <h3>De norm</h3>
     <p>Volgens de landelijke afspraken over reisinformatie (<a href="https://dova.nu/document/concessiebijlagen" rel="noopener">DOVA, Concessiebijlage Datasets OV, eis KV17.2</a>) moet het bericht dat een bus een halte niet aandoet in <strong>95% van de gevallen binnen zijn vóór de geplande tijd van de bus bij die halte</strong>.</p>
     <p>De norm gaat dus alleen over bussen die niet komen, niet over alle ritten. Een lijn waarop bijna alles rijdt, kan de norm toch missen als de uitval die er is te laat gemeld wordt. Wij tellen bij een uitgevallen rit alle haltes, en bij een ingekorte rit de haltes die hij oversloeg.</p>
@@ -352,7 +362,7 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
 </main>
 
 <footer class="binnen">
-  <p>Onafhankelijk onderzoek op basis van open data. Geen officiële cijfers van U-OV of de provincie Utrecht. Foto's: MxM Visuals; niet hergebruiken zonder toestemming van de fotograaf.</p>
+  <p>Onafhankelijk onderzoek op basis van open data. Geen officiële cijfers van vervoerders of provincies. Foto's: MxM Visuals; niet hergebruiken zonder toestemming van de fotograaf.</p>
 </footer>
 
 <script data-goatcounter="https://komtdebus.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -466,7 +476,14 @@ function renderStatus(data, heeftMetingen) {
     : Math.round(dekking.aandeel * 100) + "% van de metingen gelukt");
   box.appendChild(dl);
 
-  if (!heeftMetingen) {
+  const tp = data.telperiode;
+  if (tp && tp.nieuw) {
+    const zin = "De tellers zijn op " + datumTekst(tp.sinds) + " opnieuw begonnen. We meten sinds 1 november 2026; over november maken we een rapport.";
+    box.appendChild(el("p", { text: zin }));
+    const t = document.getElementById("telperiode-tekst");
+    if (t) t.textContent = "De cijfers op deze pagina lopen vanaf " + datumTekst(tp.sinds) + ".";
+    if (!heeftMetingen) box.appendChild(el("p", { text: "De eerste ritten van deze periode zijn nog niet afgerond. Kom later terug." }));
+  } else if (!heeftMetingen) {
     box.appendChild(el("p", { text: "Nog geen afgeronde metingen. Zodra de eerste ritten zijn afgerond, verschijnen de cijfers hier." }));
   } else if (periode.van && dagenTussen(periode.van, new Date()) < KORTE_PERIODE_DAGEN) {
     box.className = "box warn";
@@ -888,9 +905,20 @@ function meldingenZin(data, datum) {
     opsomming(lijnen.map(function (l) { return per[l] > 1 && lijnen.length > 1 ? l + " (" + per[l] + ")" : l; })) + ")";
 }
 
+// "2026-12-01" -> "december"
+function maandVan(iso) { return MAANDEN[+iso.slice(5, 7) - 1]; }
+
 function renderMeldTeller(data) {
   const p = document.getElementById("meld-teller");
   const n = data && data.meldingen && data.meldingen.totaal;
+  const tp = data && data.telperiode;
+  if (tp && tp.nieuw && data.meldingen) {
+    // Na een nieuwe telperiode alleen de meldingen over een rit in die periode, met de maand erbij.
+    const k = data.meldingen.periode || 0;
+    p.hidden = false;
+    p.textContent = "Meldingen over een rit in " + maandVan(tp.sinds) + ": " + aantal(k) + "." + (k ? " Dank je wel!" : "");
+    return;
+  }
   p.hidden = !n;
   if (n) p.textContent = "Tot nu toe " + aantal(n) + (n === 1 ? " melding" : " meldingen") + " ontvangen. Dank je wel!";
 }
@@ -1043,8 +1071,9 @@ function renderProvincie(data) {
       box.appendChild(el("h3", { cls: "tabelkop", text: metUitval.length === 1 ? "De lijn met uitval vandaag" : "De " + metUitval.length + " lijnen met uitval vandaag" }));
       box.appendChild(el("div", { cls: "box" }, [tabel,
         el("p", { cls: "muted klein", attrs: { style: "margin:10px 0 0" }, text: "Op de andere " + (vandaag.lijnen_gemeten - metUitval.length) +
-          " lijnen viel vandaag tot nu toe geen rit uit. Alleen afgeronde ritten. Ritten zonder bus en zonder melding tellen we alleen " +
-          "voor de vier lijnen die we helemaal volgen: op de andere lijnen kan het ook aan de meting liggen." })]));
+          " lijnen viel vandaag tot nu toe geen rit uit. Alleen afgeronde ritten. " + (data.regios
+            ? "Ritten zonder bus en zonder melding tellen niet mee: dat kan ook aan de meting liggen."
+            : "Ritten zonder bus en zonder melding tellen we alleen voor de vier lijnen die we helemaal volgen: op de andere lijnen kan het ook aan de meting liggen.") })]));
     } else {
       box.appendChild(el("p", { cls: "muted", text: "Vandaag tot nu toe op geen enkele lijn uitval." }));
     }
@@ -1080,6 +1109,80 @@ function renderProvincie(data) {
   }
 }
 
+// Uitval per regio (data.regios, vanaf 1 december 2026): vervangt de vier lijnen. Zie site_regios.py.
+const REGIO_KOP = { "Utrecht": "Provincie Utrecht" };
+function lijnLabel(r) { return (r.soort && r.soort !== "bus" ? r.soort + " " : "") + r.lijn; }
+function regioTabel(rijen, metDeel) {
+  const body = el("tbody");
+  rijen.forEach(function (r) {
+    const sub = [r.naam, metDeel ? r.deel : null].filter(Boolean).join(" · ");
+    body.appendChild(el("tr", null, [
+      el("td", null, [el("strong", { text: lijnLabel(r) + " " }), el("span", { cls: "muted", text: sub })]),
+      el("td", { cls: r.weinig_ritten ? "zwak" : "", text: aantal(r.gemeten) }),
+      el("td", { cls: r.weinig_ritten ? "zwak" : "", text: procent(r.pct_uitval) }),
+      el("td", { cls: r.weinig_ritten ? "zwak" : "", text: r.uitval ? procent(r.pct_op_tijd) : "–" }),
+    ]));
+  });
+  return el("div", { cls: "scroll", attrs: { style: "border:0;background:transparent" } }, [el("table", { cls: "prov regio-tabel" }, [
+    el("thead", null, [el("tr", null, [
+      el("th", { text: "Lijn", attrs: { scope: "col" } }), el("th", { text: "Ritten", attrs: { scope: "col" } }),
+      el("th", { text: "Uitgevallen", attrs: { scope: "col" } }), el("th", { text: "Op tijd gemeld", attrs: { scope: "col" } })])]),
+    body])]);
+}
+function deelTabel(delen) {
+  const body = el("tbody");
+  delen.forEach(function (d) {
+    body.appendChild(el("tr", null, [
+      el("td", { text: d.naam }), el("td", { text: aantal(d.gemeten) }),
+      el("td", { text: procent(d.pct_uitval) }), el("td", { text: d.uitval ? procent(d.pct_op_tijd) : "–" }),
+    ]));
+  });
+  return el("div", { cls: "scroll", attrs: { style: "border:0;background:transparent" } }, [el("table", { cls: "prov regio-tabel" }, [
+    el("thead", null, [el("tr", null, [
+      el("th", { text: "Gebied", attrs: { scope: "col" } }), el("th", { text: "Ritten", attrs: { scope: "col" } }),
+      el("th", { text: "Uitgevallen", attrs: { scope: "col" } }), el("th", { text: "Op tijd gemeld", attrs: { scope: "col" } })])]),
+    body])]);
+}
+function renderRegios(data) {
+  const r = data && data.regios;
+  const sectie = document.getElementById("regios");
+  if (!r) { sectie.hidden = true; return; }
+  sectie.hidden = false;
+  document.getElementById("lijnen").hidden = true;
+  document.getElementById("dagen").hidden = true;
+  const nav = document.getElementById("nav-lijnen");
+  nav.textContent = "Regio's";
+  nav.setAttribute("href", "#regios");
+  const box = document.getElementById("regios-box");
+  const lijst = document.getElementById("regios-lijnen");
+  leeg(box);
+  leeg(lijst);
+  const mp = r.meetperiode || {};
+  document.getElementById("regios-periode").textContent = "Alle buslijnen, en in Amsterdam ook de tram. De cijfers gaan over de periode sinds " +
+    datumTekst(r.sinds) + ", niet alleen vandaag. Alleen afgeronde ritten.";
+  if (!mp.van) {
+    box.appendChild(el("p", { cls: "muted", text: "De eerste ritten van " + datumTekst(r.sinds) + " zijn nog niet afgerond. Kom later terug." }));
+    return;
+  }
+  r.regios.forEach(function (g) {
+    const kaart = el("article", { cls: "box lijnkaart", attrs: { id: "regio-" + g.naam.toLowerCase().replace(/[^a-z]+/g, "-") } });
+    kaart.appendChild(el("h3", { text: REGIO_KOP[g.naam] || g.naam }));
+    kaart.appendChild(el("p", { cls: "periode", text: periodeKort(mp.van, mp.tot) + ": " + aantal(g.gemeten) + " ritten op " + aantal(g.lijnen_gemeten) + " lijnen" }));
+    kaart.appendChild(el("div", { cls: "kern", attrs: { style: "margin-top:10px" } }, [
+      el("div", null, [el("b", { text: procent(g.pct_uitval) }), el("span", { text: "van de ritten uitgevallen" })]),
+      el("div", null, [el("b", { cls: "telaat", text: g.uitval ? procent(100 * g.te_laat / g.uitval) : "–" }), el("span", { text: "daarvan pas na de vertrektijd gemeld" })]),
+    ]));
+    if (g.pct_norm != null) kaart.appendChild(el("p", { cls: "zin", text: "Haltes waar de bus niet kwam: " + procent(g.pct_norm) +
+      " op tijd in de reisinformatie. De norm is 95%." }));
+    box.appendChild(kaart);
+    const meer = el("details", null, [el("summary", { text: (REGIO_KOP[g.naam] || g.naam) + ": per " + (g.delen.length > 1 ? "gebied en per " : "") + "lijn" })]);
+    if (g.delen.length > 1) meer.appendChild(deelTabel(g.delen));
+    meer.appendChild(regioTabel(g.lijnen, g.delen.length > 1));
+    meer.appendChild(el("p", { cls: "muted klein", text: "Meeste uitval eerst. Lijnen met minder dan 50 ritten staan onderaan, in grijs." }));
+    lijst.appendChild(meer);
+  });
+}
+
 function render(data) {
   const heeftMetingen = !!(data && data.lijnen && totaalGemeten(data) > 0);
   renderStatus(data, heeftMetingen);
@@ -1087,6 +1190,7 @@ function render(data) {
   renderMeldTeller(data);
   renderMeldLijst(data);
   renderLijnen(data, heeftMetingen);
+  renderRegios(data);
   renderHaltes(data);
   renderDagen(data, heeftMetingen);
   openAnker();
