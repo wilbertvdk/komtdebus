@@ -258,7 +258,7 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
 </header>
 
 <nav class="snel" aria-label="Op deze pagina"><div class="binnen">
-  <a href="#lijnen" id="nav-lijnen">Vier lijnen</a><a href="#provincie">Utrecht</a><a href="#melden">Melden</a><a href="#meer">Meer weten</a>
+  <a href="#lijnen" id="nav-lijnen">Vier lijnen</a><a href="#provincie" id="nav-provincie">Vandaag</a><a href="#melden">Melden</a><a href="#meer">Meer weten</a>
 </div></nav>
 
 <main class="binnen">
@@ -1036,6 +1036,13 @@ function renderProvincie(data) {
   const box = document.getElementById("provincie-box");
   leeg(box);
   const p = data && data.provincie;
+  // Vanaf de regio's (1 december) staat 'per dag' bij elke regio in de uitklapper; dit losse Utrecht-blok vervalt.
+  if (data && data.regios) {
+    sectie.hidden = true;
+    const nav = document.getElementById("nav-provincie");
+    if (nav) nav.style.display = "none";
+    return;
+  }
   if (!p || !p.dagen || !p.dagen.length) { sectie.hidden = true; return; }
   sectie.hidden = false;
   document.getElementById("provincie-tijd").textContent = tijdTekst(data.bijgewerkt);
@@ -1109,6 +1116,38 @@ function renderProvincie(data) {
   }
 }
 
+// Per regio: vandaag en de dagen ervoor, met de lijnen met uitval. Bij Utrecht ook de schermteksten (data.provincie);
+// voor de andere regio's is de koppeling van schermteksten aan haltes nog niet gebouwd.
+function regioDagen(g, data) {
+  const vandaagIso = (data.bijgewerkt || "").slice(0, 10);
+  const meerdere = g.delen.length > 1;
+  const metBerichten = g.naam === "Utrecht" && data.provincie;
+  const berichtenOp = {};
+  if (metBerichten) (data.provincie.dagen || []).forEach(function (d) { berichtenOp[d.datum] = d.berichten || []; });
+  const blok = el("div", null, [el("h4", { text: "Per dag" })]);
+  if (metBerichten) {
+    const nu = data.provincie.berichten_nu || [];
+    blok.appendChild(el("details", { cls: "dag-details" }, nu.length ? [
+      el("summary", { text: "Nu op de schermen bij de halte: " + nu.length + (nu.length === 1 ? " bericht" : " berichten") }),
+      el("ul", { cls: "prov-lijst" }, nu.map(function (b) { return berichtItem(b, vandaagIso); })),
+    ] : [el("summary", { text: "Nu op de schermen bij de halte: geen berichten" })]));
+  }
+  (g.dagen || []).forEach(function (d) {
+    const kop = hoofdletter(d.datum === vandaagIso ? "vandaag tot nu toe" : dagTekst(d.datum)) + (stakingsdag(data, d.datum) ? " (staking)" : "") + ": " +
+      aantal(d.uitval) + " van " + aantal(d.ritten) + " ritten uitgevallen, " + aantal(d.te_laat) + " te laat gemeld";
+    const lijnen = d.lijnen.map(function (r) { return Object.assign({}, r, { naam: meerdere ? [r.naam, r.deel].filter(Boolean).join(" · ") : r.naam }); });
+    const berichten = berichtenOp[d.datum] || [];
+    blok.appendChild(el("details", { cls: "dag-details" }, [
+      el("summary", { text: kop }),
+      uitvalTabel(lijnen) || el("p", { cls: "muted", text: "Geen uitval." }),
+      berichten.length ? el("h4", { text: "Nieuwe berichten op de schermen" }) : null,
+      berichten.length ? el("ul", { cls: "prov-lijst", attrs: { style: "margin-bottom:12px" } },
+        berichten.map(function (b) { return berichtItem(typeof b === "string" ? { tekst: b } : b, vandaagIso); })) : null,
+    ]));
+  });
+  return blok;
+}
+
 // Uitval per regio (data.regios, vanaf 1 december 2026): vervangt de vier lijnen. Zie site_regios.py.
 const REGIO_KOP = { "Utrecht": "Provincie Utrecht" };
 function lijnLabel(r) { return (r.soort && r.soort !== "bus" ? r.soort + " " : "") + r.lijn; }
@@ -1133,13 +1172,14 @@ function deelTabel(delen) {
   const body = el("tbody");
   delen.forEach(function (d) {
     body.appendChild(el("tr", null, [
-      el("td", { text: d.naam }), el("td", { text: aantal(d.gemeten) }),
+      el("td", null, [el("strong", { text: d.naam + " " }), el("span", { cls: "muted", text: [d.vervoerder, d.opdrachtgever].filter(Boolean).join(" · ") })]),
+      el("td", { text: aantal(d.gemeten) }),
       el("td", { text: procent(d.pct_uitval) }), el("td", { text: d.uitval ? procent(d.pct_op_tijd) : "–" }),
     ]));
   });
   return el("div", { cls: "scroll", attrs: { style: "border:0;background:transparent" } }, [el("table", { cls: "prov regio-tabel" }, [
     el("thead", null, [el("tr", null, [
-      el("th", { text: "Gebied", attrs: { scope: "col" } }), el("th", { text: "Ritten", attrs: { scope: "col" } }),
+      el("th", { text: "Concessie", attrs: { scope: "col" } }), el("th", { text: "Ritten", attrs: { scope: "col" } }),
       el("th", { text: "Uitgevallen", attrs: { scope: "col" } }), el("th", { text: "Op tijd gemeld", attrs: { scope: "col" } })])]),
     body])]);
 }
@@ -1168,6 +1208,8 @@ function renderRegios(data) {
     const kaart = el("article", { cls: "box lijnkaart", attrs: { id: "regio-" + g.naam.toLowerCase().replace(/[^a-z]+/g, "-") } });
     kaart.appendChild(el("h3", { text: REGIO_KOP[g.naam] || g.naam }));
     kaart.appendChild(el("p", { cls: "periode", text: periodeKort(mp.van, mp.tot) + ": " + aantal(g.gemeten) + " ritten op " + aantal(g.lijnen_gemeten) + " lijnen" }));
+    kaart.appendChild(el("p", { cls: "muted klein", attrs: { style: "margin:4px 0 0" }, text: (g.delen.length === 1 ? "Concessie: " : g.delen.length + " concessies: ") +
+      opsomming(g.delen.map(function (d) { return d.naam + " (" + d.vervoerder + ")"; })) + "." }));
     kaart.appendChild(el("div", { cls: "kern", attrs: { style: "margin-top:10px" } }, [
       el("div", null, [el("b", { text: procent(g.pct_uitval) }), el("span", { text: "van de ritten uitgevallen" })]),
       el("div", null, [el("b", { cls: "telaat", text: g.uitval ? procent(100 * g.te_laat / g.uitval) : "–" }), el("span", { text: "daarvan pas na de vertrektijd gemeld" })]),
@@ -1178,8 +1220,11 @@ function renderRegios(data) {
     if (v) kaart.appendChild(el("p", { cls: "zin", text: "Vandaag tot nu toe: " + aantal(v.gemeten) + " ritten afgerond" +
       (v.gemeten ? ", " + aantal(v.uitval) + " uitgevallen" + (v.uitval ? ", waarvan " + aantal(v.te_laat) + " pas na de vertrektijd gemeld" : "") : "") + "." }));
     box.appendChild(kaart);
-    const meer = el("details", null, [el("summary", { text: (REGIO_KOP[g.naam] || g.naam) + ": per " + (g.delen.length > 1 ? "gebied en per " : "") + "lijn" })]);
+    const meer = el("details", null, [el("summary", { text: (REGIO_KOP[g.naam] || g.naam) + (g.delen.length > 1 ? ": per dag, per concessie en per lijn" : ": per dag en per lijn") })]);
+    meer.appendChild(regioDagen(g, data));
+    if (g.delen.length > 1) meer.appendChild(el("h4", { text: "Per concessie" }));
     if (g.delen.length > 1) meer.appendChild(deelTabel(g.delen));
+    meer.appendChild(el("h4", { text: "Per lijn, " + periodeKort(mp.van, mp.tot) }));
     meer.appendChild(regioTabel(g.lijnen, g.delen.length > 1));
     meer.appendChild(el("p", { cls: "muted klein", text: "Meeste uitval eerst. Lijnen met minder dan 50 ritten staan onderaan, in grijs." }));
     lijst.appendChild(meer);
