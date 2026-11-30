@@ -1,15 +1,15 @@
 {
-  "bijgewerkt": "2026-11-30T07:20:18+01:00",
+  "bijgewerkt": "2026-11-30T07:35:18+01:00",
   "meetperiode": {
     "van": "2026-11-01",
     "tot": "2026-11-30"
   },
   "lijnen": {
     "272": {
-      "gepland": 306,
-      "gemeten": 305,
+      "gepland": 307,
+      "gemeten": 306,
       "aantal": {
-        "gereden": 301,
+        "gereden": 302,
         "ingekort": 3,
         "uitval, op tijd": 1,
         "uitval, te laat": 0,
@@ -40,7 +40,7 @@
       },
       "meetperiode": {
         "van": "2026-11-02",
-        "tot": "2026-11-27"
+        "tot": "2026-11-30"
       },
       "dicht": [
         {
@@ -143,10 +143,10 @@
       ]
     },
     "376": {
-      "gepland": 3298,
-      "gemeten": 3278,
+      "gepland": 3300,
+      "gemeten": 3280,
       "aantal": {
-        "gereden": 3147,
+        "gereden": 3149,
         "ingekort": 47,
         "uitval, op tijd": 47,
         "uitval, te laat": 13,
@@ -1175,6 +1175,16 @@
     },
     {
       "datum": "2026-11-30",
+      "lijn": "272",
+      "gereden": 1,
+      "ingekort": 0,
+      "uitval, op tijd": 0,
+      "uitval, te laat": 0,
+      "niet gemeld": 0,
+      "geen meting": 0
+    },
+    {
+      "datum": "2026-11-30",
       "lijn": "302",
       "gereden": 1,
       "ingekort": 0,
@@ -1186,7 +1196,7 @@
     {
       "datum": "2026-11-30",
       "lijn": "376",
-      "gereden": 4,
+      "gereden": 6,
       "ingekort": 0,
       "uitval, op tijd": 0,
       "uitval, te laat": 0,
@@ -1200,9 +1210,9 @@
   },
   "meetdekking": {
     "van": "2026-11-01T00:01:09+01:00",
-    "tot": "2026-11-30T07:19:20+01:00",
-    "gelukt": 20949,
-    "verwacht": 21100,
+    "tot": "2026-11-30T07:33:20+01:00",
+    "gelukt": 20956,
+    "verwacht": 21107,
     "aandeel": 0.9928
   },
   "haltesluitingen": [
@@ -1317,7 +1327,7 @@
         },
         {
           "eerst_gezien": "2026-11-27T18:50+01:00",
-          "laatst_gezien": "2026-11-30T07:15+01:00",
+          "laatst_gezien": "2026-11-30T07:30+01:00",
           "kop": "U-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.",
           "tekst": "Oorzaak : onbekend \nEffect : \nMaatregelen : \nU-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.\n",
           "geldig_van": "2026-12-05T06:00+01:00",
@@ -1632,9 +1642,9 @@
     "dagen": [
       {
         "datum": "2026-11-30",
-        "lijnen_gemeten": 67,
+        "lijnen_gemeten": 79,
         "totaal": {
-          "ritten": 190,
+          "ritten": 264,
           "uitval": 3,
           "te_laat": 1
         },
@@ -1643,7 +1653,7 @@
             "lijn": "3",
             "naam": "Utrecht CS – Overvecht / Zuilen – Utrecht CS",
             "gevolgd": false,
-            "ritten": 2,
+            "ritten": 3,
             "uitval": 1,
             "te_laat": 1
           },
@@ -1651,7 +1661,7 @@
             "lijn": "13",
             "naam": "Utrecht CS – Lage Weide – Maarssen",
             "gevolgd": false,
-            "ritten": 4,
+            "ritten": 5,
             "uitval": 1,
             "te_laat": 0
           },
@@ -1659,9 +1669,20 @@
             "lijn": "74",
             "naam": "Hoef en Haag – Utrecht CS – Zeist",
             "gevolgd": false,
-            "ritten": 2,
+            "ritten": 3,
             "uitval": 1,
             "te_laat": 0
+          },
+          {
+            "lijn": "272",
+            "naam": "Baarn – Utrecht Science Park",
+            "gevolgd": true,
+            "ritten": 1,
+            "uitval": 0,
+            "te_laat": 0,
+            "niet_gemeld": 0,
+            "ingekort": 0,
+            "afgebroken": 0
           },
           {
             "lijn": "302",
@@ -1678,7 +1699,7 @@
             "lijn": "376",
             "naam": "Science Park – Bunschoten-Spakenburg",
             "gevolgd": true,
-            "ritten": 4,
+            "ritten": 6,
             "uitval": 0,
             "te_laat": 0,
             "niet_gemeld": 0,
