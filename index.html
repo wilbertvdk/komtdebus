@@ -263,6 +263,8 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
 
 <section id="regios" aria-labelledby="h-regios" hidden>
   <h2 id="h-regios">Uitval per regio</h2>
+  <p class="muted sub">Bijgewerkt: <span id="regios-tijd">onbekend</span>.</p>
+  <div id="regios-achterstand"></div>
   <p class="muted sub" id="regios-periode">Alle buslijnen, en in Amsterdam ook de tram. Alleen afgeronde ritten.</p>
   <div id="regios-box" class="lijn-grid"></div>
   <div id="regios-lijnen" class="vandaag" style="margin-top:12px"></div>
@@ -1118,6 +1120,14 @@ function renderRegios(data) {
   const lijst = document.getElementById("regios-lijnen");
   leeg(box);
   leeg(lijst);
+  document.getElementById("regios-tijd").textContent = tijdTekst(data.bijgewerkt);
+  const achterstand = document.getElementById("regios-achterstand");
+  leeg(achterstand);
+  const bijgewerkt = Date.parse(data.bijgewerkt);
+  if (!isNaN(bijgewerkt) && Date.now() - bijgewerkt > ACHTERSTAND_MIN * 60000) {
+    achterstand.appendChild(el("p", { cls: "box warn", text: "Let op: deze cijfers zijn van " + tijdTekst(data.bijgewerkt) +
+      ". De meting loopt achter, dus wat er nu aan de hand is, staat hier mogelijk niet." }));
+  }
   const mp = r.meetperiode || {};
   document.getElementById("regios-periode").textContent = "Alle buslijnen, en in Amsterdam ook de tram. De cijfers gaan over de periode sinds " +
     datumTekst(r.sinds) + ", niet alleen vandaag. Alleen afgeronde ritten.";
