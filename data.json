@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-01T05:20:14+01:00",
+  "bijgewerkt": "2026-12-01T05:35:11+01:00",
   "meetperiode": {
     "van": null,
     "tot": null
@@ -124,10 +124,10 @@
   "stakingsdagen": {},
   "meetdekking": {
     "van": "2026-12-01T00:00:58+01:00",
-    "tot": "2026-12-01T05:18:58+01:00",
-    "gelukt": 159,
-    "verwacht": 160,
-    "aandeel": 0.9938
+    "tot": "2026-12-01T05:34:58+01:00",
+    "gelukt": 167,
+    "verwacht": 168,
+    "aandeel": 0.994
   },
   "haltesluitingen": [
     {
@@ -241,7 +241,7 @@
         },
         {
           "eerst_gezien": "2026-11-27T18:50+01:00",
-          "laatst_gezien": "2026-12-01T05:19+01:00",
+          "laatst_gezien": "2026-12-01T05:31+01:00",
           "kop": "U-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.",
           "tekst": "Oorzaak : onbekend \nEffect : \nMaatregelen : \nU-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.\n",
           "geldig_van": "2026-12-05T06:00+01:00",
@@ -3814,8 +3814,8 @@
       },
       {
         "naam": "Noord-Holland (met Amsterdam)",
-        "lijnen_gemeten": 2,
-        "gemeten": 16,
+        "lijnen_gemeten": 5,
+        "gemeten": 20,
         "uitval": 0,
         "op_tijd": 0,
         "te_laat": 0,
@@ -3823,7 +3823,7 @@
         "pct_uitval": 0.0,
         "pct_op_tijd": null,
         "vandaag": {
-          "gemeten": 16,
+          "gemeten": 20,
           "uitval": 0,
           "op_tijd": 0,
           "te_laat": 0,
@@ -3834,7 +3834,7 @@
         "dagen": [
           {
             "datum": "2026-12-01",
-            "ritten": 16,
+            "ritten": 20,
             "uitval": 0,
             "te_laat": 0,
             "lijnen": []
@@ -3842,11 +3842,24 @@
         ],
         "delen": [
           {
+            "naam": "Amstelland-Meerlanden",
+            "vervoerder": "Connexxion",
+            "opdrachtgever": "Vervoerregio Amsterdam",
+            "lijnen_gemeten": 2,
+            "gemeten": 2,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null
+          },
+          {
             "naam": "Amsterdam",
             "vervoerder": "GVB",
             "opdrachtgever": "Vervoerregio Amsterdam",
-            "lijnen_gemeten": 2,
-            "gemeten": 16,
+            "lijnen_gemeten": 3,
+            "gemeten": 18,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -3856,6 +3869,48 @@
           }
         ],
         "lijnen": [
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "25",
+            "naam": "",
+            "soort": "tram",
+            "deel": "Amsterdam",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "190",
+            "naam": "Schiphol Knooppunt Noord – Schiphol P30",
+            "soort": "bus",
+            "deel": "Amstelland-Meerlanden",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "195",
+            "naam": "AMS Lelylaan – Knooppunt Noord – (P30)",
+            "soort": "bus",
+            "deel": "Amstelland-Meerlanden",
+            "weinig_ritten": true
+          },
           {
             "gemeten": 9,
             "uitval": 0,
@@ -3871,7 +3926,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 7,
+            "gemeten": 8,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
