@@ -944,7 +944,7 @@ function meldingRij(m) {
   const app = m.scherm ? m.scherm + (m.bron ? " (" + m.bron + ")" : "") : null;
   return el("tr", null, [
     el("td", { cls: "wanneer", text: meldMoment(m.datum, m.tijd) }),
-    el("td", { cls: "lijn", text: meldLijn(m) }),
+    el("td", { cls: "lijn" }, [document.createTextNode(meldLijn(m)), m.regio ? el("span", { cls: "muted", text: " (" + m.regio + ")" }) : null]),
     el("td", { cls: "halte", text: m.halte || "" }),
     el("td", { cls: "wat" }, [
       el("span", { text: (meldGemeld(m) || "") + wat }),
