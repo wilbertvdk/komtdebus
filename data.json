@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-01T06:50:04+01:00",
+  "bijgewerkt": "2026-12-01T07:05:11+01:00",
   "meetperiode": {
     "van": "2026-12-01",
     "tot": "2026-12-01"
@@ -85,10 +85,10 @@
       "dicht": []
     },
     "376": {
-      "gepland": 2,
-      "gemeten": 2,
+      "gepland": 3,
+      "gemeten": 3,
       "aantal": {
-        "gereden": 2,
+        "gereden": 3,
         "ingekort": 0,
         "uitval, op tijd": 0,
         "uitval, te laat": 0,
@@ -107,9 +107,9 @@
         "ritten": 0,
         "ritten_vooraf": 0,
         "ritten_ingekort": 0,
-        "haltes": 2,
-        "haltes_op_tijd": 2,
-        "haltes_dicht": 2,
+        "haltes": 3,
+        "haltes_op_tijd": 3,
+        "haltes_dicht": 3,
         "haltes_zonder": 0,
         "haltes_op_tijd_zonder": 0,
         "mediaan_min_na_vertrek": null,
@@ -138,7 +138,7 @@
     {
       "datum": "2026-12-01",
       "lijn": "376",
-      "gereden": 2,
+      "gereden": 3,
       "ingekort": 0,
       "uitval, op tijd": 0,
       "uitval, te laat": 0,
@@ -149,10 +149,10 @@
   "stakingsdagen": {},
   "meetdekking": {
     "van": "2026-12-01T00:00:58+01:00",
-    "tot": "2026-12-01T06:48:58+01:00",
-    "gelukt": 204,
-    "verwacht": 205,
-    "aandeel": 0.9951
+    "tot": "2026-12-01T07:04:58+01:00",
+    "gelukt": 212,
+    "verwacht": 213,
+    "aandeel": 0.9953
   },
   "haltesluitingen": [
     {
@@ -266,7 +266,7 @@
         },
         {
           "eerst_gezien": "2026-11-27T18:50+01:00",
-          "laatst_gezien": "2026-12-01T06:49+01:00",
+          "laatst_gezien": "2026-12-01T07:01+01:00",
           "kop": "U-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.",
           "tekst": "Oorzaak : onbekend \nEffect : \nMaatregelen : \nU-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.\n",
           "geldig_van": "2026-12-05T06:00+01:00",
@@ -279,9 +279,9 @@
     "dagen": [
       {
         "datum": "2026-12-01",
-        "lijnen_gemeten": 34,
+        "lijnen_gemeten": 49,
         "totaal": {
-          "ritten": 72,
+          "ritten": 116,
           "uitval": 0,
           "te_laat": 0
         },
@@ -3823,30 +3823,30 @@
     "regios": [
       {
         "naam": "Utrecht",
-        "lijnen_gemeten": 32,
-        "gemeten": 68,
+        "lijnen_gemeten": 47,
+        "gemeten": 107,
         "uitval": 0,
         "op_tijd": 0,
         "te_laat": 0,
-        "ingekort": 0,
+        "ingekort": 1,
         "pct_uitval": 0.0,
         "pct_op_tijd": null,
-        "haltes": 9,
-        "haltes_op_tijd": 9,
-        "pct_norm": 100.0,
+        "haltes": 29,
+        "haltes_op_tijd": 17,
+        "pct_norm": 58.6,
         "vandaag": {
-          "gemeten": 68,
+          "gemeten": 107,
           "uitval": 0,
           "op_tijd": 0,
           "te_laat": 0,
-          "ingekort": 0,
+          "ingekort": 1,
           "pct_uitval": 0.0,
           "pct_op_tijd": null
         },
         "dagen": [
           {
             "datum": "2026-12-01",
-            "ritten": 68,
+            "ritten": 107,
             "uitval": 0,
             "te_laat": 0,
             "lijnen": []
@@ -3857,38 +3857,55 @@
             "naam": "Utrecht Binnen",
             "vervoerder": "Transdev",
             "opdrachtgever": "Provincie Utrecht",
-            "lijnen_gemeten": 9,
-            "gemeten": 9,
+            "lijnen_gemeten": 19,
+            "gemeten": 24,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
             "ingekort": 0,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
-            "haltes": 1,
-            "haltes_op_tijd": 1,
+            "haltes": 3,
+            "haltes_op_tijd": 3,
             "pct_norm": 100.0
           },
           {
             "naam": "Utrecht Buiten",
             "vervoerder": "Keolis",
             "opdrachtgever": "Provincie Utrecht",
-            "lijnen_gemeten": 23,
-            "gemeten": 59,
+            "lijnen_gemeten": 28,
+            "gemeten": 83,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 1,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 26,
+            "haltes_op_tijd": 14,
+            "pct_norm": 53.8
+          }
+        ],
+        "lijnen": [
+          {
+            "gemeten": 1,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
             "ingekort": 0,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
-            "haltes": 8,
-            "haltes_op_tijd": 8,
-            "pct_norm": 100.0
-          }
-        ],
-        "lijnen": [
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
+            "lijn": "1",
+            "naam": "Overvecht – Utrecht CS – Hoograven",
+            "soort": "bus",
+            "deel": "Utrecht Binnen",
+            "weinig_ritten": true
+          },
           {
-            "gemeten": 4,
+            "gemeten": 6,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -3922,7 +3939,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -3956,7 +3973,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4024,7 +4041,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4041,7 +4058,24 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 2,
+            "haltes_op_tijd": 2,
+            "pct_norm": 100.0,
+            "lijn": "6",
+            "naam": "Terwijde – Utrecht CS – Overvecht",
+            "soort": "bus",
+            "deel": "Utrecht Binnen",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4051,8 +4085,8 @@
             "haltes": 1,
             "haltes_op_tijd": 1,
             "pct_norm": 100.0,
-            "lijn": "6",
-            "naam": "Terwijde – Utrecht CS – Overvecht",
+            "lijn": "7",
+            "naam": "Zuilen – Utrecht CS – Westraven",
             "soort": "bus",
             "deel": "Utrecht Binnen",
             "weinig_ritten": true
@@ -4069,13 +4103,13 @@
             "haltes_op_tijd": 0,
             "pct_norm": null,
             "lijn": "7",
-            "naam": "Zuilen – Utrecht CS – Westraven",
+            "naam": "Amersfoort CS – Schothorst",
             "soort": "bus",
-            "deel": "Utrecht Binnen",
+            "deel": "Utrecht Buiten",
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 3,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4092,7 +4126,24 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
+            "lijn": "8",
+            "naam": "Wilhelminapark – Utrecht CS – Lunetten",
+            "soort": "bus",
+            "deel": "Utrecht Binnen",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4126,7 +4177,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4143,7 +4194,24 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 5,
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
+            "lijn": "15",
+            "naam": "Amersfoort CS – Vathorst",
+            "soort": "bus",
+            "deel": "Utrecht Buiten",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 7,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4157,6 +4225,91 @@
             "naam": "Amersfoort CS – Leusden",
             "soort": "bus",
             "deel": "Utrecht Buiten",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
+            "lijn": "19",
+            "naam": "Utrecht CS – De Meern",
+            "soort": "bus",
+            "deel": "Utrecht Binnen",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
+            "lijn": "28",
+            "naam": "Vleuterweide – Utrecht CS – Science Park",
+            "soort": "bus",
+            "deel": "Utrecht Binnen",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
+            "lijn": "29",
+            "naam": "Vleuterweide – Science Park – Bilthoven",
+            "soort": "bus",
+            "deel": "Utrecht Binnen",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
+            "lijn": "43",
+            "naam": "Houten – Driebergen",
+            "soort": "bus",
+            "deel": "Utrecht Binnen",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
+            "lijn": "55",
+            "naam": "Utrecht – Maartensdijk",
+            "soort": "bus",
+            "deel": "Utrecht Binnen",
             "weinig_ritten": true
           },
           {
@@ -4187,10 +4340,44 @@
             "haltes": 0,
             "haltes_op_tijd": 0,
             "pct_norm": null,
+            "lijn": "58",
+            "naam": "Hilversum – Zeist via Maartensdijk",
+            "soort": "bus",
+            "deel": "Utrecht Buiten",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
             "lijn": "59",
             "naam": "Hilversum – Zeist via Lage Vuursche",
             "soort": "bus",
             "deel": "Utrecht Buiten",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
+            "lijn": "65",
+            "naam": "Vianen – Utrecht CS",
+            "soort": "bus",
+            "deel": "Utrecht Binnen",
             "weinig_ritten": true
           },
           {
@@ -4228,6 +4415,23 @@
             "weinig_ritten": true
           },
           {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
+            "lijn": "73",
+            "naam": "Maarssenbroek – Utrecht CS – Zeist",
+            "soort": "bus",
+            "deel": "Utrecht Binnen",
+            "weinig_ritten": true
+          },
+          {
             "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
@@ -4245,7 +4449,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4262,16 +4466,16 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
-            "ingekort": 0,
+            "ingekort": 1,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
-            "haltes": 0,
-            "haltes_op_tijd": 0,
-            "pct_norm": null,
+            "haltes": 17,
+            "haltes_op_tijd": 5,
+            "pct_norm": 29.4,
             "lijn": "87",
             "naam": "Veenendaal-De Klomp – Rhenen",
             "soort": "bus",
@@ -4296,7 +4500,24 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
+            "lijn": "111",
+            "naam": "Vleuten – Breukelen",
+            "soort": "bus",
+            "deel": "Utrecht Binnen",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4323,6 +4544,40 @@
             "haltes": 0,
             "haltes_op_tijd": 0,
             "pct_norm": null,
+            "lijn": "121",
+            "naam": "Mijdrecht – Hilversum",
+            "soort": "bus",
+            "deel": "Utrecht Buiten",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
+            "lijn": "195",
+            "naam": "Utrecht – Benschop",
+            "soort": "bus",
+            "deel": "Utrecht Buiten",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 3,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
             "lijn": "307",
             "naam": "Utrecht – Gouda",
             "soort": "bus",
@@ -4330,7 +4585,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4347,7 +4602,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 8,
+            "gemeten": 10,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4364,7 +4619,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4381,7 +4636,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4398,15 +4653,15 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 3,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
             "ingekort": 0,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
-            "haltes": 2,
-            "haltes_op_tijd": 2,
+            "haltes": 3,
+            "haltes_op_tijd": 3,
             "pct_norm": 100.0,
             "lijn": "376",
             "naam": "Science Park – Bunschoten-Spakenburg",
@@ -4435,43 +4690,43 @@
       },
       {
         "naam": "Noord-Holland (met Amsterdam)",
-        "lijnen_gemeten": 107,
-        "gemeten": 315,
-        "uitval": 10,
-        "op_tijd": 3,
-        "te_laat": 7,
+        "lijnen_gemeten": 134,
+        "gemeten": 478,
+        "uitval": 15,
+        "op_tijd": 5,
+        "te_laat": 10,
         "ingekort": 0,
-        "pct_uitval": 3.2,
-        "pct_op_tijd": 30.0,
+        "pct_uitval": 3.1,
+        "pct_op_tijd": 33.3,
         "vandaag": {
-          "gemeten": 315,
-          "uitval": 10,
-          "op_tijd": 3,
-          "te_laat": 7,
+          "gemeten": 478,
+          "uitval": 15,
+          "op_tijd": 5,
+          "te_laat": 10,
           "ingekort": 0,
-          "pct_uitval": 3.2,
-          "pct_op_tijd": 30.0
+          "pct_uitval": 3.1,
+          "pct_op_tijd": 33.3
         },
         "dagen": [
           {
             "datum": "2026-12-01",
-            "ritten": 315,
-            "uitval": 10,
-            "te_laat": 7,
+            "ritten": 478,
+            "uitval": 15,
+            "te_laat": 10,
             "lijnen": [
               {
                 "lijn": "7",
                 "naam": "",
                 "deel": "Amsterdam",
-                "ritten": 4,
-                "uitval": 1,
-                "te_laat": 0
+                "ritten": 6,
+                "uitval": 2,
+                "te_laat": 1
               },
               {
                 "lijn": "12",
                 "naam": "",
                 "deel": "Amsterdam",
-                "ritten": 5,
+                "ritten": 7,
                 "uitval": 2,
                 "te_laat": 1
               },
@@ -4479,7 +4734,7 @@
                 "lijn": "14",
                 "naam": "",
                 "deel": "Amsterdam",
-                "ritten": 2,
+                "ritten": 5,
                 "uitval": 1,
                 "te_laat": 1
               },
@@ -4487,7 +4742,7 @@
                 "lijn": "15",
                 "naam": "",
                 "deel": "Amsterdam",
-                "ritten": 4,
+                "ritten": 6,
                 "uitval": 2,
                 "te_laat": 1
               },
@@ -4495,7 +4750,23 @@
                 "lijn": "19",
                 "naam": "",
                 "deel": "Amsterdam",
-                "ritten": 4,
+                "ritten": 7,
+                "uitval": 1,
+                "te_laat": 1
+              },
+              {
+                "lijn": "21",
+                "naam": "",
+                "deel": "Amsterdam",
+                "ritten": 1,
+                "uitval": 1,
+                "te_laat": 1
+              },
+              {
+                "lijn": "24",
+                "naam": "",
+                "deel": "Amsterdam",
+                "ritten": 5,
                 "uitval": 1,
                 "te_laat": 1
               },
@@ -4503,15 +4774,15 @@
                 "lijn": "34",
                 "naam": "",
                 "deel": "Amsterdam",
-                "ritten": 4,
-                "uitval": 1,
+                "ritten": 6,
+                "uitval": 2,
                 "te_laat": 1
               },
               {
                 "lijn": "65",
                 "naam": "",
                 "deel": "Amsterdam",
-                "ritten": 4,
+                "ritten": 6,
                 "uitval": 1,
                 "te_laat": 1
               },
@@ -4519,9 +4790,17 @@
                 "lijn": "66",
                 "naam": "",
                 "deel": "Amsterdam",
-                "ritten": 1,
+                "ritten": 2,
                 "uitval": 1,
                 "te_laat": 1
+              },
+              {
+                "lijn": "104",
+                "naam": "Amsterdam Noord – Purmerend De Purmer",
+                "deel": "Zaanstreek-Waterland",
+                "ritten": 6,
+                "uitval": 1,
+                "te_laat": 0
               }
             ]
           }
@@ -4532,7 +4811,7 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 24,
-            "gemeten": 87,
+            "gemeten": 117,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4544,21 +4823,21 @@
             "naam": "Amsterdam",
             "vervoerder": "GVB",
             "opdrachtgever": "Vervoerregio Amsterdam",
-            "lijnen_gemeten": 34,
-            "gemeten": 124,
-            "uitval": 10,
-            "op_tijd": 3,
-            "te_laat": 7,
+            "lijnen_gemeten": 43,
+            "gemeten": 189,
+            "uitval": 14,
+            "op_tijd": 4,
+            "te_laat": 10,
             "ingekort": 0,
-            "pct_uitval": 8.1,
-            "pct_op_tijd": 30.0
+            "pct_uitval": 7.4,
+            "pct_op_tijd": 28.6
           },
           {
             "naam": "Gooi en Vechtstreek",
             "vervoerder": "Transdev",
             "opdrachtgever": "Provincie Noord-Holland",
-            "lijnen_gemeten": 5,
-            "gemeten": 6,
+            "lijnen_gemeten": 10,
+            "gemeten": 14,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4570,8 +4849,8 @@
             "naam": "Haarlem-IJmond",
             "vervoerder": "Connexxion",
             "opdrachtgever": "Provincie Noord-Holland",
-            "lijnen_gemeten": 7,
-            "gemeten": 13,
+            "lijnen_gemeten": 10,
+            "gemeten": 27,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4583,8 +4862,8 @@
             "naam": "Noord-Holland Noord",
             "vervoerder": "Connexxion",
             "opdrachtgever": "Provincie Noord-Holland",
-            "lijnen_gemeten": 18,
-            "gemeten": 22,
+            "lijnen_gemeten": 26,
+            "gemeten": 41,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4596,14 +4875,14 @@
             "naam": "Zaanstreek-Waterland",
             "vervoerder": "EBS",
             "opdrachtgever": "Vervoerregio Amsterdam",
-            "lijnen_gemeten": 19,
-            "gemeten": 63,
-            "uitval": 0,
-            "op_tijd": 0,
+            "lijnen_gemeten": 21,
+            "gemeten": 90,
+            "uitval": 1,
+            "op_tijd": 1,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 0.0,
-            "pct_op_tijd": null
+            "pct_uitval": 1.1,
+            "pct_op_tijd": 100.0
           }
         ],
         "lijnen": [
@@ -4615,7 +4894,7 @@
             "ingekort": 0,
             "pct_uitval": 100.0,
             "pct_op_tijd": 0.0,
-            "lijn": "66",
+            "lijn": "21",
             "naam": "",
             "soort": "bus",
             "deel": "Amsterdam",
@@ -4629,19 +4908,33 @@
             "ingekort": 0,
             "pct_uitval": 50.0,
             "pct_op_tijd": 0.0,
-            "lijn": "14",
+            "lijn": "66",
+            "naam": "",
+            "soort": "bus",
+            "deel": "Amsterdam",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 6,
+            "uitval": 2,
+            "op_tijd": 1,
+            "te_laat": 1,
+            "ingekort": 0,
+            "pct_uitval": 33.3,
+            "pct_op_tijd": 50.0,
+            "lijn": "7",
             "naam": "",
             "soort": "tram",
             "deel": "Amsterdam",
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 6,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
             "ingekort": 0,
-            "pct_uitval": 50.0,
+            "pct_uitval": 33.3,
             "pct_op_tijd": 50.0,
             "lijn": "15",
             "naam": "",
@@ -4650,12 +4943,26 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 5,
+            "gemeten": 6,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
             "ingekort": 0,
-            "pct_uitval": 40.0,
+            "pct_uitval": 33.3,
+            "pct_op_tijd": 50.0,
+            "lijn": "34",
+            "naam": "",
+            "soort": "bus",
+            "deel": "Amsterdam",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 7,
+            "uitval": 2,
+            "op_tijd": 1,
+            "te_laat": 1,
+            "ingekort": 0,
+            "pct_uitval": 28.6,
             "pct_op_tijd": 50.0,
             "lijn": "12",
             "naam": "",
@@ -4664,54 +4971,40 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 5,
             "uitval": 1,
-            "op_tijd": 1,
-            "te_laat": 0,
+            "op_tijd": 0,
+            "te_laat": 1,
             "ingekort": 0,
-            "pct_uitval": 25.0,
-            "pct_op_tijd": 100.0,
-            "lijn": "7",
+            "pct_uitval": 20.0,
+            "pct_op_tijd": 0.0,
+            "lijn": "14",
             "naam": "",
             "soort": "tram",
             "deel": "Amsterdam",
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 5,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
             "ingekort": 0,
-            "pct_uitval": 25.0,
+            "pct_uitval": 20.0,
             "pct_op_tijd": 0.0,
-            "lijn": "19",
+            "lijn": "24",
             "naam": "",
             "soort": "tram",
             "deel": "Amsterdam",
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 6,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
             "ingekort": 0,
-            "pct_uitval": 25.0,
-            "pct_op_tijd": 0.0,
-            "lijn": "34",
-            "naam": "",
-            "soort": "bus",
-            "deel": "Amsterdam",
-            "weinig_ritten": true
-          },
-          {
-            "gemeten": 4,
-            "uitval": 1,
-            "op_tijd": 0,
-            "te_laat": 1,
-            "ingekort": 0,
-            "pct_uitval": 25.0,
+            "pct_uitval": 16.7,
             "pct_op_tijd": 0.0,
             "lijn": "65",
             "naam": "",
@@ -4721,6 +5014,34 @@
           },
           {
             "gemeten": 6,
+            "uitval": 1,
+            "op_tijd": 1,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 16.7,
+            "pct_op_tijd": 100.0,
+            "lijn": "104",
+            "naam": "Amsterdam Noord – Purmerend De Purmer",
+            "soort": "bus",
+            "deel": "Zaanstreek-Waterland",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 7,
+            "uitval": 1,
+            "op_tijd": 0,
+            "te_laat": 1,
+            "ingekort": 0,
+            "pct_uitval": 14.3,
+            "pct_op_tijd": 0.0,
+            "lijn": "19",
+            "naam": "",
+            "soort": "tram",
+            "deel": "Amsterdam",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 9,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4734,7 +5055,21 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "1",
+            "naam": "Hilversum Station – Hilversum Kerkelanden",
+            "soort": "bus",
+            "deel": "Gooi en Vechtstreek",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 7,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4748,7 +5083,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 3,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4762,7 +5097,21 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "3",
+            "naam": "Haarlem Schalkwijk – IJmuiden Rotonde Stadspark",
+            "soort": "bus",
+            "deel": "Haarlem-IJmond",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4790,7 +5139,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4818,7 +5167,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4846,7 +5195,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4860,7 +5209,21 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "14",
+            "naam": "Hoorn Station – Kersenboogerd – Hoorn Station",
+            "soort": "bus",
+            "deel": "Noord-Holland Noord",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4881,7 +5244,7 @@
             "ingekort": 0,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
-            "lijn": "22",
+            "lijn": "18",
             "naam": "",
             "soort": "bus",
             "deel": "Amsterdam",
@@ -4895,14 +5258,14 @@
             "ingekort": 0,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
-            "lijn": "24",
+            "lijn": "22",
             "naam": "",
-            "soort": "tram",
+            "soort": "bus",
             "deel": "Amsterdam",
             "weinig_ritten": true
           },
           {
-            "gemeten": 9,
+            "gemeten": 11,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4916,7 +5279,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 7,
+            "gemeten": 10,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4944,7 +5307,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 6,
+            "gemeten": 8,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -4979,6 +5342,34 @@
             "ingekort": 0,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
+            "lijn": "31",
+            "naam": "Den Helder Station Zuid – Den Helder Station",
+            "soort": "bus",
+            "deel": "Noord-Holland Noord",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "33",
+            "naam": "Den Helder Station – Den Helder Veerhaven",
+            "soort": "bus",
+            "deel": "Noord-Holland Noord",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 3,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
             "lijn": "36",
             "naam": "",
             "soort": "bus",
@@ -4986,7 +5377,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 6,
+            "gemeten": 8,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5000,7 +5391,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5014,7 +5405,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5035,6 +5426,20 @@
             "ingekort": 0,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
+            "lijn": "40",
+            "naam": "",
+            "soort": "bus",
+            "deel": "Amsterdam",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 2,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
             "lijn": "41",
             "naam": "",
             "soort": "bus",
@@ -5049,6 +5454,20 @@
             "ingekort": 0,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
+            "lijn": "42",
+            "naam": "",
+            "soort": "bus",
+            "deel": "Amsterdam",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 2,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
             "lijn": "43",
             "naam": "",
             "soort": "bus",
@@ -5056,7 +5475,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5077,6 +5496,62 @@
             "ingekort": 0,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
+            "lijn": "47",
+            "naam": "",
+            "soort": "bus",
+            "deel": "Amsterdam",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "48",
+            "naam": "",
+            "soort": "bus",
+            "deel": "Amsterdam",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "49",
+            "naam": "",
+            "soort": "bus",
+            "deel": "Amsterdam",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "62",
+            "naam": "",
+            "soort": "bus",
+            "deel": "Amsterdam",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 2,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
             "lijn": "63",
             "naam": "",
             "soort": "bus",
@@ -5085,6 +5560,34 @@
           },
           {
             "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "63",
+            "naam": "Zaandam De Vlinder – Assendelft",
+            "soort": "bus",
+            "deel": "Zaanstreek-Waterland",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "64",
+            "naam": "Zaandijk – Zaandam Kogerveld",
+            "soort": "bus",
+            "deel": "Zaanstreek-Waterland",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5112,7 +5615,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5127,6 +5630,20 @@
           },
           {
             "gemeten": 2,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "72",
+            "naam": "Beverwijk Station – Heemskerk Centrum",
+            "soort": "bus",
+            "deel": "Haarlem-IJmond",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 3,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5161,6 +5678,20 @@
             "ingekort": 0,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
+            "lijn": "75",
+            "naam": "Beverwijk Station – Wijk aan Zee Julianaplein",
+            "soort": "bus",
+            "deel": "Haarlem-IJmond",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 2,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
             "lijn": "80",
             "naam": "Zandvoort Centrum – Amsterdam Elandsgracht",
             "soort": "bus",
@@ -5182,7 +5713,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 5,
+            "gemeten": 6,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5210,7 +5741,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 1,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5218,9 +5749,37 @@
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
             "lijn": "104",
-            "naam": "Amsterdam Noord – Purmerend De Purmer",
+            "naam": "Hilversum Station – Nieuw Loosdrecht",
             "soort": "bus",
-            "deel": "Zaanstreek-Waterland",
+            "deel": "Gooi en Vechtstreek",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "106",
+            "naam": "Weesp – Hilversum via Nederhorst den Berg",
+            "soort": "bus",
+            "deel": "Gooi en Vechtstreek",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "108",
+            "naam": "Huizen Busstation – Hilversum Station",
+            "soort": "bus",
+            "deel": "Gooi en Vechtstreek",
             "weinig_ritten": true
           },
           {
@@ -5238,7 +5797,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5252,7 +5811,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5294,7 +5853,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5305,6 +5864,20 @@
             "naam": "Amsterdam Noord – Landsmeer",
             "soort": "bus",
             "deel": "Zaanstreek-Waterland",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "128",
+            "naam": "Hoorn Station – Noordbeemster Oosthuizerweg",
+            "soort": "bus",
+            "deel": "Noord-Holland Noord",
             "weinig_ritten": true
           },
           {
@@ -5336,7 +5909,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5350,7 +5923,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5371,6 +5944,20 @@
             "ingekort": 0,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
+            "lijn": "136",
+            "naam": "Midwoud Oostwouder Dorpsstraat – Hoorn Station",
+            "soort": "bus",
+            "deel": "Noord-Holland Noord",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 3,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
             "lijn": "139",
             "naam": "Hoorn Station – Medemblik Busstation",
             "soort": "bus",
@@ -5378,7 +5965,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5406,7 +5993,21 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "160",
+            "naam": "Alkmaar Station – Heerhugowaard De Draai",
+            "soort": "bus",
+            "deel": "Noord-Holland Noord",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 3,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5434,7 +6035,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5443,6 +6044,20 @@
             "pct_op_tijd": null,
             "lijn": "166",
             "naam": "Bergen Plein – Alkmaar Station",
+            "soort": "bus",
+            "deel": "Noord-Holland Noord",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "167",
+            "naam": "Castricum Station – Alkmaar Station",
             "soort": "bus",
             "deel": "Noord-Holland Noord",
             "weinig_ritten": true
@@ -5462,7 +6077,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 3,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5476,7 +6091,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5504,7 +6119,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 5,
+            "gemeten": 7,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5518,7 +6133,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5532,7 +6147,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 5,
+            "gemeten": 6,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5560,7 +6175,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 18,
+            "gemeten": 21,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5574,7 +6189,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 6,
+            "gemeten": 8,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5588,7 +6203,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5602,7 +6217,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 5,
+            "gemeten": 6,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5616,7 +6231,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5644,7 +6259,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 3,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5655,6 +6270,20 @@
             "naam": "",
             "soort": "bus",
             "deel": "Amsterdam",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "221",
+            "naam": "Huizen Busstation – Amsterdam Station Zuid",
+            "soort": "bus",
+            "deel": "Gooi en Vechtstreek",
             "weinig_ritten": true
           },
           {
@@ -5721,6 +6350,20 @@
             "ingekort": 0,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
+            "lijn": "269",
+            "naam": "Alkmaar Station – Oudkarspel [Sneldienst]",
+            "soort": "bus",
+            "deel": "Noord-Holland Noord",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
             "lijn": "271",
             "naam": "Amsterdam Gaasperplas – Aalsmeer Floraholland",
             "soort": "bus",
@@ -5728,7 +6371,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5742,7 +6385,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 7,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5756,7 +6399,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 3,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5770,7 +6413,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 5,
+            "gemeten": 7,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5784,7 +6427,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 6,
+            "gemeten": 8,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5798,7 +6441,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 6,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5812,7 +6455,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5826,7 +6469,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5840,7 +6483,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5854,7 +6497,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5882,7 +6525,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5896,7 +6539,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5910,7 +6553,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 3,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5924,7 +6567,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5938,7 +6581,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5952,7 +6595,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5966,7 +6609,21 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 5,
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "360",
+            "naam": "",
+            "soort": "bus",
+            "deel": "Amsterdam",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 7,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5980,7 +6637,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5994,7 +6651,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 7,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6008,7 +6665,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6022,7 +6679,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 3,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6036,7 +6693,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 6,
+            "gemeten": 8,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6050,7 +6707,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6064,7 +6721,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6092,7 +6749,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 10,
+            "gemeten": 11,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6109,8 +6766,8 @@
       },
       {
         "naam": "Zuidoost-Brabant",
-        "lijnen_gemeten": 7,
-        "gemeten": 11,
+        "lijnen_gemeten": 19,
+        "gemeten": 30,
         "uitval": 0,
         "op_tijd": 0,
         "te_laat": 0,
@@ -6118,7 +6775,7 @@
         "pct_uitval": 0.0,
         "pct_op_tijd": null,
         "vandaag": {
-          "gemeten": 11,
+          "gemeten": 30,
           "uitval": 0,
           "op_tijd": 0,
           "te_laat": 0,
@@ -6129,7 +6786,7 @@
         "dagen": [
           {
             "datum": "2026-12-01",
-            "ritten": 11,
+            "ritten": 30,
             "uitval": 0,
             "te_laat": 0,
             "lijnen": []
@@ -6140,8 +6797,8 @@
             "naam": "Zuidoost-Brabant",
             "vervoerder": "Hermes",
             "opdrachtgever": "Provincie Noord-Brabant",
-            "lijnen_gemeten": 7,
-            "gemeten": 11,
+            "lijnen_gemeten": 19,
+            "gemeten": 30,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6152,7 +6809,21 @@
         ],
         "lijnen": [
           {
-            "gemeten": 2,
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "2",
+            "naam": "Eindhoven Blixembosch Oost – Station",
+            "soort": "bus",
+            "deel": "Zuidoost-Brabant",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 3,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6166,7 +6837,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6187,8 +6858,120 @@
             "ingekort": 0,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
+            "lijn": "6",
+            "naam": "Nuenen – Eindhoven Station",
+            "soort": "bus",
+            "deel": "Zuidoost-Brabant",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 2,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
             "lijn": "8",
             "naam": "Acht – Station",
+            "soort": "bus",
+            "deel": "Zuidoost-Brabant",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "14",
+            "naam": "Veldhoven Zilverackers – Eindhoven Station",
+            "soort": "bus",
+            "deel": "Zuidoost-Brabant",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "15",
+            "naam": "Veldhoven Abdijlaan – Eindhoven Station",
+            "soort": "bus",
+            "deel": "Zuidoost-Brabant",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "17",
+            "naam": "Eindhoven Kortonjolaan – Station",
+            "soort": "bus",
+            "deel": "Zuidoost-Brabant",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "317",
+            "naam": "Dommelen – Valkenswaard – Eindhoven Station",
+            "soort": "bus",
+            "deel": "Zuidoost-Brabant",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "318",
+            "naam": "Luyksgestel – Valkenswaard – Eindhoven Station",
+            "soort": "bus",
+            "deel": "Zuidoost-Brabant",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "319",
+            "naam": "Reusel – Eersel – Eindhoven Station",
+            "soort": "bus",
+            "deel": "Zuidoost-Brabant",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "320",
+            "naam": "Helmond Station – Asten – Eindhoven Station",
             "soort": "bus",
             "deel": "Zuidoost-Brabant",
             "weinig_ritten": true
@@ -6208,7 +6991,21 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "324",
+            "naam": "Geldrop Coevering – Eindhoven Station",
+            "soort": "bus",
+            "deel": "Zuidoost-Brabant",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 3,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6222,7 +7019,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6231,6 +7028,34 @@
             "pct_op_tijd": null,
             "lijn": "402",
             "naam": "Veldhoven Zonderwijk – Eindhoven Station",
+            "soort": "bus",
+            "deel": "Zuidoost-Brabant",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 2,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "403",
+            "naam": "Veldhoven de Dom/Berg – Eindhoven Station",
+            "soort": "bus",
+            "deel": "Zuidoost-Brabant",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "404",
+            "naam": "Nuenen – Summa College – Eindhoven Station",
             "soort": "bus",
             "deel": "Zuidoost-Brabant",
             "weinig_ritten": true
@@ -6253,8 +7078,8 @@
       },
       {
         "naam": "Twente",
-        "lijnen_gemeten": 15,
-        "gemeten": 23,
+        "lijnen_gemeten": 21,
+        "gemeten": 36,
         "uitval": 0,
         "op_tijd": 0,
         "te_laat": 0,
@@ -6262,7 +7087,7 @@
         "pct_uitval": 0.0,
         "pct_op_tijd": null,
         "vandaag": {
-          "gemeten": 23,
+          "gemeten": 36,
           "uitval": 0,
           "op_tijd": 0,
           "te_laat": 0,
@@ -6273,7 +7098,7 @@
         "dagen": [
           {
             "datum": "2026-12-01",
-            "ritten": 23,
+            "ritten": 36,
             "uitval": 0,
             "te_laat": 0,
             "lijnen": []
@@ -6284,8 +7109,8 @@
             "naam": "Twente",
             "vervoerder": "Arriva",
             "opdrachtgever": "Provincie Overijssel",
-            "lijnen_gemeten": 15,
-            "gemeten": 23,
+            "lijnen_gemeten": 21,
+            "gemeten": 36,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6296,7 +7121,7 @@
         ],
         "lijnen": [
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6310,7 +7135,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6366,7 +7191,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6380,7 +7205,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 3,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6394,7 +7219,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 3,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6443,6 +7268,20 @@
             "ingekort": 0,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
+            "lijn": "51",
+            "naam": "Hengelo – Almelo",
+            "soort": "bus",
+            "deel": "Twente",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
             "lijn": "53",
             "naam": "Hengelo – Eibergen",
             "soort": "bus",
@@ -6450,7 +7289,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6464,7 +7303,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6499,8 +7338,78 @@
             "ingekort": 0,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
+            "lijn": "65",
+            "naam": "Hengelo – Tubbergen",
+            "soort": "bus",
+            "deel": "Twente",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "66",
+            "naam": "Overdinkel – Almelo",
+            "soort": "bus",
+            "deel": "Twente",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
             "lijn": "80",
             "naam": "Hardenberg – Westerhaar",
+            "soort": "bus",
+            "deel": "Twente",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "83",
+            "naam": "Vriezenveen – Almelo",
+            "soort": "bus",
+            "deel": "Twente",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "95",
+            "naam": "Borculo – Almelo",
+            "soort": "bus",
+            "deel": "Twente",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "97",
+            "naam": "Haaksbergen – Holten",
             "soort": "bus",
             "deel": "Twente",
             "weinig_ritten": true
