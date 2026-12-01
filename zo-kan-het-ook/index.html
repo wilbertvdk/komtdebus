@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zo kan het ook – berichten van vervoerders naast de schrijfwijzer | Komt de bus?</title>
+<meta name="description" content="Wat de vervoerder op het scherm bij de halte zet als een bus uitvalt, en hoe het duidelijker kan. Per concessie: hoe vaak volgt een bericht de schrijfwijzer van DOVA?">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://komtdebus.nl/zo-kan-het-ook/">
+<meta property="og:title" content="Zo kan het ook: berichten van vervoerders naast de schrijfwijzer">
+<meta property="og:description" content="Wat de vervoerder op het scherm bij de halte zet als een bus uitvalt, en hoe het duidelijker kan.">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:image" content="https://komtdebus.nl/og-image.jpg?v=5">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root {
+  --bg: #fafaf7; --surface: #ffffff; --text: #1c1f23; --muted: #555c66; --border: #d5d8dc;
+  --accent: #0b5cad; --goed: #2e7d32; --goed-bg: #eef6ee; --track: #e6e8ea;
+  /* het scherm bij de halte is in beide thema's donker */
+  --scherm-bg: #0f1418; --scherm-rand: #2a3138; --scherm-tekst: #ffc247; --scherm-dim: #8a7a52;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14171a; --surface: #1d2126; --text: #e8eaed; --muted: #a9b0b8; --border: #3a4048;
+    --accent: #7ab7f0; --goed: #5fb862; --goed-bg: #1c2a1e; --track: #2b3036;
+    --scherm-bg: #0a0d10; --scherm-rand: #3a4048;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.binnen { max-width: 760px; margin: 0 auto; padding-left: 16px; padding-right: 16px; }
+
+nav.snel { border-bottom: 1px solid var(--border); background: var(--bg); }
+nav.snel .binnen { display: flex; flex-wrap: wrap; gap: 6px 22px; padding-top: 14px; padding-bottom: 14px; font-size: 1.15rem; }
+nav.snel a { text-decoration: none; }
+nav.snel a[aria-current] { color: var(--text); font-weight: 600; border-bottom: 2px solid var(--accent); }
+
+main.binnen { padding-top: 24px; padding-bottom: 48px; }
+h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 12px; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 44px 0 12px; }
+p { margin: 0 0 12px; }
+.lead { font-size: 1.1rem; }
+.muted { color: var(--muted); }
+.klein { font-size: 0.9rem; }
+.uitleg { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; margin: 16px 0 8px; }
+.uitleg > :last-child { margin-bottom: 0; }
+
+.tabel-wrap { overflow-x: auto; }
+table.conc { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+table.conc th, table.conc td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+table.conc th { font-size: 0.85rem; color: var(--muted); font-weight: 600; }
+table.conc .num { text-align: right; white-space: nowrap; }
+table.conc tr.regio td { padding-top: 18px; font-weight: 600; border-bottom: 0; }
+table.conc .wie { display: block; color: var(--muted); font-size: 0.85rem; }
+table.conc .mini { width: 90px; height: 10px; background: var(--track); border-radius: 3px; overflow: hidden; border: 1px solid var(--border); }
+table.conc .mini span { display: block; height: 100%; background: var(--goed); }
+@media (max-width: 520px) { table.conc .col-balk { display: none; } }
+.chip { display: inline-block; font-size: 0.8rem; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 0 8px; }
+details.vorige { margin-top: 16px; }
+details.vorige summary { cursor: pointer; }
+
+.voorbeeld { padding: 28px 0; border-top: 1px solid var(--border); display: grid; gap: 14px; }
+.voorbeeld:first-of-type { border-top: 0; }
+.kop { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.kop h3 { margin: 0; font-size: 1.1rem; }
+.kop .wanneer { color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+.kop .link { margin-left: auto; font-size: 0.9rem; }
+.paar { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.paar > * { min-width: 0; }
+@media (max-width: 620px) { .paar { grid-template-columns: 1fr; } }
+.label { font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; font-weight: 600; }
+.beter-kop { color: var(--goed); }
+.scherm { background: var(--scherm-bg); border: 6px solid var(--scherm-rand); border-radius: 6px; color: var(--scherm-tekst);
+  font: 0.95rem/1.45 var(--mono); padding: 12px 14px; margin: 0; overflow-wrap: anywhere; }
+.scherm .bron { display: block; color: var(--scherm-dim); font-size: 0.78rem; margin-top: 8px; }
+.beter { background: var(--goed-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin: 0; font-size: 1.02rem; overflow-wrap: anywhere; }
+.waarom { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.waarom li { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: baseline; }
+.pagina { font-size: 0.78rem; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px; padding: 0 8px; min-width: 3.6em; text-align: center; }
+footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--muted); }
+:target { scroll-margin-top: 12px; }
+</style>
+</head>
+<body>
+
+<nav class="snel" aria-label="Menu"><div class="binnen">
+  <a href="../#regios">Regio's</a><a href="../#melden">Melden</a><a href="./" aria-current="page">Zo kan het ook</a><a href="../#meer">Meer weten</a>
+</div></nav>
+
+<main class="binnen">
+<noscript><p class="uitleg">Voor deze pagina is JavaScript nodig om de cijfers en voorbeelden te tonen.</p></noscript>
+  <h1>Zo kan het ook</h1>
+  <p class="lead">Valt een bus uit of vervalt een halte, dan zet de vervoerder een bericht op het scherm bij de halte en in de apps. Ik leg al die berichten naast de schrijfwijzer van DOVA. Hier zie je hoe vaak ze alle richtlijnen volgen, en per vervoerder een recent bericht met hoe het ook kan.</p>
+
+  <h2 id="cijfers">Hoe vaak volgt een bericht alle richtlijnen?</h2>
+  <div id="cijfers-box"><p class="muted">Gegevens laden…</p></div>
+
+  <div class="uitleg">
+    <p>Hoe je zo'n bericht schrijft, staat in de <a href="https://dova.nu" rel="noopener">Schrijfwijzer &amp; tekststrategie RAOV</a> van DOVA (versie 2.1, oktober 2026). Dat is een landelijke richtlijn, geen afspraak uit de concessie. De paginanummers bij de voorbeelden verwijzen ernaar.</p>
+    <p class="muted klein">De betere tekst gebruikt alleen wat in het bericht zelf staat. Wat er echt aan de hand was, weet alleen de vervoerder.</p>
+  </div>
+
+  <h2 id="voorbeelden">Recente voorbeelden</h2>
+  <p class="muted klein">Steeds één bericht per concessie, nieuwste eerst.</p>
+  <div id="voorbeelden-box"></div>
+</main>
+
+<footer class="binnen">
+  <p><a href="../">Komt de bus?</a> · Wilbert van der Kruk · <a href="mailto:pers@komtdebus.nl">pers@komtdebus.nl</a></p>
+</footer>
+
+<script>
+"use strict";
+function el(tag, opts, kinderen) {
+  const e = document.createElement(tag);
+  if (opts) {
+    if (opts.cls) e.className = opts.cls;
+    if (opts.text != null) e.textContent = opts.text;
+    if (opts.attrs) for (const k of Object.keys(opts.attrs)) e.setAttribute(k, opts.attrs[k]);
+  }
+  (kinderen || []).forEach(function (k) { if (k) e.appendChild(k); });
+  return e;
+}
+function leeg(n) { while (n.firstChild) n.removeChild(n.firstChild); }
+const MND = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"];
+function datumTekst(iso) { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || ""); return m ? parseInt(m[3], 10) + " " + MND[+m[2] - 1] : ""; }
+
+function maandTabel(m, min) {
+  const rijen = [];
+  let regio = null;
+  m.concessies.forEach(function (c) {
+    if (c.regio !== regio) {
+      regio = c.regio;
+      rijen.push(el("tr", { cls: "regio" }, [el("td", { text: regio, attrs: { colspan: "4" } })]));
+    }
+    const naam = el("td", { text: c.concessie }, [el("span", { cls: "wie", text: c.vervoerder })]);
+    let tekstenCel, goedCel, balk;
+    if (!c.teksten) {
+      rijen.push(el("tr", null, [naam, el("td", { cls: "num", text: "geen berichten", attrs: { colspan: "2" } }), el("td", { cls: "col-balk" })]));
+      return;
+    }
+    tekstenCel = el("td", { cls: "num", text: String(c.teksten) });
+    if (c.pct == null) {
+      goedCel = el("td", { cls: "num" }, [el("span", { cls: "chip", text: "te weinig" })]);
+      balk = el("td", { cls: "col-balk" });
+    } else {
+      goedCel = el("td", { cls: "num", text: c.alle_richtlijnen + " (" + c.pct + "%)" });
+      const span = el("span"); span.style.width = c.pct + "%";
+      const mini = el("div", { cls: "mini", attrs: { role: "img", "aria-label": c.pct + " procent" } }, [span]);
+      balk = el("td", { cls: "col-balk" }, [mini]);
+    }
+    rijen.push(el("tr", null, [naam, tekstenCel, goedCel, balk]));
+  });
+  return el("div", { cls: "tabel-wrap" }, [el("table", { cls: "conc" }, [
+    el("thead", null, [el("tr", null, [el("th", { text: "Concessie" }), el("th", { cls: "num", text: "Berichten" }),
+      el("th", { cls: "num", text: "Alle richtlijnen" }), el("th", { cls: "col-balk" })])]),
+    el("tbody", null, rijen)])]);
+}
+
+function renderCijfers(data) {
+  const box = document.getElementById("cijfers-box");
+  leeg(box);
+  const t = data && data.taaltoets;
+  if (!t || !t.maanden || !t.maanden.length) {
+    box.appendChild(el("p", { cls: "muted", text: "De cijfers zijn er nu even niet." }));
+    return;
+  }
+  t.maanden.forEach(function (m, i) {
+    const kop = m.naam.charAt(0).toUpperCase() + m.naam.slice(1) + (m.lopend ? ", tot en met " + datumTekst(m.tot) : "");
+    if (i === 0) {
+      box.appendChild(el("h3", { text: kop, attrs: { style: "margin:0 0 4px;font-size:1.05rem" } }));
+      box.appendChild(maandTabel(m, t.min_teksten));
+    } else {
+      box.appendChild(el("details", { cls: "vorige" }, [el("summary", { text: kop }), maandTabel(m, t.min_teksten)]));
+    }
+  });
+  box.appendChild(el("p", { cls: "muted klein", attrs: { style: "margin-top:10px" },
+    text: "Elke tekst telt één keer, ook als de vervoerder hem vaker stuurde. Getoetst zijn de richtlijnen die je zonder twijfel in een tekst herkent, zoals “bus 5” in plaats van “lijn 5”, de richting, “tot” bij een tijd en geen afkortingen. Bij een bericht als “Tram 5 stopt hier niet” vraag ik niet om de richting: die is op het scherm van die halte duidelijk. Onder " + t.min_teksten + " verschillende teksten in een maand geef ik geen percentage. Van Arriva en EBS heb ik de berichten pas sinds 26 november." }));
+}
+
+function voorbeeldKaart(v) {
+  const waarom = el("ul", { cls: "waarom" }, v.waarom.map(function (w) {
+    return el("li", null, [el("span", { cls: "pagina", text: w.pagina }), el("span", { text: w.tekst })]);
+  }));
+  const bron = el("span", { cls: "bron", text: v.vervoerder + " · " + datumTekst(v.datum) + (v.tijd ? " " + v.tijd : "") });
+  return el("article", { cls: "voorbeeld", attrs: { id: v.id } }, [
+    el("div", { cls: "kop" }, [
+      el("h3", { text: v.titel }),
+      el("span", { cls: "wanneer", text: v.concessie + " · " + v.vervoerder + " · " + datumTekst(v.datum) }),
+      el("a", { cls: "link", text: "Link", attrs: { href: "#" + v.id } })]),
+    el("div", { cls: "paar" }, [
+      el("div", null, [el("p", { cls: "label", text: "Op het scherm" }), el("p", { cls: "scherm", text: v.scherm }, [bron])]),
+      el("div", null, [el("p", { cls: "label beter-kop", text: "Zo kan het ook" }), el("p", { cls: "beter", text: v.beter })])]),
+    waarom,
+    v.noot ? el("p", { cls: "muted klein", attrs: { style: "margin:0" }, text: v.noot }) : null]);
+}
+
+function renderVoorbeelden(lijst) {
+  const box = document.getElementById("voorbeelden-box");
+  leeg(box);
+  if (!lijst || !lijst.length) { box.appendChild(el("p", { cls: "muted", text: "Er zijn nog geen voorbeelden." })); return; }
+  lijst.forEach(function (v) { box.appendChild(voorbeeldKaart(v)); });
+  if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
+}
+
+const DATA_SERVER = "https://data.komtdebus.nl/data.json";
+function haalJson(url, wachtMs) {
+  const stop = typeof AbortController === "function" ? new AbortController() : null;
+  const klok = stop && wachtMs ? setTimeout(function () { stop.abort(); }, wachtMs) : null;
+  return fetch(url, { cache: "no-store", signal: stop ? stop.signal : undefined })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .finally(function () { if (klok) clearTimeout(klok); });
+}
+const lokaal = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+(lokaal ? haalJson("../data.json") : haalJson(DATA_SERVER, 4000).catch(function () { return haalJson("../data.json"); }))
+  .then(renderCijfers).catch(function () { renderCijfers(null); });
+haalJson("voorbeelden.json").then(function (d) { renderVoorbeelden(d.voorbeelden); }).catch(function () { renderVoorbeelden(null); });
+</script>
+</body>
+</html>

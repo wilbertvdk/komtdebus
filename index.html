@@ -237,6 +237,8 @@ table.meld-tabel .app { display: block; color: var(--muted); font-size: 0.85rem;
 #meld-lijst h3 { margin: 20px 0 4px; }
 #meld-lijst details { margin-top: 10px; }
 #meld-lijst summary { color: var(--accent); cursor: pointer; }
+.zko-scherm { background: #0f1418; border: 6px solid #2a3138; border-radius: 6px; color: #ffc247; font: 0.9rem/1.45 ui-monospace, "SF Mono", Menlo, Consolas, monospace; padding: 10px 12px; margin: 0 0 10px; overflow-wrap: anywhere; }
+.zko-beter { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; margin: 0 0 10px; overflow-wrap: anywhere; }
 footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--muted); }
 </style>
 </head>
@@ -255,7 +257,7 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
 </header>
 
 <nav class="snel" aria-label="Op deze pagina"><div class="binnen">
-  <a href="#lijnen" id="nav-lijnen">Vier lijnen</a><a href="#provincie" id="nav-provincie">Vandaag</a><a href="#melden">Melden</a><a href="#meer">Meer weten</a>
+  <a href="#lijnen" id="nav-lijnen">Vier lijnen</a><a href="#provincie" id="nav-provincie">Vandaag</a><a href="#melden">Melden</a><a href="zo-kan-het-ook/">Zo kan het ook</a><a href="#meer">Meer weten</a>
 </div></nav>
 
 <main class="binnen">
@@ -308,6 +310,7 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
 
 <section id="meer" aria-labelledby="h-meer">
   <h2 id="h-meer">Meer weten</h2>
+  <div class="box" id="zko-blok" hidden></div>
   <details id="methode">
     <summary>Hoe ik meet, en de norm</summary>
     <div class="box" id="status"><div id="status-box"><p class="muted">Gegevens laden…</p></div></div>
@@ -1220,6 +1223,19 @@ const lokaal = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
     ]));
     document.getElementById("dagen").hidden = true;
   });
+
+// 'Zo kan het ook': het nieuwste voorbeeld uit zo-kan-het-ook/voorbeelden.json, met een link naar de pagina.
+fetch("zo-kan-het-ook/voorbeelden.json", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+  const v = d && d.voorbeelden && d.voorbeelden[0];
+  const box = document.getElementById("zko-blok");
+  if (!v || !box) return;
+  box.appendChild(el("h3", { text: "Zo kan het ook" }));
+  box.appendChild(el("p", { cls: "muted", text: v.vervoerder + ", " + v.concessie + ": een bericht op het scherm bij de halte, en hoe het duidelijker kan." }));
+  box.appendChild(el("p", { cls: "zko-scherm", text: v.scherm }));
+  box.appendChild(el("p", { cls: "zko-beter", text: v.beter }));
+  box.appendChild(el("p", { attrs: { style: "margin:0" } }, [el("a", { text: "Waarom dit beter is, en hoe vaak berichten de schrijfwijzer volgen", attrs: { href: "zo-kan-het-ook/#" + v.id } })]));
+  box.hidden = false;
+}).catch(function () {});
 </script>
 </body>
 </html>
