@@ -221,5 +221,6 @@ const lokaal = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
   .then(renderCijfers).catch(function () { renderCijfers(null); });
 haalJson("voorbeelden.json").then(function (d) { renderVoorbeelden(d.voorbeelden); }).catch(function () { renderVoorbeelden(null); });
 </script>
+<script data-goatcounter="https://komtdebus.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
