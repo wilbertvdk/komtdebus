@@ -1077,22 +1077,71 @@ function regioDagen(g, data) {
 // Uitval per regio (data.regios, vanaf 1 december 2026): vervangt de vier lijnen. Zie site_regios.py.
 const REGIO_KOP = { "Utrecht": "Provincie Utrecht" };
 function lijnLabel(r) { return (r.soort && r.soort !== "bus" ? r.soort + " " : "") + r.lijn; }
+// Tabel per lijn: standaard op lijnnummer, met een zoekveld; klik op een kolomkop om anders te sorteren.
+const REGIO_KOLOMMEN = [
+  { t: "Lijn", sort: function (a, b) { return opLijnnummer(a, b) || (a.naam || "").localeCompare(b.naam || "", "nl"); } },
+  { t: "Ritten", num: function (r) { return r.gemeten; } },
+  { t: "Uitgevallen", num: function (r) { return r.pct_uitval || 0; } },
+  { t: "Op tijd gemeld", num: function (r) { return r.uitval ? r.pct_op_tijd : null; } },
+];
 function regioTabel(rijen, metDeel) {
+  const staat = { kolom: 0, richting: 1, zoek: "" };
   const body = el("tbody");
-  rijen.forEach(function (r) {
-    const sub = [r.naam, metDeel ? r.deel : null].filter(Boolean).join(" · ");
-    body.appendChild(el("tr", null, [
-      el("td", null, [el("strong", { text: lijnLabel(r) + " " }), el("span", { cls: "muted", text: sub })]),
-      el("td", { cls: r.weinig_ritten ? "zwak" : "", text: aantal(r.gemeten) }),
-      el("td", { cls: r.weinig_ritten ? "zwak" : "", text: r.uitval ? aantal(r.uitval) + " (" + procent(r.pct_uitval) + ")" : "0" }),
-      el("td", { cls: r.weinig_ritten ? "zwak" : "", text: r.uitval ? procent(r.pct_op_tijd) : "–" }),
-    ]));
+  const kopCellen = REGIO_KOLOMMEN.map(function (k, i) {
+    const th = el("th", { text: k.t, attrs: { scope: "col", tabindex: "0", style: "cursor:pointer" } });
+    function kies() {
+      if (staat.kolom === i) staat.richting = -staat.richting;
+      else { staat.kolom = i; staat.richting = i === 0 || i === 3 ? 1 : -1; }
+      teken();
+    }
+    th.addEventListener("click", kies);
+    th.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); kies(); } });
+    return th;
   });
-  return el("div", { cls: "scroll", attrs: { style: "border:0;background:transparent" } }, [el("table", { cls: "prov regio-tabel" }, [
-    el("thead", null, [el("tr", null, [
-      el("th", { text: "Lijn", attrs: { scope: "col" } }), el("th", { text: "Ritten", attrs: { scope: "col" } }),
-      el("th", { text: "Uitgevallen", attrs: { scope: "col" } }), el("th", { text: "Op tijd gemeld", attrs: { scope: "col" } })])]),
-    body])]);
+  const zoek = el("input", { attrs: { type: "search", placeholder: "Zoek een lijn of plaats", "aria-label": "Zoek een lijn of plaats",
+    style: "font:inherit;padding:6px 10px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text);width:100%;max-width:280px" } });
+  zoek.addEventListener("input", function () { staat.zoek = zoek.value; teken(); });
+  const uitleg = el("p", { cls: "muted klein" });
+  function past(r, z) {
+    if (!z) return true;
+    const lijn = String(r.lijn).toLowerCase();
+    return lijn.startsWith(z) || lijnLabel(r).toLowerCase().startsWith(z) || (r.naam || "").toLowerCase().includes(z) ||
+      (metDeel && (r.deel || "").toLowerCase().includes(z));
+  }
+  function teken() {
+    leeg(body);
+    const z = staat.zoek.trim().toLowerCase().replace(/^(lijn|bus)\s+/, "");
+    const k = REGIO_KOLOMMEN[staat.kolom];
+    const lijst = rijen.filter(function (r) { return past(r, z); }).sort(k.sort ? function (a, b) { return staat.richting * k.sort(a, b); } :
+      function (a, b) {
+        const wa = k.num(a), wb = k.num(b);
+        return ((a.weinig_ritten ? 1 : 0) - (b.weinig_ritten ? 1 : 0)) || ((wa == null) - (wb == null)) ||
+          staat.richting * (wa - wb) || opLijnnummer(a, b);
+      });
+    kopCellen.forEach(function (th, i) {
+      if (i === staat.kolom) th.setAttribute("aria-sort", staat.richting > 0 ? "ascending" : "descending");
+      else th.removeAttribute("aria-sort");
+      th.textContent = REGIO_KOLOMMEN[i].t + (i === staat.kolom ? (staat.richting > 0 ? " ▲" : " ▼") : "");
+    });
+    lijst.forEach(function (r) {
+      const sub = [r.naam, metDeel ? r.deel : null].filter(Boolean).join(" · ");
+      body.appendChild(el("tr", null, [
+        el("td", null, [el("strong", { text: lijnLabel(r) + " " }), el("span", { cls: "muted", text: sub })]),
+        el("td", { cls: r.weinig_ritten ? "zwak" : "", text: aantal(r.gemeten) }),
+        el("td", { cls: r.weinig_ritten ? "zwak" : "", text: r.uitval ? aantal(r.uitval) + " (" + procent(r.pct_uitval) + ")" : "0" }),
+        el("td", { cls: r.weinig_ritten ? "zwak" : "", text: r.uitval ? procent(r.pct_op_tijd) : "–" }),
+      ]));
+    });
+    if (!lijst.length) body.appendChild(el("tr", null, [el("td", { cls: "muted", text: "Geen lijn gevonden.", attrs: { colspan: "4" } })]));
+    uitleg.textContent = (staat.kolom === 0 ? "Op lijnnummer. " : "") + "Klik op een kolomkop om anders te sorteren." +
+      " Lijnen met minder dan 50 ritten staan in grijs" + (staat.kolom === 0 ? "." : ", onderaan.");
+  }
+  teken();
+  return el("div", null, [
+    el("p", { attrs: { style: "margin:8px 0" } }, [zoek]),
+    el("div", { cls: "scroll", attrs: { style: "border:0;background:transparent" } }, [el("table", { cls: "prov regio-tabel" }, [
+      el("thead", null, [el("tr", null, kopCellen)]), body])]),
+    uitleg]);
 }
 function deelTabel(delen) {
   const body = el("tbody");
@@ -1160,7 +1209,6 @@ function renderRegios(data) {
     if (g.delen.length > 1) meer.appendChild(deelTabel(g.delen));
     meer.appendChild(el("h4", { text: "Per lijn, " + periodeKort(mp.van, mp.tot) }));
     meer.appendChild(regioTabel(g.lijnen, g.delen.length > 1));
-    meer.appendChild(el("p", { cls: "muted klein", text: "Meeste uitval eerst. Lijnen met minder dan 50 ritten staan onderaan, in grijs." }));
     lijst.appendChild(meer);
   });
 }
