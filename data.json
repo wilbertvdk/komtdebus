@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-03T07:20:07+01:00",
+  "bijgewerkt": "2026-12-03T07:35:07+01:00",
   "meetperiode": {
     "van": "2026-12-01",
     "tot": "2026-12-03"
@@ -10,10 +10,10 @@
   },
   "lijnen": {
     "272": {
-      "gepland": 34,
-      "gemeten": 34,
+      "gepland": 35,
+      "gemeten": 35,
       "aantal": {
-        "gereden": 34,
+        "gereden": 35,
         "ingekort": 0,
         "uitval, op tijd": 0,
         "uitval, te laat": 0,
@@ -30,7 +30,7 @@
       "meldnorm": null,
       "meetperiode": {
         "van": "2026-12-01",
-        "tot": "2026-12-02"
+        "tot": "2026-12-03"
       },
       "dicht": []
     },
@@ -113,10 +113,10 @@
       "dicht": []
     },
     "376": {
-      "gepland": 276,
-      "gemeten": 276,
+      "gepland": 278,
+      "gemeten": 278,
       "aantal": {
-        "gereden": 272,
+        "gereden": 274,
         "ingekort": 0,
         "uitval, op tijd": 2,
         "uitval, te laat": 2,
@@ -245,6 +245,16 @@
     },
     {
       "datum": "2026-12-03",
+      "lijn": "272",
+      "gereden": 1,
+      "ingekort": 0,
+      "uitval, op tijd": 0,
+      "uitval, te laat": 0,
+      "niet gemeld": 0,
+      "geen meting": 0
+    },
+    {
+      "datum": "2026-12-03",
       "lijn": "302",
       "gereden": 1,
       "ingekort": 0,
@@ -256,7 +266,7 @@
     {
       "datum": "2026-12-03",
       "lijn": "376",
-      "gereden": 4,
+      "gereden": 6,
       "ingekort": 0,
       "uitval, op tijd": 0,
       "uitval, te laat": 0,
@@ -267,9 +277,9 @@
   "stakingsdagen": {},
   "meetdekking": {
     "van": "2026-12-01T00:00:58+01:00",
-    "tot": "2026-12-03T07:19:31+01:00",
-    "gelukt": 1640,
-    "verwacht": 1660,
+    "tot": "2026-12-03T07:33:31+01:00",
+    "gelukt": 1647,
+    "verwacht": 1667,
     "aandeel": 0.988
   },
   "haltesluitingen": [
@@ -384,7 +394,7 @@
         },
         {
           "eerst_gezien": "2026-11-27T18:50+01:00",
-          "laatst_gezien": "2026-12-03T07:17+01:00",
+          "laatst_gezien": "2026-12-03T07:29+01:00",
           "kop": "U-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.",
           "tekst": "Oorzaak : onbekend \nEffect : \nMaatregelen : \nU-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.\n",
           "geldig_van": "2026-12-05T06:00+01:00",
@@ -397,13 +407,22 @@
     "dagen": [
       {
         "datum": "2026-12-03",
-        "lijnen_gemeten": 66,
+        "lijnen_gemeten": 78,
         "totaal": {
-          "ritten": 182,
-          "uitval": 0,
+          "ritten": 255,
+          "uitval": 1,
           "te_laat": 0
         },
-        "lijnen": []
+        "lijnen": [
+          {
+            "lijn": "195",
+            "naam": "Utrecht – Benschop",
+            "gevolgd": false,
+            "ritten": 2,
+            "uitval": 1,
+            "te_laat": 0
+          }
+        ]
       },
       {
         "datum": "2026-12-02",
@@ -3469,32 +3488,42 @@
       {
         "naam": "Utrecht",
         "lijnen_gemeten": 97,
-        "gemeten": 13289,
-        "uitval": 174,
-        "op_tijd": 103,
+        "gemeten": 13358,
+        "uitval": 175,
+        "op_tijd": 104,
         "te_laat": 71,
-        "ingekort": 127,
+        "ingekort": 131,
         "pct_uitval": 1.3,
-        "pct_op_tijd": 59.2,
-        "haltes": 7834,
-        "haltes_op_tijd": 6779,
-        "pct_norm": 86.5,
+        "pct_op_tijd": 59.4,
+        "haltes": 7890,
+        "haltes_op_tijd": 6810,
+        "pct_norm": 86.3,
         "vandaag": {
-          "gemeten": 170,
-          "uitval": 0,
-          "op_tijd": 0,
+          "gemeten": 239,
+          "uitval": 1,
+          "op_tijd": 1,
           "te_laat": 0,
-          "ingekort": 9,
-          "pct_uitval": 0.0,
-          "pct_op_tijd": null
+          "ingekort": 13,
+          "pct_uitval": 0.4,
+          "pct_op_tijd": 100.0
         },
         "dagen": [
           {
             "datum": "2026-12-03",
-            "ritten": 170,
-            "uitval": 0,
+            "ritten": 239,
+            "uitval": 1,
             "te_laat": 0,
-            "lijnen": []
+            "lijnen": [
+              {
+                "lijn": "195",
+                "naam": "Utrecht – Benschop",
+                "soort": "bus",
+                "deel": "Utrecht Buiten",
+                "ritten": 2,
+                "uitval": 1,
+                "te_laat": 0
+              }
+            ]
           },
           {
             "datum": "2026-12-02",
@@ -4230,37 +4259,37 @@
             "vervoerder": "Transdev",
             "opdrachtgever": "Provincie Utrecht",
             "lijnen_gemeten": 44,
-            "gemeten": 6265,
+            "gemeten": 6295,
             "uitval": 71,
             "op_tijd": 28,
             "te_laat": 43,
-            "ingekort": 53,
+            "ingekort": 54,
             "pct_uitval": 1.1,
             "pct_op_tijd": 39.4,
-            "haltes": 3118,
-            "haltes_op_tijd": 2364,
-            "pct_norm": 75.8
+            "haltes": 3150,
+            "haltes_op_tijd": 2371,
+            "pct_norm": 75.3
           },
           {
             "naam": "Utrecht Buiten",
             "vervoerder": "Keolis",
             "opdrachtgever": "Provincie Utrecht",
             "lijnen_gemeten": 53,
-            "gemeten": 7024,
-            "uitval": 103,
-            "op_tijd": 75,
+            "gemeten": 7063,
+            "uitval": 104,
+            "op_tijd": 76,
             "te_laat": 28,
-            "ingekort": 74,
+            "ingekort": 77,
             "pct_uitval": 1.5,
-            "pct_op_tijd": 72.8,
-            "haltes": 4716,
-            "haltes_op_tijd": 4415,
+            "pct_op_tijd": 73.1,
+            "haltes": 4740,
+            "haltes_op_tijd": 4439,
             "pct_norm": 93.6
           }
         ],
         "lijnen": [
           {
-            "gemeten": 272,
+            "gemeten": 273,
             "uitval": 14,
             "op_tijd": 12,
             "te_laat": 2,
@@ -4294,7 +4323,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 265,
+            "gemeten": 268,
             "uitval": 8,
             "op_tijd": 7,
             "te_laat": 1,
@@ -4306,6 +4335,23 @@
             "pct_norm": 92.2,
             "lijn": "326",
             "naam": "Mijdrecht – Amsterdam Bijlmer",
+            "soort": "bus",
+            "deel": "Utrecht Buiten",
+            "weinig_ritten": false
+          },
+          {
+            "gemeten": 50,
+            "uitval": 6,
+            "op_tijd": 3,
+            "te_laat": 3,
+            "ingekort": 2,
+            "pct_uitval": 12.0,
+            "pct_op_tijd": 50.0,
+            "haltes": 128,
+            "haltes_op_tijd": 94,
+            "pct_norm": 73.4,
+            "lijn": "195",
+            "naam": "Utrecht – Benschop",
             "soort": "bus",
             "deel": "Utrecht Buiten",
             "weinig_ritten": false
@@ -4328,7 +4374,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 328,
+            "gemeten": 330,
             "uitval": 6,
             "op_tijd": 4,
             "te_laat": 2,
@@ -4345,7 +4391,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 370,
+            "gemeten": 371,
             "uitval": 6,
             "op_tijd": 5,
             "te_laat": 1,
@@ -4362,12 +4408,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 126,
+            "gemeten": 127,
             "uitval": 5,
             "op_tijd": 4,
             "te_laat": 1,
             "ingekort": 0,
-            "pct_uitval": 4.0,
+            "pct_uitval": 3.9,
             "pct_op_tijd": 80.0,
             "haltes": 112,
             "haltes_op_tijd": 103,
@@ -4379,7 +4425,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 128,
+            "gemeten": 129,
             "uitval": 5,
             "op_tijd": 2,
             "te_laat": 3,
@@ -4396,15 +4442,15 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 248,
+            "gemeten": 249,
             "uitval": 5,
             "op_tijd": 2,
             "te_laat": 3,
             "ingekort": 3,
             "pct_uitval": 2.0,
             "pct_op_tijd": 40.0,
-            "haltes": 393,
-            "haltes_op_tijd": 337,
+            "haltes": 394,
+            "haltes_op_tijd": 338,
             "pct_norm": 85.8,
             "lijn": "6",
             "naam": "Terwijde – Utrecht CS – Overvecht",
@@ -4413,7 +4459,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 306,
+            "gemeten": 307,
             "uitval": 5,
             "op_tijd": 2,
             "te_laat": 3,
@@ -4430,7 +4476,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 263,
+            "gemeten": 265,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
@@ -4447,7 +4493,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 278,
+            "gemeten": 280,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
@@ -4498,7 +4544,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 276,
+            "gemeten": 278,
             "uitval": 4,
             "op_tijd": 2,
             "te_laat": 2,
@@ -4515,7 +4561,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 71,
+            "gemeten": 72,
             "uitval": 3,
             "op_tijd": 3,
             "te_laat": 0,
@@ -4532,7 +4578,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 103,
+            "gemeten": 105,
             "uitval": 3,
             "op_tijd": 1,
             "te_laat": 2,
@@ -4583,7 +4629,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 150,
+            "gemeten": 151,
             "uitval": 3,
             "op_tijd": 2,
             "te_laat": 1,
@@ -4600,7 +4646,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 150,
+            "gemeten": 151,
             "uitval": 3,
             "op_tijd": 2,
             "te_laat": 1,
@@ -4617,7 +4663,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 155,
+            "gemeten": 156,
             "uitval": 3,
             "op_tijd": 2,
             "te_laat": 1,
@@ -4651,7 +4697,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 177,
+            "gemeten": 178,
             "uitval": 3,
             "op_tijd": 1,
             "te_laat": 2,
@@ -4668,7 +4714,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 216,
+            "gemeten": 218,
             "uitval": 3,
             "op_tijd": 2,
             "te_laat": 1,
@@ -4685,24 +4731,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 258,
-            "uitval": 3,
-            "op_tijd": 3,
-            "te_laat": 0,
-            "ingekort": 1,
-            "pct_uitval": 1.2,
-            "pct_op_tijd": 100.0,
-            "haltes": 100,
-            "haltes_op_tijd": 81,
-            "pct_norm": 81.0,
-            "lijn": "29",
-            "naam": "Vleuterweide – Science Park – Bilthoven",
-            "soort": "bus",
-            "deel": "Utrecht Binnen",
-            "weinig_ritten": false
-          },
-          {
-            "gemeten": 278,
+            "gemeten": 279,
             "uitval": 3,
             "op_tijd": 1,
             "te_laat": 2,
@@ -4719,7 +4748,24 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 286,
+            "gemeten": 261,
+            "uitval": 3,
+            "op_tijd": 3,
+            "te_laat": 0,
+            "ingekort": 1,
+            "pct_uitval": 1.1,
+            "pct_op_tijd": 100.0,
+            "haltes": 100,
+            "haltes_op_tijd": 81,
+            "pct_norm": 81.0,
+            "lijn": "29",
+            "naam": "Vleuterweide – Science Park – Bilthoven",
+            "soort": "bus",
+            "deel": "Utrecht Binnen",
+            "weinig_ritten": false
+          },
+          {
+            "gemeten": 287,
             "uitval": 3,
             "op_tijd": 1,
             "te_laat": 2,
@@ -4736,7 +4782,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 469,
+            "gemeten": 470,
             "uitval": 3,
             "op_tijd": 2,
             "te_laat": 1,
@@ -4753,7 +4799,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 55,
+            "gemeten": 56,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
@@ -4787,7 +4833,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 127,
+            "gemeten": 128,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
@@ -4804,7 +4850,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 133,
+            "gemeten": 135,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
@@ -4838,7 +4884,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 154,
+            "gemeten": 155,
             "uitval": 2,
             "op_tijd": 0,
             "te_laat": 2,
@@ -4872,7 +4918,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 191,
+            "gemeten": 192,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
@@ -4889,7 +4935,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 280,
+            "gemeten": 281,
             "uitval": 2,
             "op_tijd": 0,
             "te_laat": 2,
@@ -4906,7 +4952,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 325,
+            "gemeten": 328,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
@@ -4923,7 +4969,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 113,
+            "gemeten": 114,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -4957,7 +5003,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 127,
+            "gemeten": 128,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -5008,7 +5054,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 186,
+            "gemeten": 187,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -5025,35 +5071,35 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 285,
+            "gemeten": 282,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
-            "ingekort": 1,
+            "ingekort": 5,
             "pct_uitval": 0.4,
             "pct_op_tijd": 0.0,
-            "haltes": 177,
-            "haltes_op_tijd": 171,
-            "pct_norm": 96.6,
-            "lijn": "7",
-            "naam": "Zuilen – Utrecht CS – Westraven",
+            "haltes": 206,
+            "haltes_op_tijd": 136,
+            "pct_norm": 66.0,
+            "lijn": "74",
+            "naam": "Hoef en Haag – Utrecht CS – Zeist",
             "soort": "bus",
             "deel": "Utrecht Binnen",
             "weinig_ritten": false
           },
           {
-            "gemeten": 281,
+            "gemeten": 286,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
-            "ingekort": 4,
-            "pct_uitval": 0.4,
+            "ingekort": 1,
+            "pct_uitval": 0.3,
             "pct_op_tijd": 0.0,
-            "haltes": 176,
-            "haltes_op_tijd": 131,
-            "pct_norm": 74.4,
-            "lijn": "74",
-            "naam": "Hoef en Haag – Utrecht CS – Zeist",
+            "haltes": 178,
+            "haltes_op_tijd": 172,
+            "pct_norm": 96.6,
+            "lijn": "7",
+            "naam": "Zuilen – Utrecht CS – Westraven",
             "soort": "bus",
             "deel": "Utrecht Binnen",
             "weinig_ritten": false
@@ -5076,7 +5122,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 88,
+            "gemeten": 89,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5093,7 +5139,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 159,
+            "gemeten": 160,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5110,7 +5156,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 161,
+            "gemeten": 162,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5195,7 +5241,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 105,
+            "gemeten": 107,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5212,7 +5258,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 98,
+            "gemeten": 100,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5229,7 +5275,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 56,
+            "gemeten": 57,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5280,7 +5326,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 65,
+            "gemeten": 66,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5297,7 +5343,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 105,
+            "gemeten": 106,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5416,7 +5462,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 55,
+            "gemeten": 56,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5450,7 +5496,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 100,
+            "gemeten": 101,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5467,15 +5513,15 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 235,
+            "gemeten": 238,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
-            "ingekort": 10,
+            "ingekort": 13,
             "pct_uitval": 0.0,
             "pct_op_tijd": null,
-            "haltes": 33,
-            "haltes_op_tijd": 33,
+            "haltes": 39,
+            "haltes_op_tijd": 39,
             "pct_norm": 100.0,
             "lijn": "330",
             "naam": "Breukelen – Uithoorn",
@@ -5484,7 +5530,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 53,
+            "gemeten": 54,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5518,29 +5564,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 49,
-            "uitval": 5,
-            "op_tijd": 2,
-            "te_laat": 3,
-            "ingekort": 2,
-            "pct_uitval": 10.2,
-            "pct_op_tijd": 40.0,
-            "haltes": 110,
-            "haltes_op_tijd": 76,
-            "pct_norm": 69.1,
-            "lijn": "195",
-            "naam": "Utrecht – Benschop",
-            "soort": "bus",
-            "deel": "Utrecht Buiten",
-            "weinig_ritten": true
-          },
-          {
-            "gemeten": 30,
+            "gemeten": 31,
             "uitval": 3,
             "op_tijd": 0,
             "te_laat": 3,
             "ingekort": 0,
-            "pct_uitval": 10.0,
+            "pct_uitval": 9.7,
             "pct_op_tijd": 0.0,
             "haltes": 39,
             "haltes_op_tijd": 11,
@@ -5620,7 +5649,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 31,
+            "gemeten": 32,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5654,7 +5683,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 40,
+            "gemeten": 41,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5756,7 +5785,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 10,
+            "gemeten": 11,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5773,7 +5802,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 34,
+            "gemeten": 35,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -5913,35 +5942,35 @@
       {
         "naam": "Noord-Holland (met Amsterdam)",
         "lijnen_gemeten": 213,
-        "gemeten": 36528,
-        "uitval": 486,
+        "gemeten": 36737,
+        "uitval": 487,
         "op_tijd": 351,
-        "te_laat": 135,
+        "te_laat": 136,
         "ingekort": 0,
         "pct_uitval": 1.3,
-        "pct_op_tijd": 72.2,
+        "pct_op_tijd": 72.1,
         "vandaag": {
-          "gemeten": 671,
-          "uitval": 6,
+          "gemeten": 880,
+          "uitval": 7,
           "op_tijd": 3,
-          "te_laat": 3,
+          "te_laat": 4,
           "ingekort": 0,
-          "pct_uitval": 0.9,
-          "pct_op_tijd": 50.0
+          "pct_uitval": 0.8,
+          "pct_op_tijd": 42.9
         },
         "dagen": [
           {
             "datum": "2026-12-03",
-            "ritten": 671,
-            "uitval": 6,
-            "te_laat": 3,
+            "ritten": 880,
+            "uitval": 7,
+            "te_laat": 4,
             "lijnen": [
               {
                 "lijn": "1",
                 "naam": "",
                 "soort": "tram",
                 "deel": "Amsterdam",
-                "ritten": 11,
+                "ritten": 14,
                 "uitval": 1,
                 "te_laat": 0
               },
@@ -5950,7 +5979,7 @@
                 "naam": "",
                 "soort": "tram",
                 "deel": "Amsterdam",
-                "ritten": 7,
+                "ritten": 9,
                 "uitval": 1,
                 "te_laat": 0
               },
@@ -5959,7 +5988,7 @@
                 "naam": "",
                 "soort": "tram",
                 "deel": "Amsterdam",
-                "ritten": 8,
+                "ritten": 11,
                 "uitval": 1,
                 "te_laat": 1
               },
@@ -5968,7 +5997,7 @@
                 "naam": "",
                 "soort": "bus",
                 "deel": "Amsterdam",
-                "ritten": 4,
+                "ritten": 5,
                 "uitval": 2,
                 "te_laat": 1
               },
@@ -5977,7 +6006,16 @@
                 "naam": "",
                 "soort": "bus",
                 "deel": "Amsterdam",
-                "ritten": 2,
+                "ritten": 3,
+                "uitval": 1,
+                "te_laat": 1
+              },
+              {
+                "lijn": "48",
+                "naam": "",
+                "soort": "bus",
+                "deel": "Amsterdam",
+                "ritten": 5,
                 "uitval": 1,
                 "te_laat": 1
               }
@@ -7239,7 +7277,7 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 37,
-            "gemeten": 7387,
+            "gemeten": 7423,
             "uitval": 41,
             "op_tijd": 23,
             "te_laat": 18,
@@ -7252,20 +7290,20 @@
             "vervoerder": "GVB",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 47,
-            "gemeten": 14431,
-            "uitval": 296,
+            "gemeten": 14506,
+            "uitval": 297,
             "op_tijd": 227,
-            "te_laat": 69,
+            "te_laat": 70,
             "ingekort": 0,
-            "pct_uitval": 2.1,
-            "pct_op_tijd": 76.7
+            "pct_uitval": 2.0,
+            "pct_op_tijd": 76.4
           },
           {
             "naam": "Gooi en Vechtstreek",
             "vervoerder": "Transdev",
             "opdrachtgever": "Provincie Noord-Holland",
             "lijnen_gemeten": 17,
-            "gemeten": 1807,
+            "gemeten": 1820,
             "uitval": 8,
             "op_tijd": 2,
             "te_laat": 6,
@@ -7278,12 +7316,12 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Provincie Noord-Holland",
             "lijnen_gemeten": 22,
-            "gemeten": 2759,
+            "gemeten": 2780,
             "uitval": 65,
             "op_tijd": 45,
             "te_laat": 20,
             "ingekort": 0,
-            "pct_uitval": 2.4,
+            "pct_uitval": 2.3,
             "pct_op_tijd": 69.2
           },
           {
@@ -7291,7 +7329,7 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Provincie Noord-Holland",
             "lijnen_gemeten": 53,
-            "gemeten": 4047,
+            "gemeten": 4075,
             "uitval": 11,
             "op_tijd": 5,
             "te_laat": 6,
@@ -7304,7 +7342,7 @@
             "vervoerder": "EBS",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 37,
-            "gemeten": 6097,
+            "gemeten": 6133,
             "uitval": 65,
             "op_tijd": 49,
             "te_laat": 16,
@@ -7329,12 +7367,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 549,
+            "gemeten": 552,
             "uitval": 25,
             "op_tijd": 19,
             "te_laat": 6,
             "ingekort": 0,
-            "pct_uitval": 4.6,
+            "pct_uitval": 4.5,
             "pct_op_tijd": 76.0,
             "lijn": "1",
             "naam": "",
@@ -7343,12 +7381,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 592,
+            "gemeten": 596,
             "uitval": 24,
             "op_tijd": 18,
             "te_laat": 6,
             "ingekort": 0,
-            "pct_uitval": 4.1,
+            "pct_uitval": 4.0,
             "pct_op_tijd": 75.0,
             "lijn": "26",
             "naam": "",
@@ -7357,7 +7395,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 540,
+            "gemeten": 543,
             "uitval": 18,
             "op_tijd": 15,
             "te_laat": 3,
@@ -7371,7 +7409,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 580,
+            "gemeten": 583,
             "uitval": 17,
             "op_tijd": 11,
             "te_laat": 6,
@@ -7385,7 +7423,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 375,
+            "gemeten": 377,
             "uitval": 14,
             "op_tijd": 10,
             "te_laat": 4,
@@ -7399,7 +7437,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 304,
+            "gemeten": 305,
             "uitval": 13,
             "op_tijd": 10,
             "te_laat": 3,
@@ -7413,7 +7451,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 418,
+            "gemeten": 420,
             "uitval": 13,
             "op_tijd": 8,
             "te_laat": 5,
@@ -7427,7 +7465,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 221,
+            "gemeten": 223,
             "uitval": 12,
             "op_tijd": 8,
             "te_laat": 4,
@@ -7441,7 +7479,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 472,
+            "gemeten": 473,
             "uitval": 10,
             "op_tijd": 8,
             "te_laat": 2,
@@ -7455,21 +7493,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 379,
-            "uitval": 9,
-            "op_tijd": 8,
-            "te_laat": 1,
-            "ingekort": 0,
-            "pct_uitval": 2.4,
-            "pct_op_tijd": 88.9,
-            "lijn": "385",
-            "naam": "Haarlem Station – IJmuiden Dennekoplaan",
-            "soort": "bus",
-            "deel": "Haarlem-IJmond",
-            "weinig_ritten": false
-          },
-          {
-            "gemeten": 392,
+            "gemeten": 394,
             "uitval": 9,
             "op_tijd": 6,
             "te_laat": 3,
@@ -7483,12 +7507,26 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 512,
+            "gemeten": 383,
+            "uitval": 9,
+            "op_tijd": 8,
+            "te_laat": 1,
+            "ingekort": 0,
+            "pct_uitval": 2.3,
+            "pct_op_tijd": 88.9,
+            "lijn": "385",
+            "naam": "Haarlem Station – IJmuiden Dennekoplaan",
+            "soort": "bus",
+            "deel": "Haarlem-IJmond",
+            "weinig_ritten": false
+          },
+          {
+            "gemeten": 515,
             "uitval": 9,
             "op_tijd": 9,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 1.8,
+            "pct_uitval": 1.7,
             "pct_op_tijd": 100.0,
             "lijn": "21",
             "naam": "",
@@ -7497,7 +7535,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 140,
+            "gemeten": 141,
             "uitval": 8,
             "op_tijd": 5,
             "te_laat": 3,
@@ -7511,7 +7549,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 414,
+            "gemeten": 417,
             "uitval": 8,
             "op_tijd": 7,
             "te_laat": 1,
@@ -7525,7 +7563,21 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 162,
+            "gemeten": 446,
+            "uitval": 8,
+            "op_tijd": 4,
+            "te_laat": 4,
+            "ingekort": 0,
+            "pct_uitval": 1.8,
+            "pct_op_tijd": 50.0,
+            "lijn": "48",
+            "naam": "",
+            "soort": "bus",
+            "deel": "Amsterdam",
+            "weinig_ritten": false
+          },
+          {
+            "gemeten": 163,
             "uitval": 7,
             "op_tijd": 7,
             "te_laat": 0,
@@ -7539,7 +7591,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 299,
+            "gemeten": 301,
             "uitval": 7,
             "op_tijd": 2,
             "te_laat": 5,
@@ -7553,7 +7605,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 336,
+            "gemeten": 339,
             "uitval": 7,
             "op_tijd": 6,
             "te_laat": 1,
@@ -7567,7 +7619,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 371,
+            "gemeten": 374,
             "uitval": 7,
             "op_tijd": 5,
             "te_laat": 2,
@@ -7581,21 +7633,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 444,
-            "uitval": 7,
-            "op_tijd": 4,
-            "te_laat": 3,
-            "ingekort": 0,
-            "pct_uitval": 1.6,
-            "pct_op_tijd": 57.1,
-            "lijn": "48",
-            "naam": "",
-            "soort": "bus",
-            "deel": "Amsterdam",
-            "weinig_ritten": false
-          },
-          {
-            "gemeten": 470,
+            "gemeten": 472,
             "uitval": 7,
             "op_tijd": 6,
             "te_laat": 1,
@@ -7609,21 +7647,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 255,
-            "uitval": 6,
-            "op_tijd": 6,
-            "te_laat": 0,
-            "ingekort": 0,
-            "pct_uitval": 2.4,
-            "pct_op_tijd": 100.0,
-            "lijn": "63",
-            "naam": "",
-            "soort": "bus",
-            "deel": "Amsterdam",
-            "weinig_ritten": false
-          },
-          {
-            "gemeten": 256,
+            "gemeten": 257,
             "uitval": 6,
             "op_tijd": 5,
             "te_laat": 1,
@@ -7637,7 +7661,21 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 299,
+            "gemeten": 256,
+            "uitval": 6,
+            "op_tijd": 6,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 2.3,
+            "pct_op_tijd": 100.0,
+            "lijn": "63",
+            "naam": "",
+            "soort": "bus",
+            "deel": "Amsterdam",
+            "weinig_ritten": false
+          },
+          {
+            "gemeten": 301,
             "uitval": 6,
             "op_tijd": 3,
             "te_laat": 3,
@@ -7651,7 +7689,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 337,
+            "gemeten": 341,
             "uitval": 6,
             "op_tijd": 5,
             "te_laat": 1,
@@ -7665,7 +7703,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 375,
+            "gemeten": 377,
             "uitval": 6,
             "op_tijd": 5,
             "te_laat": 1,
@@ -7679,7 +7717,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 405,
+            "gemeten": 406,
             "uitval": 6,
             "op_tijd": 3,
             "te_laat": 3,
@@ -7693,12 +7731,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 163,
+            "gemeten": 164,
             "uitval": 5,
             "op_tijd": 4,
             "te_laat": 1,
             "ingekort": 0,
-            "pct_uitval": 3.1,
+            "pct_uitval": 3.0,
             "pct_op_tijd": 80.0,
             "lijn": "119",
             "naam": "Amsterdam Noord – Landsmeer",
@@ -7707,7 +7745,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 291,
+            "gemeten": 293,
             "uitval": 5,
             "op_tijd": 3,
             "te_laat": 2,
@@ -7721,7 +7759,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 336,
+            "gemeten": 338,
             "uitval": 5,
             "op_tijd": 5,
             "te_laat": 0,
@@ -7735,12 +7773,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 398,
+            "gemeten": 400,
             "uitval": 5,
             "op_tijd": 4,
             "te_laat": 1,
             "ingekort": 0,
-            "pct_uitval": 1.3,
+            "pct_uitval": 1.2,
             "pct_op_tijd": 80.0,
             "lijn": "5",
             "naam": "",
@@ -7749,7 +7787,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 568,
+            "gemeten": 571,
             "uitval": 5,
             "op_tijd": 2,
             "te_laat": 3,
@@ -7763,12 +7801,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 52,
+            "gemeten": 53,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 7.7,
+            "pct_uitval": 7.5,
             "pct_op_tijd": 100.0,
             "lijn": "27",
             "naam": "",
@@ -7805,7 +7843,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 143,
+            "gemeten": 144,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
@@ -7819,7 +7857,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 165,
+            "gemeten": 166,
             "uitval": 4,
             "op_tijd": 3,
             "te_laat": 1,
@@ -7847,7 +7885,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 257,
+            "gemeten": 258,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
@@ -7861,7 +7899,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 260,
+            "gemeten": 262,
             "uitval": 4,
             "op_tijd": 2,
             "te_laat": 2,
@@ -7875,7 +7913,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 263,
+            "gemeten": 265,
             "uitval": 4,
             "op_tijd": 0,
             "te_laat": 4,
@@ -7889,7 +7927,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 336,
+            "gemeten": 338,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
@@ -7903,7 +7941,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 334,
+            "gemeten": 336,
             "uitval": 4,
             "op_tijd": 2,
             "te_laat": 2,
@@ -7917,7 +7955,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 440,
+            "gemeten": 442,
             "uitval": 4,
             "op_tijd": 3,
             "te_laat": 1,
@@ -7931,7 +7969,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 477,
+            "gemeten": 480,
             "uitval": 4,
             "op_tijd": 0,
             "te_laat": 4,
@@ -7945,7 +7983,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 559,
+            "gemeten": 560,
             "uitval": 4,
             "op_tijd": 3,
             "te_laat": 1,
@@ -7959,7 +7997,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 669,
+            "gemeten": 672,
             "uitval": 4,
             "op_tijd": 3,
             "te_laat": 1,
@@ -7987,7 +8025,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 134,
+            "gemeten": 135,
             "uitval": 3,
             "op_tijd": 0,
             "te_laat": 3,
@@ -8001,7 +8039,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 283,
+            "gemeten": 285,
             "uitval": 3,
             "op_tijd": 2,
             "te_laat": 1,
@@ -8015,7 +8053,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 415,
+            "gemeten": 417,
             "uitval": 3,
             "op_tijd": 2,
             "te_laat": 1,
@@ -8029,7 +8067,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 491,
+            "gemeten": 493,
             "uitval": 3,
             "op_tijd": 2,
             "te_laat": 1,
@@ -8043,12 +8081,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 51,
+            "gemeten": 52,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 3.9,
+            "pct_uitval": 3.8,
             "pct_op_tijd": 100.0,
             "lijn": "78",
             "naam": "Beverwijk Station – Wijk aan Zee Julianaplein",
@@ -8071,7 +8109,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 58,
+            "gemeten": 59,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
@@ -8141,7 +8179,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 87,
+            "gemeten": 88,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
@@ -8169,7 +8207,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 280,
+            "gemeten": 282,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
@@ -8183,7 +8221,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 290,
+            "gemeten": 292,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
@@ -8197,7 +8235,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 295,
+            "gemeten": 297,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
@@ -8211,7 +8249,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 421,
+            "gemeten": 422,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
@@ -8225,7 +8263,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 508,
+            "gemeten": 509,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
@@ -8239,7 +8277,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 554,
+            "gemeten": 556,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
@@ -8295,7 +8333,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 65,
+            "gemeten": 66,
             "uitval": 1,
             "op_tijd": 1,
             "te_laat": 0,
@@ -8309,7 +8347,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 65,
+            "gemeten": 66,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -8323,7 +8361,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 73,
+            "gemeten": 74,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -8337,7 +8375,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 69,
+            "gemeten": 71,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -8351,12 +8389,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 95,
+            "gemeten": 96,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
             "ingekort": 0,
-            "pct_uitval": 1.1,
+            "pct_uitval": 1.0,
             "pct_op_tijd": 0.0,
             "lijn": "244",
             "naam": "Beverwijk Station – Amsterdam Station Zuid",
@@ -8379,7 +8417,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 120,
+            "gemeten": 121,
             "uitval": 1,
             "op_tijd": 1,
             "te_laat": 0,
@@ -8393,7 +8431,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 142,
+            "gemeten": 143,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -8407,7 +8445,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 172,
+            "gemeten": 173,
             "uitval": 1,
             "op_tijd": 1,
             "te_laat": 0,
@@ -8421,7 +8459,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 158,
+            "gemeten": 159,
             "uitval": 1,
             "op_tijd": 1,
             "te_laat": 0,
@@ -8449,7 +8487,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 261,
+            "gemeten": 263,
             "uitval": 1,
             "op_tijd": 1,
             "te_laat": 0,
@@ -8463,7 +8501,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 251,
+            "gemeten": 252,
             "uitval": 1,
             "op_tijd": 1,
             "te_laat": 0,
@@ -8477,7 +8515,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 250,
+            "gemeten": 251,
             "uitval": 1,
             "op_tijd": 1,
             "te_laat": 0,
@@ -8491,7 +8529,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 254,
+            "gemeten": 255,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -8505,7 +8543,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 252,
+            "gemeten": 253,
             "uitval": 1,
             "op_tijd": 1,
             "te_laat": 0,
@@ -8519,7 +8557,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 250,
+            "gemeten": 253,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -8533,7 +8571,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 263,
+            "gemeten": 265,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -8547,7 +8585,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 320,
+            "gemeten": 322,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -8561,7 +8599,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 295,
+            "gemeten": 297,
             "uitval": 1,
             "op_tijd": 1,
             "te_laat": 0,
@@ -8575,7 +8613,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 355,
+            "gemeten": 358,
             "uitval": 1,
             "op_tijd": 1,
             "te_laat": 0,
@@ -8589,7 +8627,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 514,
+            "gemeten": 516,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -8603,7 +8641,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 124,
+            "gemeten": 125,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8617,7 +8655,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 155,
+            "gemeten": 156,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8687,7 +8725,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 69,
+            "gemeten": 70,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8701,7 +8739,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 98,
+            "gemeten": 99,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8729,7 +8767,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 63,
+            "gemeten": 64,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8743,7 +8781,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 83,
+            "gemeten": 84,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8757,7 +8795,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 359,
+            "gemeten": 361,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8771,7 +8809,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 82,
+            "gemeten": 84,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8785,7 +8823,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 67,
+            "gemeten": 68,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8799,7 +8837,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 253,
+            "gemeten": 255,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8813,7 +8851,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 255,
+            "gemeten": 256,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8827,7 +8865,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 205,
+            "gemeten": 207,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8841,7 +8879,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 131,
+            "gemeten": 133,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8855,7 +8893,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 142,
+            "gemeten": 143,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8869,7 +8907,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 131,
+            "gemeten": 132,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8911,7 +8949,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 135,
+            "gemeten": 137,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8953,7 +8991,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 125,
+            "gemeten": 127,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8967,7 +9005,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 126,
+            "gemeten": 127,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -8981,7 +9019,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 97,
+            "gemeten": 98,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9009,7 +9047,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 177,
+            "gemeten": 179,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9023,7 +9061,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 73,
+            "gemeten": 74,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9037,7 +9075,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 69,
+            "gemeten": 70,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9121,7 +9159,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 174,
+            "gemeten": 176,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9163,7 +9201,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 120,
+            "gemeten": 121,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9177,7 +9215,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 129,
+            "gemeten": 130,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9191,7 +9229,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 187,
+            "gemeten": 189,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9205,7 +9243,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 132,
+            "gemeten": 133,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9219,7 +9257,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 188,
+            "gemeten": 189,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9247,7 +9285,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 209,
+            "gemeten": 211,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9275,7 +9313,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 308,
+            "gemeten": 310,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9289,7 +9327,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 165,
+            "gemeten": 166,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9303,7 +9341,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 94,
+            "gemeten": 96,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9345,7 +9383,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 339,
+            "gemeten": 340,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9359,7 +9397,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 399,
+            "gemeten": 401,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9387,7 +9425,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 397,
+            "gemeten": 399,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9401,7 +9439,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 249,
+            "gemeten": 251,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9415,7 +9453,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 297,
+            "gemeten": 299,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9429,7 +9467,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 337,
+            "gemeten": 338,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9443,7 +9481,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 408,
+            "gemeten": 411,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9457,7 +9495,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 305,
+            "gemeten": 308,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9471,7 +9509,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 53,
+            "gemeten": 54,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9499,7 +9537,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 50,
+            "gemeten": 51,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9667,7 +9705,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 37,
+            "gemeten": 38,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9695,7 +9733,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 36,
+            "gemeten": 37,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9723,7 +9761,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 26,
+            "gemeten": 27,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9779,7 +9817,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 40,
+            "gemeten": 41,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9793,7 +9831,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 46,
+            "gemeten": 47,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9849,7 +9887,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 26,
+            "gemeten": 27,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -9919,7 +9957,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 20,
+            "gemeten": 21,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -10301,35 +10339,44 @@
       {
         "naam": "Zuidoost-Brabant",
         "lijnen_gemeten": 71,
-        "gemeten": 7213,
-        "uitval": 93,
-        "op_tijd": 59,
-        "te_laat": 34,
+        "gemeten": 7250,
+        "uitval": 95,
+        "op_tijd": 60,
+        "te_laat": 35,
         "ingekort": 0,
         "pct_uitval": 1.3,
-        "pct_op_tijd": 63.4,
+        "pct_op_tijd": 63.2,
         "vandaag": {
-          "gemeten": 52,
-          "uitval": 3,
-          "op_tijd": 1,
-          "te_laat": 2,
+          "gemeten": 89,
+          "uitval": 5,
+          "op_tijd": 2,
+          "te_laat": 3,
           "ingekort": 0,
-          "pct_uitval": 5.8,
-          "pct_op_tijd": 33.3
+          "pct_uitval": 5.6,
+          "pct_op_tijd": 40.0
         },
         "dagen": [
           {
             "datum": "2026-12-03",
-            "ritten": 52,
-            "uitval": 3,
-            "te_laat": 2,
+            "ritten": 89,
+            "uitval": 5,
+            "te_laat": 3,
             "lijnen": [
+              {
+                "lijn": "3",
+                "naam": "Eindhoven Blixembosch West – Station",
+                "soort": "bus",
+                "deel": "Zuidoost-Brabant",
+                "ritten": 2,
+                "uitval": 1,
+                "te_laat": 1
+              },
               {
                 "lijn": "14",
                 "naam": "Veldhoven Zilverackers – Eindhoven Station",
                 "soort": "bus",
                 "deel": "Zuidoost-Brabant",
-                "ritten": 1,
+                "ritten": 2,
                 "uitval": 1,
                 "te_laat": 0
               },
@@ -10343,11 +10390,20 @@
                 "te_laat": 1
               },
               {
+                "lijn": "401",
+                "naam": "Eindhoven Airport – Eindhoven Station",
+                "soort": "bus",
+                "deel": "Zuidoost-Brabant",
+                "ritten": 7,
+                "uitval": 1,
+                "te_laat": 0
+              },
+              {
                 "lijn": "403",
                 "naam": "Veldhoven de Dom/Berg – Eindhoven Station",
                 "soort": "bus",
                 "deel": "Zuidoost-Brabant",
-                "ritten": 4,
+                "ritten": 6,
                 "uitval": 1,
                 "te_laat": 1
               }
@@ -10745,13 +10801,13 @@
             "vervoerder": "Hermes",
             "opdrachtgever": "Provincie Noord-Brabant",
             "lijnen_gemeten": 71,
-            "gemeten": 7213,
-            "uitval": 93,
-            "op_tijd": 59,
-            "te_laat": 34,
+            "gemeten": 7250,
+            "uitval": 95,
+            "op_tijd": 60,
+            "te_laat": 35,
             "ingekort": 0,
             "pct_uitval": 1.3,
-            "pct_op_tijd": 63.4
+            "pct_op_tijd": 63.2
           }
         ],
         "lijnen": [
@@ -10770,7 +10826,21 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 217,
+            "gemeten": 364,
+            "uitval": 9,
+            "op_tijd": 9,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 2.5,
+            "pct_op_tijd": 100.0,
+            "lijn": "401",
+            "naam": "Eindhoven Airport – Eindhoven Station",
+            "soort": "bus",
+            "deel": "Zuidoost-Brabant",
+            "weinig_ritten": false
+          },
+          {
+            "gemeten": 218,
             "uitval": 8,
             "op_tijd": 4,
             "te_laat": 4,
@@ -10784,21 +10854,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 362,
-            "uitval": 8,
-            "op_tijd": 8,
-            "te_laat": 0,
-            "ingekort": 0,
-            "pct_uitval": 2.2,
-            "pct_op_tijd": 100.0,
-            "lijn": "401",
-            "naam": "Eindhoven Airport – Eindhoven Station",
-            "soort": "bus",
-            "deel": "Zuidoost-Brabant",
-            "weinig_ritten": false
-          },
-          {
-            "gemeten": 264,
+            "gemeten": 266,
             "uitval": 6,
             "op_tijd": 3,
             "te_laat": 3,
@@ -10840,7 +10896,21 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 169,
+            "gemeten": 124,
+            "uitval": 4,
+            "op_tijd": 3,
+            "te_laat": 1,
+            "ingekort": 0,
+            "pct_uitval": 3.2,
+            "pct_op_tijd": 75.0,
+            "lijn": "3",
+            "naam": "Eindhoven Blixembosch West – Station",
+            "soort": "bus",
+            "deel": "Zuidoost-Brabant",
+            "weinig_ritten": false
+          },
+          {
+            "gemeten": 170,
             "uitval": 4,
             "op_tijd": 3,
             "te_laat": 1,
@@ -10854,7 +10924,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 278,
+            "gemeten": 280,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
@@ -10868,7 +10938,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 120,
+            "gemeten": 121,
             "uitval": 3,
             "op_tijd": 1,
             "te_laat": 2,
@@ -10882,21 +10952,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 123,
-            "uitval": 3,
-            "op_tijd": 3,
-            "te_laat": 0,
-            "ingekort": 0,
-            "pct_uitval": 2.4,
-            "pct_op_tijd": 100.0,
-            "lijn": "3",
-            "naam": "Eindhoven Blixembosch West – Station",
-            "soort": "bus",
-            "deel": "Zuidoost-Brabant",
-            "weinig_ritten": false
-          },
-          {
-            "gemeten": 147,
+            "gemeten": 148,
             "uitval": 3,
             "op_tijd": 1,
             "te_laat": 2,
@@ -10910,7 +10966,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 178,
+            "gemeten": 180,
             "uitval": 3,
             "op_tijd": 1,
             "te_laat": 2,
@@ -10924,7 +10980,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 195,
+            "gemeten": 197,
             "uitval": 3,
             "op_tijd": 1,
             "te_laat": 2,
@@ -10938,7 +10994,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 252,
+            "gemeten": 254,
             "uitval": 3,
             "op_tijd": 2,
             "te_laat": 1,
@@ -10980,7 +11036,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 123,
+            "gemeten": 124,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
@@ -11022,7 +11078,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 196,
+            "gemeten": 197,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
@@ -11036,7 +11092,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 234,
+            "gemeten": 235,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
@@ -11050,7 +11106,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 247,
+            "gemeten": 249,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
@@ -11064,7 +11120,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 71,
+            "gemeten": 72,
             "uitval": 1,
             "op_tijd": 1,
             "te_laat": 0,
@@ -11106,7 +11162,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 81,
+            "gemeten": 82,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -11134,7 +11190,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 121,
+            "gemeten": 122,
             "uitval": 1,
             "op_tijd": 1,
             "te_laat": 0,
@@ -11148,7 +11204,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 208,
+            "gemeten": 209,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -11162,7 +11218,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 183,
+            "gemeten": 184,
             "uitval": 1,
             "op_tijd": 1,
             "te_laat": 0,
@@ -11176,7 +11232,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 129,
+            "gemeten": 131,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11204,7 +11260,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 135,
+            "gemeten": 136,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11232,7 +11288,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 122,
+            "gemeten": 123,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11260,7 +11316,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 66,
+            "gemeten": 68,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11330,7 +11386,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 50,
+            "gemeten": 51,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11344,7 +11400,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 50,
+            "gemeten": 51,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11414,7 +11470,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 150,
+            "gemeten": 151,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11470,7 +11526,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 48,
+            "gemeten": 49,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11754,29 +11810,39 @@
       {
         "naam": "Twente",
         "lijnen_gemeten": 37,
-        "gemeten": 4639,
-        "uitval": 38,
-        "op_tijd": 28,
+        "gemeten": 4665,
+        "uitval": 39,
+        "op_tijd": 29,
         "te_laat": 10,
         "ingekort": 0,
         "pct_uitval": 0.8,
-        "pct_op_tijd": 73.7,
+        "pct_op_tijd": 74.4,
         "vandaag": {
-          "gemeten": 70,
-          "uitval": 0,
-          "op_tijd": 0,
+          "gemeten": 96,
+          "uitval": 1,
+          "op_tijd": 1,
           "te_laat": 0,
           "ingekort": 0,
-          "pct_uitval": 0.0,
-          "pct_op_tijd": null
+          "pct_uitval": 1.0,
+          "pct_op_tijd": 100.0
         },
         "dagen": [
           {
             "datum": "2026-12-03",
-            "ritten": 70,
-            "uitval": 0,
+            "ritten": 96,
+            "uitval": 1,
             "te_laat": 0,
-            "lijnen": []
+            "lijnen": [
+              {
+                "lijn": "13",
+                "naam": "Hengelo CS – Slangenbeek",
+                "soort": "bus",
+                "deel": "Twente",
+                "ritten": 7,
+                "uitval": 1,
+                "te_laat": 0
+              }
+            ]
           },
           {
             "datum": "2026-12-02",
@@ -11963,23 +12029,23 @@
             "vervoerder": "Arriva",
             "opdrachtgever": "Provincie Overijssel",
             "lijnen_gemeten": 37,
-            "gemeten": 4639,
-            "uitval": 38,
-            "op_tijd": 28,
+            "gemeten": 4665,
+            "uitval": 39,
+            "op_tijd": 29,
             "te_laat": 10,
             "ingekort": 0,
             "pct_uitval": 0.8,
-            "pct_op_tijd": 73.7
+            "pct_op_tijd": 74.4
           }
         ],
         "lijnen": [
           {
-            "gemeten": 123,
+            "gemeten": 124,
             "uitval": 7,
             "op_tijd": 7,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 5.7,
+            "pct_uitval": 5.6,
             "pct_op_tijd": 100.0,
             "lijn": "26",
             "naam": "Almelo Station – Ziekenhuis",
@@ -11988,7 +12054,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 199,
+            "gemeten": 200,
             "uitval": 5,
             "op_tijd": 3,
             "te_laat": 2,
@@ -12002,12 +12068,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 109,
+            "gemeten": 110,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 3.7,
+            "pct_uitval": 3.6,
             "pct_op_tijd": 100.0,
             "lijn": "64",
             "naam": "Oldenzaal via Ootmarsum – Almelo",
@@ -12044,7 +12110,21 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 89,
+            "gemeten": 157,
+            "uitval": 3,
+            "op_tijd": 1,
+            "te_laat": 2,
+            "ingekort": 0,
+            "pct_uitval": 1.9,
+            "pct_op_tijd": 33.3,
+            "lijn": "13",
+            "naam": "Hengelo CS – Slangenbeek",
+            "soort": "bus",
+            "deel": "Twente",
+            "weinig_ritten": false
+          },
+          {
+            "gemeten": 91,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
@@ -12058,7 +12138,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 156,
+            "gemeten": 157,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
@@ -12072,21 +12152,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 155,
-            "uitval": 2,
-            "op_tijd": 0,
-            "te_laat": 2,
-            "ingekort": 0,
-            "pct_uitval": 1.3,
-            "pct_op_tijd": 0.0,
-            "lijn": "13",
-            "naam": "Hengelo CS – Slangenbeek",
-            "soort": "bus",
-            "deel": "Twente",
-            "weinig_ritten": false
-          },
-          {
-            "gemeten": 191,
+            "gemeten": 192,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
@@ -12114,7 +12180,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 464,
+            "gemeten": 466,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
@@ -12128,7 +12194,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 70,
+            "gemeten": 71,
             "uitval": 1,
             "op_tijd": 1,
             "te_laat": 0,
@@ -12142,7 +12208,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 91,
+            "gemeten": 92,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -12170,7 +12236,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 267,
+            "gemeten": 269,
             "uitval": 1,
             "op_tijd": 1,
             "te_laat": 0,
@@ -12198,7 +12264,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 281,
+            "gemeten": 282,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12212,7 +12278,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 274,
+            "gemeten": 275,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12310,7 +12376,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 106,
+            "gemeten": 107,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12324,7 +12390,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 129,
+            "gemeten": 130,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12338,7 +12404,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 192,
+            "gemeten": 193,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12352,7 +12418,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 211,
+            "gemeten": 212,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12366,7 +12432,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 109,
+            "gemeten": 110,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12394,7 +12460,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 52,
+            "gemeten": 53,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12436,7 +12502,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2,
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12464,7 +12530,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 2,
+            "gemeten": 3,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
