@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-04T03:05:17+01:00",
+  "bijgewerkt": "2026-12-04T03:20:15+01:00",
   "meetperiode": {
     "van": "2026-12-01",
     "tot": "2026-12-03"
@@ -153,9 +153,9 @@
         {
           "halte": "Spakenburg, Broerswetering",
           "van": "2026-12-01",
-          "tot": "2026-12-03",
-          "dagen": 3,
-          "ritten": 208,
+          "tot": "2026-12-04",
+          "dagen": 4,
+          "ritten": 278,
           "sinds": "2026-07-10",
           "gemeld_tot": "2026-12-31"
         }
@@ -287,10 +287,10 @@
   "stakingsdagen": {},
   "meetdekking": {
     "van": "2026-12-01T00:00:58+01:00",
-    "tot": "2026-12-04T03:03:41+01:00",
-    "gelukt": 2226,
-    "verwacht": 2252,
-    "aandeel": 0.9885
+    "tot": "2026-12-04T03:19:41+01:00",
+    "gelukt": 2233,
+    "verwacht": 2260,
+    "aandeel": 0.9881
   },
   "haltesluitingen": [
     {
@@ -404,7 +404,7 @@
         },
         {
           "eerst_gezien": "2026-11-27T18:50+01:00",
-          "laatst_gezien": "2026-12-04T03:01+01:00",
+          "laatst_gezien": "2026-12-04T03:19+01:00",
           "kop": "U-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.",
           "tekst": "Oorzaak : onbekend \nEffect : \nMaatregelen : \nU-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.\n",
           "geldig_van": "2026-12-05T06:00+01:00",
@@ -417,9 +417,9 @@
     "dagen": [
       {
         "datum": "2026-12-03",
-        "lijnen_gemeten": 105,
+        "lijnen_gemeten": 108,
         "totaal": {
-          "ritten": 7013,
+          "ritten": 7016,
           "uitval": 99,
           "te_laat": 40
         },
@@ -3378,8 +3378,8 @@
     "regios": [
       {
         "naam": "Utrecht",
-        "lijnen_gemeten": 102,
-        "gemeten": 19727,
+        "lijnen_gemeten": 105,
+        "gemeten": 19730,
         "uitval": 273,
         "op_tijd": 162,
         "te_laat": 111,
@@ -3401,7 +3401,7 @@
         "dagen": [
           {
             "datum": "2026-12-03",
-            "ritten": 6608,
+            "ritten": 6611,
             "uitval": 99,
             "te_laat": 40,
             "lijnen": [
@@ -4482,8 +4482,8 @@
             "naam": "Utrecht Binnen",
             "vervoerder": "Transdev",
             "opdrachtgever": "Provincie Utrecht",
-            "lijnen_gemeten": 47,
-            "gemeten": 9349,
+            "lijnen_gemeten": 49,
+            "gemeten": 9351,
             "uitval": 121,
             "op_tijd": 48,
             "te_laat": 73,
@@ -4498,8 +4498,8 @@
             "naam": "Utrecht Buiten",
             "vervoerder": "Keolis",
             "opdrachtgever": "Provincie Utrecht",
-            "lijnen_gemeten": 55,
-            "gemeten": 10378,
+            "lijnen_gemeten": 56,
+            "gemeten": 10379,
             "uitval": 152,
             "op_tijd": 114,
             "te_laat": 38,
@@ -6036,8 +6036,59 @@
             "haltes": 0,
             "haltes_op_tijd": 0,
             "pct_norm": null,
+            "lijn": "N5",
+            "naam": "Utrecht – Nieuwegein – Vianen",
+            "soort": "bus",
+            "deel": "Utrecht Binnen",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
             "lijn": "N6",
             "naam": "Utrecht – Nieuwegein – IJsselstein",
+            "soort": "bus",
+            "deel": "Utrecht Binnen",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
+            "lijn": "N7",
+            "naam": "Utrecht – Oudewater",
+            "soort": "bus",
+            "deel": "Utrecht Buiten",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
+            "lijn": "N9",
+            "naam": "Utrecht – Zeist – Soest",
             "soort": "bus",
             "deel": "Utrecht Binnen",
             "weinig_ritten": true
@@ -6250,8 +6301,8 @@
       },
       {
         "naam": "Noord-Holland (met Amsterdam)",
-        "lijnen_gemeten": 225,
-        "gemeten": 53731,
+        "lijnen_gemeten": 226,
+        "gemeten": 53741,
         "uitval": 786,
         "op_tijd": 565,
         "te_laat": 221,
@@ -6259,18 +6310,18 @@
         "pct_uitval": 1.5,
         "pct_op_tijd": 71.9,
         "vandaag": {
-          "gemeten": 40,
+          "gemeten": 43,
           "uitval": 2,
           "op_tijd": 2,
           "te_laat": 0,
           "ingekort": 0,
-          "pct_uitval": 5.0,
+          "pct_uitval": 4.7,
           "pct_op_tijd": 100.0
         },
         "dagen": [
           {
             "datum": "2026-12-04",
-            "ritten": 40,
+            "ritten": 43,
             "uitval": 2,
             "te_laat": 0,
             "lijnen": [
@@ -6287,7 +6338,7 @@
           },
           {
             "datum": "2026-12-03",
-            "ritten": 17834,
+            "ritten": 17841,
             "uitval": 304,
             "te_laat": 89,
             "lijnen": [
@@ -8269,7 +8320,7 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 39,
-            "gemeten": 10816,
+            "gemeten": 10820,
             "uitval": 76,
             "op_tijd": 51,
             "te_laat": 25,
@@ -8282,7 +8333,7 @@
             "vervoerder": "GVB",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 55,
-            "gemeten": 21221,
+            "gemeten": 21224,
             "uitval": 463,
             "op_tijd": 344,
             "te_laat": 119,
@@ -8333,8 +8384,8 @@
             "naam": "Zaanstreek-Waterland",
             "vervoerder": "EBS",
             "opdrachtgever": "Vervoerregio Amsterdam",
-            "lijnen_gemeten": 39,
-            "gemeten": 8958,
+            "lijnen_gemeten": 40,
+            "gemeten": 8961,
             "uitval": 132,
             "op_tijd": 99,
             "te_laat": 33,
@@ -10851,7 +10902,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 117,
+            "gemeten": 120,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11271,7 +11322,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11299,6 +11350,20 @@
             "weinig_ritten": true
           },
           {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "lijn": "N19",
+            "naam": "Amsterdam Centraal via Oostzaan – Zaandam",
+            "soort": "bus",
+            "deel": "Zaanstreek-Waterland",
+            "weinig_ritten": true
+          },
+          {
             "gemeten": 23,
             "uitval": 0,
             "op_tijd": 0,
@@ -11313,7 +11378,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11383,7 +11448,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 40,
+            "gemeten": 41,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11425,7 +11490,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 4,
+            "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11453,7 +11518,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 3,
+            "gemeten": 4,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11467,7 +11532,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 16,
+            "gemeten": 17,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
