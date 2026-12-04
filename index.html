@@ -191,6 +191,7 @@ footer { margin-top: 40px; border-top: 1px solid var(--border); padding-top: 16p
 nav.snel { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--border); }
 nav.snel .binnen { display: flex; gap: 0 18px; overflow-x: auto; }
 nav.snel a { display: inline-block; padding: 11px 0; font-weight: 600; text-decoration: none; white-space: nowrap; }
+nav.snel a[hidden] { display: none; }
 main.binnen { padding-top: 8px; padding-bottom: 32px; }
 section { scroll-margin-top: 56px; }
 h2 { margin-top: 36px; }
@@ -257,11 +258,18 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
 </header>
 
 <nav class="snel" aria-label="Op deze pagina"><div class="binnen">
-  <a href="#lijnen" id="nav-lijnen">Vier lijnen</a><a href="#provincie" id="nav-provincie">Vandaag</a><a href="#melden">Melden</a><a href="zo-kan-het-ook/">Zo kan het ook</a><a href="#meer">Meer weten</a>
+  <a href="#lijnen" id="nav-lijnen">Vier lijnen</a><a href="#provincie" id="nav-provincie">Vandaag</a><a href="#melden">Melden</a><a href="rapport/2026-11/" id="nav-rapport" hidden>Rapport november</a><a href="zo-kan-het-ook/">Zo kan het ook</a><a href="#meer">Meer weten</a>
 </div></nav>
 
 <main class="binnen">
 <noscript><p class="box warn">Voor deze pagina is JavaScript nodig om de cijfers te tonen.</p></noscript>
+
+<!-- Verschijnt pas als rapport/2026-11/ op de openbare site staat (publiceer.sh kopieert die map vanaf OPENBAAR_VANAF). -->
+<section id="rapport-blok" class="box" hidden style="margin-top:24px">
+  <h2 style="margin-top:0">Rapport over november 2026</h2>
+  <p>Per afspraak uit de concessie: wat er gevraagd wordt, en wat de open OV-data in november lieten zien op de lijnen 272, 302, 315 en 376.</p>
+  <p style="margin:0"><a class="knop" href="rapport/2026-11/">Naar het rapport</a> &nbsp; <a href="rapport/2026-11/video/">Of bekijk de video (1:41)</a></p>
+</section>
 
 <section id="regios" aria-labelledby="h-regios" hidden>
   <h2 id="h-regios">Uitval per regio</h2>
@@ -1271,6 +1279,13 @@ const lokaal = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
     ]));
     document.getElementById("dagen").hidden = true;
   });
+
+// Rapport over november: blok en link alleen tonen als de map al openbaar is.
+fetch("rapport/2026-11/", { method: "HEAD", cache: "no-store" }).then(function (r) {
+  if (!r.ok) return;
+  document.getElementById("rapport-blok").hidden = false;
+  document.getElementById("nav-rapport").hidden = false;
+}).catch(function () {});
 
 // 'Zo kan het ook': het nieuwste voorbeeld uit zo-kan-het-ook/voorbeelden.json, met een link naar de pagina.
 fetch("zo-kan-het-ook/voorbeelden.json", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
