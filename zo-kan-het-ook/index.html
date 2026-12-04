@@ -146,7 +146,8 @@ function maandTabel(m, min) {
     }
     tekstenCel = el("td", { cls: "num", text: String(c.teksten) });
     if (c.pct == null) {
-      goedCel = el("td", { cls: "num" }, [el("span", { cls: "chip", text: "te weinig" })]);
+      goedCel = el("td", { cls: "num" }, [document.createTextNode(String(c.alle_richtlijnen) + " "),
+        el("span", { cls: "chip", text: "geen %", attrs: { title: "Minder dan " + min + " verschillende teksten: geen percentage" } })]);
       balk = el("td", { cls: "col-balk" });
     } else {
       goedCel = el("td", { cls: "num", text: c.alle_richtlijnen + " (" + c.pct + "%)" });
