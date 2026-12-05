@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-05T03:20:33+01:00",
+  "bijgewerkt": "2026-12-05T03:35:22+01:00",
   "meetperiode": {
     "van": "2026-12-01",
     "tot": "2026-12-04"
@@ -327,9 +327,9 @@
   "stakingsdagen": {},
   "meetdekking": {
     "van": "2026-12-01T00:00:58+01:00",
-    "tot": "2026-12-05T03:19:52+01:00",
-    "gelukt": 2948,
-    "verwacht": 2980,
+    "tot": "2026-12-05T03:33:52+01:00",
+    "gelukt": 2955,
+    "verwacht": 2987,
     "aandeel": 0.9893
   },
   "haltesluitingen": [
@@ -444,7 +444,7 @@
         },
         {
           "eerst_gezien": "2026-11-27T18:50+01:00",
-          "laatst_gezien": "2026-12-05T03:20+01:00",
+          "laatst_gezien": "2026-12-05T03:34+01:00",
           "kop": "U-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.",
           "tekst": "Oorzaak : onbekend \nEffect : \nMaatregelen : \nU-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.\n",
           "geldig_van": "2026-12-05T06:00+01:00",
@@ -457,9 +457,9 @@
     "dagen": [
       {
         "datum": "2026-12-04",
-        "lijnen_gemeten": 107,
+        "lijnen_gemeten": 109,
         "totaal": {
-          "ritten": 7015,
+          "ritten": 7018,
           "uitval": 82,
           "te_laat": 25
         },
@@ -3170,8 +3170,8 @@
     "regios": [
       {
         "naam": "Utrecht",
-        "lijnen_gemeten": 106,
-        "gemeten": 26337,
+        "lijnen_gemeten": 108,
+        "gemeten": 26340,
         "uitval": 354,
         "op_tijd": 219,
         "te_laat": 135,
@@ -3193,7 +3193,7 @@
         "dagen": [
           {
             "datum": "2026-12-04",
-            "ritten": 6587,
+            "ritten": 6590,
             "uitval": 81,
             "te_laat": 24,
             "lijnen": [
@@ -4586,8 +4586,8 @@
             "naam": "Utrecht Buiten",
             "vervoerder": "Keolis",
             "opdrachtgever": "Provincie Utrecht",
-            "lijnen_gemeten": 57,
-            "gemeten": 13846,
+            "lijnen_gemeten": 59,
+            "gemeten": 13849,
             "uitval": 174,
             "op_tijd": 132,
             "te_laat": 42,
@@ -6131,7 +6131,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 1,
+            "gemeten": 2,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -6211,6 +6211,23 @@
             "pct_norm": null,
             "lijn": "N7",
             "naam": "Utrecht – Oudewater",
+            "soort": "bus",
+            "deel": "Utrecht Buiten",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
+            "lijn": "N8",
+            "naam": "Utrecht – Wageningen",
             "soort": "bus",
             "deel": "Utrecht Buiten",
             "weinig_ritten": true
@@ -6386,6 +6403,23 @@
             "weinig_ritten": true
           },
           {
+            "gemeten": 1,
+            "uitval": 0,
+            "op_tijd": 0,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 0.0,
+            "pct_op_tijd": null,
+            "haltes": 0,
+            "haltes_op_tijd": 0,
+            "pct_norm": null,
+            "lijn": "N26",
+            "naam": "Amsterdam – Woerden",
+            "soort": "bus",
+            "deel": "Utrecht Buiten",
+            "weinig_ritten": true
+          },
+          {
             "gemeten": 5,
             "uitval": 0,
             "op_tijd": 0,
@@ -6407,27 +6441,27 @@
       {
         "naam": "Noord-Holland (met Amsterdam)",
         "lijnen_gemeten": 227,
-        "gemeten": 71794,
-        "uitval": 1034,
-        "op_tijd": 745,
+        "gemeten": 71810,
+        "uitval": 1035,
+        "op_tijd": 746,
         "te_laat": 289,
         "ingekort": 381,
         "pct_uitval": 1.4,
         "pct_op_tijd": 72.1,
         "vandaag": {
-          "gemeten": 57,
-          "uitval": 2,
-          "op_tijd": 1,
+          "gemeten": 67,
+          "uitval": 3,
+          "op_tijd": 2,
           "te_laat": 1,
           "ingekort": 0,
-          "pct_uitval": 3.5,
-          "pct_op_tijd": 50.0
+          "pct_uitval": 4.5,
+          "pct_op_tijd": 66.7
         },
         "dagen": [
           {
             "datum": "2026-12-05",
-            "ritten": 57,
-            "uitval": 2,
+            "ritten": 67,
+            "uitval": 3,
             "te_laat": 1,
             "lijnen": [
               {
@@ -6435,7 +6469,7 @@
                 "naam": "Lijn 288",
                 "soort": "bus",
                 "deel": "Amsterdam",
-                "ritten": 5,
+                "ritten": 6,
                 "uitval": 1,
                 "te_laat": 1
               },
@@ -6444,15 +6478,15 @@
                 "naam": "Lijn 293",
                 "soort": "bus",
                 "deel": "Amsterdam",
-                "ritten": 5,
-                "uitval": 1,
+                "ritten": 6,
+                "uitval": 2,
                 "te_laat": 0
               }
             ]
           },
           {
             "datum": "2026-12-04",
-            "ritten": 17958,
+            "ritten": 17964,
             "uitval": 248,
             "te_laat": 67,
             "lijnen": [
@@ -9099,7 +9133,7 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 39,
-            "gemeten": 14465,
+            "gemeten": 14469,
             "uitval": 101,
             "op_tijd": 66,
             "te_laat": 35,
@@ -9112,13 +9146,13 @@
             "vervoerder": "GVB",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 55,
-            "gemeten": 28325,
-            "uitval": 594,
-            "op_tijd": 445,
+            "gemeten": 28335,
+            "uitval": 595,
+            "op_tijd": 446,
             "te_laat": 149,
             "ingekort": 238,
             "pct_uitval": 2.1,
-            "pct_op_tijd": 74.9
+            "pct_op_tijd": 75.0
           },
           {
             "naam": "Gooi en Vechtstreek",
@@ -9164,7 +9198,7 @@
             "vervoerder": "EBS",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 40,
-            "gemeten": 12016,
+            "gemeten": 12018,
             "uitval": 170,
             "op_tijd": 129,
             "te_laat": 41,
@@ -10029,12 +10063,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 51,
+            "gemeten": 53,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 7.8,
+            "pct_uitval": 7.5,
             "pct_op_tijd": 100.0,
             "lijn": "N87",
             "naam": "Lijn 287",
@@ -11807,7 +11841,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 59,
+            "gemeten": 61,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11821,7 +11855,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 168,
+            "gemeten": 170,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11833,6 +11867,20 @@
             "soort": "bus",
             "deel": "Amstelland-Meerlanden",
             "weinig_ritten": false
+          },
+          {
+            "gemeten": 17,
+            "uitval": 2,
+            "op_tijd": 2,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 11.8,
+            "pct_op_tijd": 100.0,
+            "lijn": "N93",
+            "naam": "Lijn 293",
+            "soort": "bus",
+            "deel": "Amsterdam",
+            "weinig_ritten": true
           },
           {
             "gemeten": 19,
@@ -11877,26 +11925,12 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 16,
-            "uitval": 1,
-            "op_tijd": 1,
-            "te_laat": 0,
-            "ingekort": 0,
-            "pct_uitval": 6.2,
-            "pct_op_tijd": 100.0,
-            "lijn": "N93",
-            "naam": "Lijn 293",
-            "soort": "bus",
-            "deel": "Amsterdam",
-            "weinig_ritten": true
-          },
-          {
-            "gemeten": 17,
+            "gemeten": 18,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
             "ingekort": 0,
-            "pct_uitval": 5.9,
+            "pct_uitval": 5.6,
             "pct_op_tijd": 0.0,
             "lijn": "N88",
             "naam": "Lijn 288",
@@ -12129,7 +12163,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 17,
+            "gemeten": 18,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12143,7 +12177,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 6,
+            "gemeten": 7,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12227,7 +12261,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 9,
+            "gemeten": 10,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12269,7 +12303,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 19,
+            "gemeten": 20,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12283,7 +12317,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 14,
+            "gemeten": 15,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12297,7 +12331,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 13,
+            "gemeten": 14,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12311,7 +12345,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 12,
+            "gemeten": 13,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12339,7 +12373,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 26,
+            "gemeten": 27,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
