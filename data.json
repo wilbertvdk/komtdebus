@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-05T02:20:37+01:00",
+  "bijgewerkt": "2026-12-05T02:35:31+01:00",
   "meetperiode": {
     "van": "2026-12-01",
     "tot": "2026-12-04"
@@ -327,9 +327,9 @@
   "stakingsdagen": {},
   "meetdekking": {
     "van": "2026-12-01T00:00:58+01:00",
-    "tot": "2026-12-05T02:19:52+01:00",
-    "gelukt": 2918,
-    "verwacht": 2950,
+    "tot": "2026-12-05T02:33:52+01:00",
+    "gelukt": 2925,
+    "verwacht": 2957,
     "aandeel": 0.9892
   },
   "haltesluitingen": [
@@ -444,7 +444,7 @@
         },
         {
           "eerst_gezien": "2026-11-27T18:50+01:00",
-          "laatst_gezien": "2026-12-05T02:20+01:00",
+          "laatst_gezien": "2026-12-05T02:34+01:00",
           "kop": "U-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.",
           "tekst": "Oorzaak : onbekend \nEffect : \nMaatregelen : \nU-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.\n",
           "geldig_van": "2026-12-05T06:00+01:00",
@@ -6390,33 +6390,43 @@
       {
         "naam": "Noord-Holland (met Amsterdam)",
         "lijnen_gemeten": 226,
-        "gemeten": 71730,
-        "uitval": 1032,
+        "gemeten": 71744,
+        "uitval": 1033,
         "op_tijd": 744,
-        "te_laat": 288,
+        "te_laat": 289,
         "ingekort": 381,
         "pct_uitval": 1.4,
-        "pct_op_tijd": 72.1,
+        "pct_op_tijd": 72.0,
         "vandaag": {
-          "gemeten": 27,
-          "uitval": 0,
+          "gemeten": 35,
+          "uitval": 1,
           "op_tijd": 0,
-          "te_laat": 0,
+          "te_laat": 1,
           "ingekort": 0,
-          "pct_uitval": 0.0,
-          "pct_op_tijd": null
+          "pct_uitval": 2.9,
+          "pct_op_tijd": 0.0
         },
         "dagen": [
           {
             "datum": "2026-12-05",
-            "ritten": 27,
-            "uitval": 0,
-            "te_laat": 0,
-            "lijnen": []
+            "ritten": 35,
+            "uitval": 1,
+            "te_laat": 1,
+            "lijnen": [
+              {
+                "lijn": "N88",
+                "naam": "Lijn 288",
+                "soort": "bus",
+                "deel": "Amsterdam",
+                "ritten": 4,
+                "uitval": 1,
+                "te_laat": 1
+              }
+            ]
           },
           {
             "datum": "2026-12-04",
-            "ritten": 17924,
+            "ritten": 17930,
             "uitval": 248,
             "te_laat": 67,
             "lijnen": [
@@ -9063,7 +9073,7 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 39,
-            "gemeten": 14445,
+            "gemeten": 14450,
             "uitval": 101,
             "op_tijd": 66,
             "te_laat": 35,
@@ -9076,13 +9086,13 @@
             "vervoerder": "GVB",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 55,
-            "gemeten": 28295,
-            "uitval": 592,
+            "gemeten": 28303,
+            "uitval": 593,
             "op_tijd": 444,
-            "te_laat": 148,
+            "te_laat": 149,
             "ingekort": 238,
             "pct_uitval": 2.1,
-            "pct_op_tijd": 75.0
+            "pct_op_tijd": 74.9
           },
           {
             "naam": "Gooi en Vechtstreek",
@@ -9128,7 +9138,7 @@
             "vervoerder": "EBS",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 40,
-            "gemeten": 12003,
+            "gemeten": 12004,
             "uitval": 170,
             "op_tijd": 129,
             "te_laat": 41,
@@ -9867,7 +9877,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 795,
+            "gemeten": 796,
             "uitval": 6,
             "op_tijd": 6,
             "te_laat": 0,
@@ -11757,7 +11767,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 52,
+            "gemeten": 54,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11771,7 +11781,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 156,
+            "gemeten": 159,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -11785,12 +11795,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 47,
+            "gemeten": 48,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 8.5,
+            "pct_uitval": 8.3,
             "pct_op_tijd": 100.0,
             "lijn": "N87",
             "naam": "Lijn 287",
@@ -11836,6 +11846,20 @@
             "pct_op_tijd": 100.0,
             "lijn": "218",
             "naam": "",
+            "soort": "bus",
+            "deel": "Amsterdam",
+            "weinig_ritten": true
+          },
+          {
+            "gemeten": 16,
+            "uitval": 1,
+            "op_tijd": 0,
+            "te_laat": 1,
+            "ingekort": 0,
+            "pct_uitval": 6.2,
+            "pct_op_tijd": 0.0,
+            "lijn": "N88",
+            "naam": "Lijn 288",
             "soort": "bus",
             "deel": "Amsterdam",
             "weinig_ritten": true
@@ -12163,7 +12187,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 7,
+            "gemeten": 8,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12191,7 +12215,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 15,
+            "gemeten": 16,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12205,7 +12229,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 12,
+            "gemeten": 13,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12219,21 +12243,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 15,
-            "uitval": 0,
-            "op_tijd": 0,
-            "te_laat": 0,
-            "ingekort": 0,
-            "pct_uitval": 0.0,
-            "pct_op_tijd": null,
-            "lijn": "N88",
-            "naam": "Lijn 288",
-            "soort": "bus",
-            "deel": "Amsterdam",
-            "weinig_ritten": true
-          },
-          {
-            "gemeten": 11,
+            "gemeten": 12,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12261,7 +12271,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 14,
+            "gemeten": 15,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12289,7 +12299,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 24,
+            "gemeten": 25,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
