@@ -1,8 +1,8 @@
 {
-  "bijgewerkt": "2026-12-06T07:05:10+01:00",
+  "bijgewerkt": "2026-12-06T07:20:17+01:00",
   "meetperiode": {
     "van": "2026-12-01",
-    "tot": "2026-12-05"
+    "tot": "2026-12-06"
   },
   "telperiode": {
     "sinds": "2026-12-01",
@@ -35,10 +35,10 @@
       "dicht": []
     },
     "302": {
-      "gepland": 628,
-      "gemeten": 628,
+      "gepland": 629,
+      "gemeten": 629,
       "aantal": {
-        "gereden": 606,
+        "gereden": 607,
         "ingekort": 7,
         "uitval, op tijd": 8,
         "uitval, te laat": 2,
@@ -69,7 +69,7 @@
       },
       "meetperiode": {
         "van": "2026-12-01",
-        "tot": "2026-12-05"
+        "tot": "2026-12-06"
       },
       "dicht": []
     },
@@ -342,14 +342,24 @@
       "uitval, te laat": 2,
       "niet gemeld": 0,
       "geen meting": 0
+    },
+    {
+      "datum": "2026-12-06",
+      "lijn": "302",
+      "gereden": 1,
+      "ingekort": 0,
+      "uitval, op tijd": 0,
+      "uitval, te laat": 0,
+      "niet gemeld": 0,
+      "geen meting": 0
     }
   ],
   "stakingsdagen": {},
   "meetdekking": {
     "van": "2026-12-01T00:00:58+01:00",
-    "tot": "2026-12-06T07:04:48+01:00",
-    "gelukt": 3769,
-    "verwacht": 3812,
+    "tot": "2026-12-06T07:18:48+01:00",
+    "gelukt": 3776,
+    "verwacht": 3819,
     "aandeel": 0.9887
   },
   "haltesluitingen": [
@@ -464,7 +474,7 @@
         },
         {
           "eerst_gezien": "2026-11-27T18:50+01:00",
-          "laatst_gezien": "2026-12-06T07:03+01:00",
+          "laatst_gezien": "2026-12-06T07:15+01:00",
           "kop": "U-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.",
           "tekst": "Oorzaak : onbekend \nEffect : \nMaatregelen : \nU-OV: Nieuwe dienstregeling vanaf zondag 13 december. Kijk op u-ov.nl voor meer informatie.\n",
           "geldig_van": "2026-12-05T06:00+01:00",
@@ -475,6 +485,16 @@
   ],
   "provincie": {
     "dagen": [
+      {
+        "datum": "2026-12-06",
+        "lijnen_gemeten": 1,
+        "totaal": {
+          "ritten": 1,
+          "uitval": 0,
+          "te_laat": 0
+        },
+        "lijnen": []
+      },
       {
         "datum": "2026-12-05",
         "lijnen_gemeten": 77,
@@ -3063,7 +3083,7 @@
       {
         "naam": "Utrecht",
         "lijnen_gemeten": 113,
-        "gemeten": 30862,
+        "gemeten": 30863,
         "uitval": 412,
         "op_tijd": 262,
         "te_laat": 150,
@@ -3074,15 +3094,22 @@
         "haltes_op_tijd": 14524,
         "pct_norm": 86.0,
         "vandaag": {
-          "gemeten": 0,
+          "gemeten": 1,
           "uitval": 0,
           "op_tijd": 0,
           "te_laat": 0,
           "ingekort": 0,
-          "pct_uitval": null,
+          "pct_uitval": 0.0,
           "pct_op_tijd": null
         },
         "dagen": [
+          {
+            "datum": "2026-12-06",
+            "ritten": 1,
+            "uitval": 0,
+            "te_laat": 0,
+            "lijnen": []
+          },
           {
             "datum": "2026-12-05",
             "ritten": 4492,
@@ -4712,7 +4739,7 @@
             "vervoerder": "Keolis",
             "opdrachtgever": "Provincie Utrecht",
             "lijnen_gemeten": 64,
-            "gemeten": 16300,
+            "gemeten": 16301,
             "uitval": 209,
             "op_tijd": 164,
             "te_laat": 45,
@@ -4930,7 +4957,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 623,
+            "gemeten": 624,
             "uitval": 10,
             "op_tijd": 8,
             "te_laat": 2,
@@ -6651,35 +6678,44 @@
       {
         "naam": "Noord-Holland (met Amsterdam)",
         "lijnen_gemeten": 232,
-        "gemeten": 85872,
-        "uitval": 1187,
+        "gemeten": 85902,
+        "uitval": 1188,
         "op_tijd": 880,
-        "te_laat": 307,
+        "te_laat": 308,
         "ingekort": 457,
         "pct_uitval": 1.4,
         "pct_op_tijd": 74.1,
         "vandaag": {
-          "gemeten": 233,
-          "uitval": 3,
+          "gemeten": 263,
+          "uitval": 4,
           "op_tijd": 3,
-          "te_laat": 0,
+          "te_laat": 1,
           "ingekort": 1,
-          "pct_uitval": 1.3,
-          "pct_op_tijd": 100.0
+          "pct_uitval": 1.5,
+          "pct_op_tijd": 75.0
         },
         "dagen": [
           {
             "datum": "2026-12-06",
-            "ritten": 233,
-            "uitval": 3,
-            "te_laat": 0,
+            "ritten": 263,
+            "uitval": 4,
+            "te_laat": 1,
             "lijnen": [
+              {
+                "lijn": "397",
+                "naam": "Nieuw-Vennep P+R Getsew – Amsterdam Elandsgracht",
+                "soort": "bus",
+                "deel": "Amstelland-Meerlanden",
+                "ritten": 7,
+                "uitval": 1,
+                "te_laat": 1
+              },
               {
                 "lijn": "N91",
                 "naam": "Lijn 291",
                 "soort": "bus",
                 "deel": "Amsterdam",
-                "ritten": 10,
+                "ritten": 11,
                 "uitval": 3,
                 "te_laat": 0
               }
@@ -9720,20 +9756,20 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 39,
-            "gemeten": 16984,
-            "uitval": 106,
+            "gemeten": 17002,
+            "uitval": 107,
             "op_tijd": 71,
-            "te_laat": 35,
+            "te_laat": 36,
             "ingekort": 37,
             "pct_uitval": 0.6,
-            "pct_op_tijd": 67.0
+            "pct_op_tijd": 66.4
           },
           {
             "naam": "Amsterdam",
             "vervoerder": "GVB",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 55,
-            "gemeten": 34456,
+            "gemeten": 34468,
             "uitval": 696,
             "op_tijd": 534,
             "te_laat": 162,
@@ -10062,7 +10098,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 844,
+            "gemeten": 845,
             "uitval": 17,
             "op_tijd": 12,
             "te_laat": 5,
@@ -10076,7 +10112,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1038,
+            "gemeten": 1040,
             "uitval": 16,
             "op_tijd": 11,
             "te_laat": 5,
@@ -10216,7 +10252,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 580,
+            "gemeten": 581,
             "uitval": 12,
             "op_tijd": 11,
             "te_laat": 1,
@@ -10300,7 +10336,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 589,
+            "gemeten": 590,
             "uitval": 10,
             "op_tijd": 3,
             "te_laat": 7,
@@ -10426,7 +10462,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1102,
+            "gemeten": 1104,
             "uitval": 8,
             "op_tijd": 3,
             "te_laat": 5,
@@ -10440,7 +10476,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1597,
+            "gemeten": 1600,
             "uitval": 8,
             "op_tijd": 7,
             "te_laat": 1,
@@ -10510,7 +10546,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 674,
+            "gemeten": 675,
             "uitval": 7,
             "op_tijd": 6,
             "te_laat": 1,
@@ -10524,7 +10560,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1330,
+            "gemeten": 1332,
             "uitval": 7,
             "op_tijd": 6,
             "te_laat": 1,
@@ -10692,7 +10728,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1104,
+            "gemeten": 1105,
             "uitval": 5,
             "op_tijd": 4,
             "te_laat": 1,
@@ -10706,7 +10742,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1226,
+            "gemeten": 1228,
             "uitval": 5,
             "op_tijd": 4,
             "te_laat": 1,
@@ -10860,7 +10896,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 483,
+            "gemeten": 484,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
@@ -10888,7 +10924,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 593,
+            "gemeten": 594,
             "uitval": 4,
             "op_tijd": 1,
             "te_laat": 3,
@@ -10916,7 +10952,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 750,
+            "gemeten": 752,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
@@ -10925,6 +10961,20 @@
             "pct_op_tijd": 100.0,
             "lijn": "191",
             "naam": "(Knooppunt Noord) – P30 – Schiphol Anchoragelaan",
+            "soort": "bus",
+            "deel": "Amstelland-Meerlanden",
+            "weinig_ritten": false
+          },
+          {
+            "gemeten": 1324,
+            "uitval": 4,
+            "op_tijd": 1,
+            "te_laat": 3,
+            "ingekort": 3,
+            "pct_uitval": 0.3,
+            "pct_op_tijd": 25.0,
+            "lijn": "397",
+            "naam": "Nieuw-Vennep P+R Getsew – Amsterdam Elandsgracht",
             "soort": "bus",
             "deel": "Amstelland-Meerlanden",
             "weinig_ritten": false
@@ -11009,20 +11059,6 @@
             "pct_op_tijd": 66.7,
             "lijn": "341",
             "naam": "Hoofddorp Spaarne Gasthuis – Schiphol Airport",
-            "soort": "bus",
-            "deel": "Amstelland-Meerlanden",
-            "weinig_ritten": false
-          },
-          {
-            "gemeten": 1322,
-            "uitval": 3,
-            "op_tijd": 1,
-            "te_laat": 2,
-            "ingekort": 3,
-            "pct_uitval": 0.2,
-            "pct_op_tijd": 33.3,
-            "lijn": "397",
-            "naam": "Nieuw-Vennep P+R Getsew – Amsterdam Elandsgracht",
             "soort": "bus",
             "deel": "Amstelland-Meerlanden",
             "weinig_ritten": false
@@ -11490,7 +11526,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 397,
+            "gemeten": 399,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -12050,7 +12086,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 465,
+            "gemeten": 466,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -12512,12 +12548,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 30,
+            "gemeten": 31,
             "uitval": 3,
             "op_tijd": 3,
             "te_laat": 0,
             "ingekort": 1,
-            "pct_uitval": 10.0,
+            "pct_uitval": 9.7,
             "pct_op_tijd": 100.0,
             "lijn": "N91",
             "naam": "Lijn 291",
@@ -12540,12 +12576,12 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 30,
+            "gemeten": 31,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
             "ingekort": 0,
-            "pct_uitval": 6.7,
+            "pct_uitval": 6.5,
             "pct_op_tijd": 50.0,
             "lijn": "N89",
             "naam": "Lijn 289",
@@ -12568,12 +12604,12 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 37,
+            "gemeten": 38,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 5.4,
+            "pct_uitval": 5.3,
             "pct_op_tijd": 100.0,
             "lijn": "N93",
             "naam": "Lijn 293",
@@ -12582,12 +12618,12 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 40,
+            "gemeten": 41,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 5.0,
+            "pct_uitval": 4.9,
             "pct_op_tijd": 100.0,
             "lijn": "N82",
             "naam": "Lijn 282",
@@ -13016,7 +13052,7 @@
             "weinig_ritten": true
           },
           {
-            "gemeten": 34,
+            "gemeten": 35,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
