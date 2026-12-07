@@ -478,6 +478,9 @@ footer.voet { padding: 40px 0 60px; color: var(--muted); font-size: 0.84rem; }
       afspraken in 3.1 tot en met 3.6. Die reactie staat in eigen woorden bij elke paragraaf, in een apart blauw
       kader. Mijn eigen opmerkingen daarbij staan eronder, los van dat kader. Keolis en Transdev reageerden op 25 november samen op het proefrapport van 16 november. Ze boden een gesprek aan over de signalen van reizigers, samen met de provincie. Dat gesprek wordt nu gepland. Op dit rapport kwam van hen vóór 4 december 17:00 geen aparte reactie. De cijfers over
       november zijn dezelfde als in de versie van 1 december.</p>
+      <p><b>Aanpassing 7 december.</b> Na vragen van een lezer heb ik twee punten nagekeken. In 3.5 was het getal over de staking te stellig: ik had
+niet meegenomen dat Transdev zijn annuleringen automatisch liet vervallen zodra de bus zich meldde. In 3.2 telt mijn
+tabel niet mee wat Transdev al in de dienstregeling zelf aanpaste. De overige cijfers zijn niet veranderd.</p>
     </div>
   </div>
 </section>
@@ -698,6 +701,11 @@ footer.voet { padding: 40px 0 60px; color: var(--muted); font-size: 0.84rem; }
       Keolis kwam de melding per rit bijna altijd pas in de nacht van de dag zelf, rond 03:15. Bij Transdev kwam ruim de
       helft vóór 18:00 de dag ervoor: dan toonde een reisplanner het de avond ervoor al wel.</p>
       <p class="small muted">Tabel 6, 2–30 november: haltes die de bus oversloeg, met een vooraf aangekondigde sluiting; rood is het deel waarvan de melding per rit (KV17) pas na 18:00 de dag ervoor kwam (Transdev: 820).</p>
+      <p class="small"><b>Aanpassing 7 december.</b> De tabel telt alleen haltes die per rit zijn gemeld. Transdev verwerkt omleidingen ook in de dienstregeling zelf
+(NeTEx), en dan komt er geen melding per rit. Op 5, 6 en 7 december haalde Transdev zo 2.597 haltepassages uit de
+ritten. Die manier is op tijd als de dienstregeling uiterlijk om 18:00 de dag ervoor klaarstaat. De bestanden over
+november staan niet meer bij het NDOV-loket, dus ik weet niet hoeveel het er toen waren. Het percentage van 43%
+geldt alleen voor de per rit gemelde haltes. Keolis heb ik niet op dezelfde manier nagekeken.</p>
     </div>
 
     <div class="kaart" data-anim="broers">
@@ -796,11 +804,13 @@ footer.voet { padding: 40px 0 60px; color: var(--muted); font-size: 0.84rem; }
       <div class="staking">
         <div class="stat"><b data-tel="719">719</b><span>maandag</span></div>
         <div class="stat"><b data-tel="244">244</b><span>dinsdag</span></div>
-        <div class="stat rood"><b data-tel="963">963</b><span>bussen reden, maar stonden als vervallen</span></div>
+        <div class="stat rood"><b data-tel="963">963</b><span>reden, maar stonden bij OVapi als vervallen</span></div>
       </div>
-      <p>Transdev annuleerde vooraf alle ritten van bus en tram, en herstelde op de dag
-      zelf een deel. Toch reden er op maandag 719 en op dinsdag 244 bussen die bij vertrek nog als vervallen in de
-      reisinformatie stonden. Keolis annuleerde niets vooraf. Op maandagavond om 23:18 meldde Keolis in een tekstbericht dat er dinsdag
+      <p>Transdev annuleerde vooraf alle ritten van bus en tram, met de aanduiding dat de annulering vanzelf vervalt zodra
+  de bus zich meldt (autorecover). In de open ritdata van OVapi stonden op maandag 719 en op dinsdag 244 bussen bij
+  vertrek nog als vervallen, terwijl ze reden. Bij ongeveer 800 van die 963 had de bus zich vóór vertrek al gemeld.
+  Volgens de standaard voor deze meldingen (KV17) was de annulering toen vervallen. De gegevens bij OVapi lieten dat
+  niet zien. Wat 9292, de NS-app en de haltedisplays toonden, heb ik niet gemeten. Keolis annuleerde niets vooraf. Op maandagavond om 23:18 meldde Keolis in een tekstbericht dat er dinsdag
       geen bussen reden; de ritten zelf annuleerde Keolis pas dinsdag tussen 04:00 en 07:00. Wie maandagavond plande,
       kreeg nog een bus.</p>
     </div>
@@ -838,6 +848,9 @@ footer.voet { padding: 40px 0 60px; color: var(--muted); font-size: 0.84rem; }
       gemeld. Alles standaard annuleren is een eenvoudiger werkwijze dan het omgekeerde. Omdat er achter de schermen veel
       geregeld moest worden, heeft de provincie hier niet hard op aangedrongen, maar ze heeft het wel genoemd in haar
       overleggen met de vervoerders.</p>
+    </div>
+    <div class="kaart">
+      <p style="margin:0"><b>Mijn opmerking (7 december).</b> De provincie reageerde op de eerdere tekst. Een aparte melding dat een rit weer rijdt, is bij autorecover niet nodig.</p>
     </div>
   </div>
 </section>
@@ -1077,9 +1090,9 @@ const AFSPRAKEN = [
     gemeten: "Bus 272: 100,0%. Bus 302: 86,9%. Bus 315: 94,3%. Bus 376: 96,3%, zonder gesloten haltes 92,2%",
     toel: "Tel ik die wel mee, dan was op de vier lijnen samen 67% op tijd gemeld, in plaats van 90% (hoofdstuk 3.1)." },
   { code: "KV1.6 · 3.2", href: "#sluitingen", titel: "Geplande sluitingen uiterlijk om 18:00 de dag ervoor in de dienstregeling",
-    status: "nee", statustekst: "nee", big: "43%", bigklein: "te laat bij Transdev",
+    status: "nee", statustekst: "nee", big: "43%", bigklein: "te laat bij Transdev, van de per rit gemelde haltes",
     afspraak: "Uiterlijk om 18:00 de dag ervoor (KV1.6)",
-    gemeten: "Keolis: geen enkele op tijd. Transdev: 43% te laat",
+    gemeten: "Keolis: geen enkele op tijd. Transdev: van de per rit gemelde haltes 43% te laat; wat Transdev in de dienstregeling zelf aanpaste, is niet geteld",
     toel: "Wie de avond ervoor een reis plant vanaf een halte die de volgende dag dicht is, krijgt toch een reisadvies via die halte (hoofdstuk 3.2)." },
   { code: "KV17 · 3.3", href: "#overslaan", titel: "Haltes die de bus overslaat, op tijd melden",
     status: "nee", statustekst: "nee", big: "1.083", bigklein: "haltes zonder bus en zonder melding, bij 240 ritten op alle U-OV-lijnen (16–30 november)",
@@ -1092,10 +1105,10 @@ const AFSPRAKEN = [
     gemeten: "Van 99,2% van de ritten kwam een bericht. De ritten zonder bericht zijn steeds opeenvolgende ritten van één bus op één dag",
     toel: "Van 60 ritten kwam geen enkel bericht: geen bus te zien en geen melding." },
   { code: "PvE 7.1.1 en 7.1.5 · 3.5", href: "#klopt", titel: "Begrijpelijke en betrouwbare reisinformatie, die actueel is",
-    status: "geen", statustekst: "geen percentage afgesproken", big: "963", bigklein: "bussen reden bij de staking, maar stonden als vervallen",
+    status: "geen", statustekst: "geen percentage afgesproken", big: "963", bigklein: "bussen reden bij de staking, maar stonden in de data van OVapi als vervallen",
     afspraak: "Begrijpelijke en betrouwbare reisinformatie, die actueel is (PvE 7.1.1 en 7.1.5)",
-    gemeten: "3 ritten vervallen gemeld terwijl de bus reed; bij de staking 963",
-    toel: "Op de stakingsdagen reden bij Transdev 963 bussen die in de reisinformatie als vervallen stonden (hoofdstuk 3.5)." },
+    gemeten: "3 ritten vervallen gemeld terwijl de bus reed; bij de staking 963 in de open ritdata van OVapi",
+    toel: "Op de stakingsdagen stonden in de open ritdata van OVapi 963 bussen van Transdev als vervallen terwijl ze reden. Bij ongeveer 800 daarvan had de bus zich vóór vertrek al gemeld; volgens de standaard was de annulering dan vervallen (hoofdstuk 3.5)." },
   { code: "PvE 6.1.22 · 3.6", href: "#optijd", titel: "Op tijd rijden: 90% bij het beginpunt en de knooppunten",
     status: "nee", statustekst: "Geen van de vier lijnen haalt de 90%",
     bars: [["272", 72.8, "72,8%"], ["302", 70.5, "70,5%"], ["315", 74.2, "74,2%"], ["376", 69.7, "69,7%"]], norm: 90,
