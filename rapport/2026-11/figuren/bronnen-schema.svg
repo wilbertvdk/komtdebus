@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1a1a1a">
+  <defs>
+    <marker id="pijl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <!-- kolomkoppen -->
+  <text x="120" y="24" text-anchor="middle" font-weight="bold" font-size="13">De vervoerder levert</text>
+  <text x="375" y="24" text-anchor="middle" font-weight="bold" font-size="13">Landelijk</text>
+  <text x="615" y="24" text-anchor="middle" font-weight="bold" font-size="13">komtdebus.nl: gepland, gemeld, gezien</text>
+  <text x="815" y="24" text-anchor="middle" font-weight="bold" font-size="13">Uitkomst</text>
+
+  <!-- kolom 1: bronnen bij de vervoerder -->
+  <g>
+    <rect x="20" y="45" width="200" height="66" rx="6" fill="#dbe8f6" stroke="#4a78b0"/>
+    <text x="30" y="65" font-weight="bold">Dienstregeling</text>
+    <text x="30" y="82">KV1 of NeTEx, uit de planning</text>
+    <text x="30" y="99" fill="#4a78b0">planning</text>
+
+    <rect x="20" y="130" width="200" height="66" rx="6" fill="#fbe3cf" stroke="#c0712a"/>
+    <text x="30" y="150" font-weight="bold">KV17: ritwijzigingen</text>
+    <text x="30" y="167">rit vervalt, halte overgeslagen,</text>
+    <text x="30" y="184"><tspan>ingetrokken · </tspan><tspan fill="#c0712a">wijziging</tspan></text>
+
+    <rect x="20" y="215" width="200" height="66" rx="6" fill="#d9efdc" stroke="#3f8a4c"/>
+    <text x="30" y="235" font-weight="bold">KV6: ritregistratie</text>
+    <text x="30" y="252">de bus zelf: vertrek en</text>
+    <text x="30" y="269"><tspan>aankomst per halte · </tspan><tspan fill="#3f8a4c">uitvoering</tspan></text>
+
+    <rect x="20" y="300" width="200" height="66" rx="6" fill="#eeeeee" stroke="#888"/>
+    <text x="30" y="320" font-weight="bold">KV15: tekstberichten</text>
+    <text x="30" y="337">vrije tekst bij halte of lijn,</text>
+    <text x="30" y="354"><tspan>niet per rit · </tspan><tspan fill="#666">informatie</tspan></text>
+  </g>
+
+  <!-- kolom 2: NDOV-loket en OVapi -->
+  <rect x="255" y="45" width="80" height="321" rx="6" fill="#f6f6f6" stroke="#555"/>
+  <text x="295" y="196" text-anchor="middle" font-weight="bold">NDOV-</text>
+  <text x="295" y="212" text-anchor="middle" font-weight="bold">loket</text>
+
+  <rect x="360" y="45" width="130" height="275" rx="6" fill="#f6f6f6" stroke="#555" stroke-dasharray="4 3"/>
+  <text x="425" y="62" text-anchor="middle" font-weight="bold">OVapi</text>
+  <text x="425" y="76" text-anchor="middle" font-size="10" fill="#555">omzetting naar standaard</text>
+  <text x="425" y="98" text-anchor="middle" font-size="11">GTFS: dienstregeling</text>
+  <text x="425" y="182" text-anchor="middle" font-size="11">GTFS-RT ritupdates</text>
+  <text x="425" y="196" text-anchor="middle" font-size="11">(uit KV17), elke 5 min</text>
+  <text x="425" y="267" text-anchor="middle" font-size="11">GTFS-RT posities</text>
+  <text x="425" y="281" text-anchor="middle" font-size="11">(uit KV6), elke 2 min</text>
+
+  <!-- pijlen kolom 1 naar NDOV -->
+  <g stroke="#555" stroke-width="1.4" fill="none" marker-end="url(#pijl)">
+    <line x1="220" y1="78" x2="253" y2="78"/>
+    <line x1="220" y1="163" x2="253" y2="163"/>
+    <line x1="220" y1="248" x2="253" y2="248"/>
+    <line x1="220" y1="333" x2="253" y2="333"/>
+    <!-- NDOV naar OVapi -->
+    <line x1="335" y1="78" x2="358" y2="78"/>
+    <line x1="335" y1="163" x2="358" y2="163"/>
+    <line x1="335" y1="248" x2="358" y2="248"/>
+  </g>
+
+  <!-- reiziger -->
+  <rect x="215" y="420" width="240" height="46" rx="6" fill="#ffffff" stroke="#555"/>
+  <text x="335" y="439" text-anchor="middle" font-weight="bold">De reiziger</text>
+  <text x="335" y="456" text-anchor="middle" font-size="11">reisplanners, apps, schermen bij de halte</text>
+  <line x1="295" y1="366" x2="295" y2="418" stroke="#555" stroke-width="1.4" marker-end="url(#pijl)"/>
+  <text x="302" y="398" font-size="11" fill="#555">dezelfde data</text>
+
+  <!-- kolom 3: gepland, gemeld, gezien -->
+  <g>
+    <rect x="530" y="45" width="170" height="66" rx="6" fill="#dbe8f6" stroke="#4a78b0" stroke-width="2"/>
+    <text x="540" y="66" font-weight="bold">P: gepland</text>
+    <text x="540" y="83" font-size="11">alle ritten in de dienst-</text>
+    <text x="540" y="97" font-size="11">regeling van die dag</text>
+
+    <rect x="530" y="130" width="170" height="66" rx="6" fill="#fbe3cf" stroke="#c0712a" stroke-width="2"/>
+    <text x="540" y="151" font-weight="bold">M: gemeld</text>
+    <text x="540" y="168" font-size="11">per rit: wat, en wanneer</text>
+    <text x="540" y="182" font-size="11">het binnenkwam</text>
+
+    <rect x="530" y="215" width="170" height="66" rx="6" fill="#d9efdc" stroke="#3f8a4c" stroke-width="2"/>
+    <text x="540" y="236" font-weight="bold">G: gezien</text>
+    <text x="540" y="253" font-size="11">positie gezien, of vertrek-</text>
+    <text x="540" y="267" font-size="11">of aankomstbericht</text>
+
+    <rect x="530" y="300" width="170" height="66" rx="6" fill="#eeeeee" stroke="#888" stroke-dasharray="4 3"/>
+    <text x="540" y="320" font-weight="bold">Tekstberichten</text>
+    <text x="540" y="337" font-size="11">niet in de indeling;</text>
+    <text x="540" y="351" font-size="11">wel in hoofdstuk 5</text>
+  </g>
+
+  <!-- pijlen naar gepland, gemeld, gezien -->
+  <g stroke="#555" stroke-width="1.4" fill="none" marker-end="url(#pijl)">
+    <line x1="490" y1="78" x2="528" y2="78"/>
+    <line x1="490" y1="163" x2="528" y2="163"/>
+    <line x1="490" y1="248" x2="528" y2="248"/>
+  </g>
+  <!-- ook rechtstreeks van het loket -->
+  <path d="M335,345 L515,345 L515,180 L528,180" stroke="#555" stroke-width="1.2" fill="none" stroke-dasharray="5 3" marker-end="url(#pijl)"/>
+  <path d="M515,265 L528,265" stroke="#555" stroke-width="1.2" fill="none" stroke-dasharray="5 3" marker-end="url(#pijl)"/>
+  <path d="M515,345 L528,345" stroke="#555" stroke-width="1.2" fill="none" stroke-dasharray="5 3" marker-end="url(#pijl)"/>
+  <text x="530" y="390" font-size="11" fill="#555">- - -  KV6, KV15 en KV17 ook rechtstreeks</text>
+  <text x="530" y="404" font-size="11" fill="#555">van het loket (sinds 1–3 nov): de exacte</text>
+  <text x="530" y="418" font-size="11" fill="#555">tijd van elke melding</text>
+
+  <!-- kolom 4: uitkomst -->
+  <rect x="725" y="45" width="160" height="236" rx="6" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="735" y="66" font-weight="bold">Elke rit in P krijgt</text>
+  <text x="735" y="82" font-weight="bold">één uitkomst</text>
+  <text x="735" y="100" font-size="11" fill="#555">koppeling op ritnummer</text>
+  <text x="735" y="113" font-size="11" fill="#555">van de vervoerder</text>
+  <text x="735" y="138" font-size="11"><tspan font-weight="bold">gereden</tspan>: in G</text>
+  <text x="735" y="158" font-size="11"><tspan font-weight="bold">ingekort</tspan>: in G, haltes</text>
+  <text x="747" y="172" font-size="11">overgeslagen in M</text>
+  <text x="735" y="192" font-size="11"><tspan font-weight="bold">uitval</tspan>: niet in G, in M</text>
+  <text x="747" y="206" font-size="11">als vervallen; op tijd of</text>
+  <text x="747" y="220" font-size="11">te laat gemeld</text>
+  <text x="735" y="240" font-size="11"><tspan font-weight="bold">niet gemeld</tspan>: in P, niet</text>
+  <text x="747" y="254" font-size="11">in G, geen annulering</text>
+  <text x="735" y="272" font-size="10" fill="#555">(of: geen meting)</text>
+
+  <g stroke="#555" stroke-width="1.4" fill="none" marker-end="url(#pijl)">
+    <line x1="700" y1="78" x2="723" y2="78"/>
+    <line x1="700" y1="163" x2="723" y2="163"/>
+    <line x1="700" y1="248" x2="723" y2="248"/>
+  </g>
+</svg>
