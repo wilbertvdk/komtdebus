@@ -943,11 +943,11 @@ function meldLijn(m) {
   return m.lijn + (r ? " → " + r : "");
 }
 
-// Wanneer de reiziger meldde: "18:15" op de dag van de rit, anders "ma 16 nov 20:10".
+// Wanneer de reiziger de melding instuurde: "om 18:15" op de dag van de rit, anders "ma 16 nov 20:10".
 function meldGemeld(m) {
   const v = /^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})/.exec(m.verstuurd || "");
   if (!v) return null;
-  return "Gemeld " + (v[1] === m.datum ? v[2] : meldMoment(v[1], v[2])) + ": ";
+  return "Ingestuurd " + (v[1] === m.datum ? "om " + v[2] : meldMoment(v[1], v[2])) + ": ";
 }
 
 function meldingRij(m) {
