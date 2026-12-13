@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-13T04:20:42+01:00",
+  "bijgewerkt": "2026-12-13T04:35:53+01:00",
   "meetperiode": {
     "van": "2026-12-01",
     "tot": "2026-12-12"
@@ -601,9 +601,9 @@
   "stakingsdagen": {},
   "meetdekking": {
     "van": "2026-12-01T00:00:58+01:00",
-    "tot": "2026-12-13T04:20:28+01:00",
-    "gelukt": 8673,
-    "verwacht": 8770,
+    "tot": "2026-12-13T04:34:28+01:00",
+    "gelukt": 8680,
+    "verwacht": 8777,
     "aandeel": 0.9889
   },
   "haltesluitingen": [
@@ -733,7 +733,7 @@
         "datum": "2026-12-12",
         "lijnen_gemeten": 78,
         "totaal": {
-          "ritten": 4795,
+          "ritten": 4802,
           "uitval": 68,
           "te_laat": 22
         },
@@ -8475,33 +8475,43 @@
       {
         "naam": "Noord-Holland (met Amsterdam)",
         "lijnen_gemeten": 233,
-        "gemeten": 202828,
-        "uitval": 3049,
-        "op_tijd": 1979,
+        "gemeten": 202843,
+        "uitval": 3050,
+        "op_tijd": 1980,
         "te_laat": 1070,
         "ingekort": 1533,
         "pct_uitval": 1.5,
         "pct_op_tijd": 64.9,
         "vandaag": {
-          "gemeten": 87,
-          "uitval": 0,
-          "op_tijd": 0,
+          "gemeten": 96,
+          "uitval": 1,
+          "op_tijd": 1,
           "te_laat": 0,
           "ingekort": 1,
-          "pct_uitval": 0.0,
-          "pct_op_tijd": null
+          "pct_uitval": 1.0,
+          "pct_op_tijd": 100.0
         },
         "dagen": [
           {
             "datum": "2026-12-13",
-            "ritten": 87,
-            "uitval": 0,
+            "ritten": 96,
+            "uitval": 1,
             "te_laat": 0,
-            "lijnen": []
+            "lijnen": [
+              {
+                "lijn": "N83",
+                "naam": "Lijn 283",
+                "soort": "bus",
+                "deel": "Amsterdam",
+                "ritten": 13,
+                "uitval": 1,
+                "te_laat": 0
+              }
+            ]
           },
           {
             "datum": "2026-12-12",
-            "ritten": 14334,
+            "ritten": 14340,
             "uitval": 215,
             "te_laat": 53,
             "lijnen": [
@@ -12828,7 +12838,7 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 39,
-            "gemeten": 39606,
+            "gemeten": 39612,
             "uitval": 257,
             "op_tijd": 134,
             "te_laat": 123,
@@ -12841,9 +12851,9 @@
             "vervoerder": "GVB",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 56,
-            "gemeten": 82920,
-            "uitval": 1954,
-            "op_tijd": 1277,
+            "gemeten": 82929,
+            "uitval": 1955,
+            "op_tijd": 1278,
             "te_laat": 677,
             "ingekort": 724,
             "pct_uitval": 2.4,
@@ -14276,12 +14286,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 169,
+            "gemeten": 171,
             "uitval": 5,
             "op_tijd": 5,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 3.0,
+            "pct_uitval": 2.9,
             "pct_op_tijd": 100.0,
             "lijn": "N87",
             "naam": "Lijn 287",
@@ -14388,12 +14398,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 58,
+            "gemeten": 59,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 6.9,
+            "pct_uitval": 6.8,
             "pct_op_tijd": 100.0,
             "lijn": "N91",
             "naam": "Lijn 291",
@@ -14766,12 +14776,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 61,
+            "gemeten": 62,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 3.3,
+            "pct_uitval": 3.2,
             "pct_op_tijd": 100.0,
             "lijn": "N84",
             "naam": "Lijn 284",
@@ -14780,7 +14790,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 69,
+            "gemeten": 70,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
@@ -14794,12 +14804,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 72,
+            "gemeten": 73,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 2.8,
+            "pct_uitval": 2.7,
             "pct_op_tijd": 100.0,
             "lijn": "N93",
             "naam": "Lijn 293",
@@ -15029,6 +15039,20 @@
             "naam": "Amsterdam Sloterdijk via Edam – Volendam",
             "soort": "bus",
             "deel": "Zaanstreek-Waterland",
+            "weinig_ritten": false
+          },
+          {
+            "gemeten": 97,
+            "uitval": 1,
+            "op_tijd": 1,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 1.0,
+            "pct_op_tijd": 100.0,
+            "lijn": "N83",
+            "naam": "Lijn 283",
+            "soort": "bus",
+            "deel": "Amsterdam",
             "weinig_ritten": false
           },
           {
@@ -15788,21 +15812,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 95,
-            "uitval": 0,
-            "op_tijd": 0,
-            "te_laat": 0,
-            "ingekort": 0,
-            "pct_uitval": 0.0,
-            "pct_op_tijd": null,
-            "lijn": "N83",
-            "naam": "Lijn 283",
-            "soort": "bus",
-            "deel": "Amsterdam",
-            "weinig_ritten": false
-          },
-          {
-            "gemeten": 217,
+            "gemeten": 218,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -15816,7 +15826,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 553,
+            "gemeten": 557,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -15830,7 +15840,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 92,
+            "gemeten": 93,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -15844,12 +15854,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 47,
+            "gemeten": 48,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 8.5,
+            "pct_uitval": 8.3,
             "pct_op_tijd": 100.0,
             "lijn": "N57",
             "naam": "Aalsmeer Busstation – Amsterdam CS",
