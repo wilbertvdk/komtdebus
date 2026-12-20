@@ -1,8 +1,8 @@
 {
-  "bijgewerkt": "2026-12-20T07:05:58+01:00",
+  "bijgewerkt": "2026-12-20T07:20:28+01:00",
   "meetperiode": {
     "van": "2026-12-01",
-    "tot": "2026-12-19"
+    "tot": "2026-12-20"
   },
   "telperiode": {
     "sinds": "2026-12-01",
@@ -49,10 +49,10 @@
       "dicht": []
     },
     "302": {
-      "gepland": 2252,
-      "gemeten": 2252,
+      "gepland": 2253,
+      "gemeten": 2253,
       "aantal": {
-        "gereden": 2169,
+        "gereden": 2170,
         "ingekort": 20,
         "uitval, op tijd": 39,
         "uitval, te laat": 6,
@@ -83,7 +83,7 @@
       },
       "meetperiode": {
         "van": "2026-12-01",
-        "tot": "2026-12-19"
+        "tot": "2026-12-20"
       },
       "dicht": []
     },
@@ -836,14 +836,24 @@
       "uitval, te laat": 1,
       "niet gemeld": 16,
       "geen meting": 0
+    },
+    {
+      "datum": "2026-12-20",
+      "lijn": "302",
+      "gereden": 1,
+      "ingekort": 0,
+      "uitval, op tijd": 0,
+      "uitval, te laat": 0,
+      "niet gemeld": 0,
+      "geen meting": 0
     }
   ],
   "stakingsdagen": {},
   "meetdekking": {
     "van": "2026-12-01T00:00:58+01:00",
-    "tot": "2026-12-20T07:04:48+01:00",
-    "gelukt": 13755,
-    "verwacht": 13892,
+    "tot": "2026-12-20T07:19:18+01:00",
+    "gelukt": 13762,
+    "verwacht": 13900,
     "aandeel": 0.9901
   },
   "haltesluitingen": [
@@ -969,6 +979,16 @@
   ],
   "provincie": {
     "dagen": [
+      {
+        "datum": "2026-12-20",
+        "lijnen_gemeten": 1,
+        "totaal": {
+          "ritten": 1,
+          "uitval": 0,
+          "te_laat": 0
+        },
+        "lijnen": []
+      },
       {
         "datum": "2026-12-19",
         "lijnen_gemeten": 79,
@@ -4107,7 +4127,7 @@
       {
         "naam": "Utrecht",
         "lijnen_gemeten": 118,
-        "gemeten": 113035,
+        "gemeten": 113036,
         "uitval": 1747,
         "op_tijd": 1139,
         "te_laat": 608,
@@ -4119,15 +4139,22 @@
         "pct_norm": 83.8,
         "norm": true,
         "vandaag": {
-          "gemeten": 0,
+          "gemeten": 1,
           "uitval": 0,
           "op_tijd": 0,
           "te_laat": 0,
           "ingekort": 0,
-          "pct_uitval": null,
+          "pct_uitval": 0.0,
           "pct_op_tijd": null
         },
         "dagen": [
+          {
+            "datum": "2026-12-20",
+            "ritten": 1,
+            "uitval": 0,
+            "te_laat": 0,
+            "lijnen": []
+          },
           {
             "datum": "2026-12-19",
             "ritten": 4371,
@@ -6341,7 +6368,7 @@
             "vervoerder": "Keolis",
             "opdrachtgever": "Provincie Utrecht",
             "lijnen_gemeten": 66,
-            "gemeten": 59663,
+            "gemeten": 59664,
             "uitval": 1059,
             "op_tijd": 827,
             "te_laat": 232,
@@ -6500,7 +6527,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2234,
+            "gemeten": 2235,
             "uitval": 45,
             "op_tijd": 39,
             "te_laat": 6,
@@ -8484,7 +8511,7 @@
       {
         "naam": "Noord-Holland (met Amsterdam)",
         "lijnen_gemeten": 245,
-        "gemeten": 319877,
+        "gemeten": 319904,
         "uitval": 4876,
         "op_tijd": 3344,
         "te_laat": 1532,
@@ -8492,18 +8519,18 @@
         "pct_uitval": 1.5,
         "pct_op_tijd": 68.6,
         "vandaag": {
-          "gemeten": 234,
+          "gemeten": 261,
           "uitval": 4,
           "op_tijd": 4,
           "te_laat": 0,
           "ingekort": 0,
-          "pct_uitval": 1.7,
+          "pct_uitval": 1.5,
           "pct_op_tijd": 100.0
         },
         "dagen": [
           {
             "datum": "2026-12-20",
-            "ritten": 234,
+            "ritten": 261,
             "uitval": 4,
             "te_laat": 0,
             "lijnen": [
@@ -12748,7 +12775,7 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 40,
-            "gemeten": 62865,
+            "gemeten": 62882,
             "uitval": 513,
             "op_tijd": 298,
             "te_laat": 215,
@@ -12761,7 +12788,7 @@
             "vervoerder": "GVB",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 59,
-            "gemeten": 130328,
+            "gemeten": 130336,
             "uitval": 3011,
             "op_tijd": 2086,
             "te_laat": 925,
@@ -12813,7 +12840,7 @@
             "vervoerder": "EBS",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 46,
-            "gemeten": 53815,
+            "gemeten": 53817,
             "uitval": 764,
             "op_tijd": 602,
             "te_laat": 162,
@@ -13048,7 +13075,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 3921,
+            "gemeten": 3923,
             "uitval": 80,
             "op_tijd": 52,
             "te_laat": 28,
@@ -13090,7 +13117,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 4943,
+            "gemeten": 4945,
             "uitval": 68,
             "op_tijd": 40,
             "te_laat": 28,
@@ -13216,7 +13243,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 5991,
+            "gemeten": 5993,
             "uitval": 51,
             "op_tijd": 35,
             "te_laat": 16,
@@ -13370,7 +13397,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 4956,
+            "gemeten": 4958,
             "uitval": 43,
             "op_tijd": 23,
             "te_laat": 20,
@@ -13524,7 +13551,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2159,
+            "gemeten": 2160,
             "uitval": 33,
             "op_tijd": 6,
             "te_laat": 27,
@@ -13608,7 +13635,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 4074,
+            "gemeten": 4076,
             "uitval": 28,
             "op_tijd": 14,
             "te_laat": 14,
@@ -13720,7 +13747,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2182,
+            "gemeten": 2183,
             "uitval": 25,
             "op_tijd": 7,
             "te_laat": 18,
@@ -13902,7 +13929,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 4073,
+            "gemeten": 4074,
             "uitval": 17,
             "op_tijd": 15,
             "te_laat": 2,
@@ -13930,7 +13957,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 4521,
+            "gemeten": 4523,
             "uitval": 16,
             "op_tijd": 9,
             "te_laat": 7,
@@ -14014,7 +14041,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1784,
+            "gemeten": 1785,
             "uitval": 12,
             "op_tijd": 10,
             "te_laat": 2,
@@ -14280,7 +14307,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2823,
+            "gemeten": 2825,
             "uitval": 8,
             "op_tijd": 7,
             "te_laat": 1,
@@ -14336,12 +14363,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 95,
+            "gemeten": 96,
             "uitval": 6,
             "op_tijd": 6,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 6.3,
+            "pct_uitval": 6.2,
             "pct_op_tijd": 100.0,
             "lijn": "N91",
             "naam": "Lijn 291",
@@ -14350,7 +14377,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 103,
+            "gemeten": 104,
             "uitval": 6,
             "op_tijd": 6,
             "te_laat": 0,
@@ -14560,7 +14587,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1495,
+            "gemeten": 1497,
             "uitval": 5,
             "op_tijd": 1,
             "te_laat": 4,
@@ -14588,12 +14615,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 119,
+            "gemeten": 120,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 3.4,
+            "pct_uitval": 3.3,
             "pct_op_tijd": 100.0,
             "lijn": "N93",
             "naam": "Lijn 293",
@@ -15036,7 +15063,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 90,
+            "gemeten": 91,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
@@ -15274,7 +15301,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 201,
+            "gemeten": 202,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -15386,7 +15413,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1737,
+            "gemeten": 1738,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -15918,7 +15945,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 208,
+            "gemeten": 209,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -20234,7 +20261,7 @@
             "concessie": "Amsterdam",
             "vervoerder": "GVB",
             "regio": "Noord-Holland (met Amsterdam)",
-            "teksten": 471,
+            "teksten": 474,
             "alle_richtlijnen": 165,
             "pct": 35
           },
