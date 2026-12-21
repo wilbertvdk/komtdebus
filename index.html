@@ -342,7 +342,7 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
   <h3>De norm</h3>
     <p>Volgens de landelijke afspraken over reisinformatie (<a href="https://dova.nu/document/concessiebijlagen" rel="noopener">DOVA, Concessiebijlage Datasets OV, eis KV17.2</a>) moet het bericht dat een bus een halte niet aandoet in <strong>95% van de gevallen binnen zijn vóór de geplande tijd van de bus bij die halte</strong>.</p>
     <p>De norm gaat dus alleen over bussen die niet komen, niet over alle ritten. Een lijn waarop bijna alles rijdt, kan de norm toch missen als de uitval die er is te laat gemeld wordt. Ik tel bij een uitgevallen rit alle haltes, en bij een ingekorte rit de haltes die hij oversloeg.</p>
-    <p>Het Programma van Eisen van de Utrechtse busconcessies verwijst naar deze bijlage van DOVA (artikel 7.2.2). Ik heb de provincie gevraagd te bevestigen dat de norm geldt. Ritten zonder bus én zonder melding ('niet gemeld') tellen hier niet mee; als dat echte uitval was, ligt het percentage lager. Als tijdstip van een melding neem ik het moment waarop die bij het NDOV-loket binnenkwam; daar meet de norm, en daar is de vervoerder verantwoordelijk voor. Alleen als dat bericht ontbreekt, geldt het moment waarop ik de melding bij OVapi zag.</p>
+    <p>Het Programma van Eisen van de Utrechtse busconcessies verwijst naar deze bijlage van DOVA (artikel 7.2.2). Ik heb de provincie gevraagd te bevestigen dat de norm geldt. Voor Zuidoost-Brabant vond ik geen contract met deze norm. Ritten zonder bus én zonder melding ('niet gemeld') tellen hier niet mee; als dat echte uitval was, ligt het percentage lager. Als tijdstip van een melding neem ik het moment waarop die bij het NDOV-loket binnenkwam; daar meet de norm, en daar is de vervoerder verantwoordelijk voor. Alleen als dat bericht ontbreekt, geldt het moment waarop ik de melding bij OVapi zag.</p>
 
   </details>
   <details id="dagen">
@@ -1153,10 +1153,10 @@ function regioTabel(rijen, metDeel) {
 }
 // Haltes op tijd in de reisinformatie (KV17.2); zonder pct_norm is de concessie nog niet nagelopen.
 function haltesZin(g) {
-  if (g.pct_norm == null) return "Haltes op tijd in de reisinformatie: " +
+  if (g.pct_norm == null) return "Haltes die vervielen: " +
     (g.delen.some(function (d) { return d.pct_norm != null; }) ? "nog niet voor alle concessies gemeten." : "nog niet gemeten.");
-  return "Haltes waar de bus niet kwam" + (g.haltes_sinds ? " (sinds " + datumTekst(g.haltes_sinds) + ")" : "") + ": " +
-    procent(g.pct_norm) + " op tijd in de reisinformatie." + (g.norm === false ? "" : " De norm is 95%.");
+  return "Haltes die vervielen: " + procent(g.pct_norm) + " op tijd gemeld" +
+    (g.haltes_sinds ? " (sinds " + datumTekst(g.haltes_sinds).replace(/ \d{4}$/, "") + ")" : "") + "." + (g.norm === false ? "" : " De norm is 95%.");
 }
 function deelTabel(delen) {
   const haltes = delen.some(function (d) { return d.pct_norm != null; });
