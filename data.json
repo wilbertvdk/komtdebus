@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-22T05:50:23+01:00",
+  "bijgewerkt": "2026-12-22T06:05:43+01:00",
   "meetperiode": {
     "van": "2026-12-01",
     "tot": "2026-12-21"
@@ -891,10 +891,10 @@
   "stakingsdagen": {},
   "meetdekking": {
     "van": "2026-12-01T00:00:58+01:00",
-    "tot": "2026-12-22T05:48:45+01:00",
-    "gelukt": 15142,
-    "verwacht": 15294,
-    "aandeel": 0.9901
+    "tot": "2026-12-22T06:04:45+01:00",
+    "gelukt": 15149,
+    "verwacht": 15302,
+    "aandeel": 0.99
   },
   "haltesluitingen": [
     {
@@ -1021,13 +1021,22 @@
     "dagen": [
       {
         "datum": "2026-12-22",
-        "lijnen_gemeten": 3,
+        "lijnen_gemeten": 7,
         "totaal": {
-          "ritten": 3,
-          "uitval": 0,
+          "ritten": 8,
+          "uitval": 1,
           "te_laat": 0
         },
-        "lijnen": []
+        "lijnen": [
+          {
+            "lijn": "326",
+            "naam": "Mijdrecht – Amsterdam Bijlmer",
+            "gevolgd": false,
+            "ritten": 1,
+            "uitval": 1,
+            "te_laat": 0
+          }
+        ]
       },
       {
         "datum": "2026-12-21",
@@ -4039,33 +4048,43 @@
       {
         "naam": "Utrecht",
         "lijnen_gemeten": 118,
-        "gemeten": 122692,
-        "uitval": 1817,
-        "op_tijd": 1186,
+        "gemeten": 122696,
+        "uitval": 1818,
+        "op_tijd": 1187,
         "te_laat": 631,
         "ingekort": 1240,
         "pct_uitval": 1.5,
         "pct_op_tijd": 65.3,
-        "haltes": 59963,
-        "haltes_op_tijd": 50506,
+        "haltes": 59980,
+        "haltes_op_tijd": 50523,
         "pct_norm": 84.2,
         "norm": true,
         "vandaag": {
-          "gemeten": 2,
-          "uitval": 0,
-          "op_tijd": 0,
+          "gemeten": 6,
+          "uitval": 1,
+          "op_tijd": 1,
           "te_laat": 0,
           "ingekort": 0,
-          "pct_uitval": 0.0,
-          "pct_op_tijd": null
+          "pct_uitval": 16.7,
+          "pct_op_tijd": 100.0
         },
         "dagen": [
           {
             "datum": "2026-12-22",
-            "ritten": 2,
-            "uitval": 0,
+            "ritten": 6,
+            "uitval": 1,
             "te_laat": 0,
-            "lijnen": []
+            "lijnen": [
+              {
+                "lijn": "326",
+                "naam": "Mijdrecht – Amsterdam Bijlmer",
+                "soort": "bus",
+                "deel": "Utrecht Buiten",
+                "ritten": 1,
+                "uitval": 1,
+                "te_laat": 0
+              }
+            ]
           },
           {
             "datum": "2026-12-21",
@@ -6055,31 +6074,31 @@
             "vervoerder": "Keolis",
             "opdrachtgever": "Provincie Utrecht",
             "lijnen_gemeten": 66,
-            "gemeten": 64814,
-            "uitval": 1103,
-            "op_tijd": 859,
+            "gemeten": 64818,
+            "uitval": 1104,
+            "op_tijd": 860,
             "te_laat": 244,
             "ingekort": 540,
             "pct_uitval": 1.7,
             "pct_op_tijd": 77.9,
-            "haltes": 34334,
-            "haltes_op_tijd": 31929,
+            "haltes": 34351,
+            "haltes_op_tijd": 31946,
             "pct_norm": 93.0,
             "norm": true
           }
         ],
         "lijnen": [
           {
-            "gemeten": 2318,
-            "uitval": 80,
-            "op_tijd": 66,
+            "gemeten": 2319,
+            "uitval": 81,
+            "op_tijd": 67,
             "te_laat": 14,
             "ingekort": 5,
             "pct_uitval": 3.5,
-            "pct_op_tijd": 82.5,
-            "haltes": 1383,
-            "haltes_op_tijd": 1296,
-            "pct_norm": 93.7,
+            "pct_op_tijd": 82.7,
+            "haltes": 1400,
+            "haltes_op_tijd": 1313,
+            "pct_norm": 93.8,
             "norm": true,
             "lijn": "326",
             "naam": "Mijdrecht – Amsterdam Bijlmer",
@@ -6124,7 +6143,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2828,
+            "gemeten": 2829,
             "uitval": 57,
             "op_tijd": 48,
             "te_laat": 9,
@@ -6142,7 +6161,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2493,
+            "gemeten": 2494,
             "uitval": 55,
             "op_tijd": 45,
             "te_laat": 10,
@@ -6826,7 +6845,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2118,
+            "gemeten": 2119,
             "uitval": 18,
             "op_tijd": 14,
             "te_laat": 4,
@@ -8198,7 +8217,7 @@
       {
         "naam": "Noord-Holland (met Amsterdam)",
         "lijnen_gemeten": 245,
-        "gemeten": 348531,
+        "gemeten": 348557,
         "uitval": 5201,
         "op_tijd": 3565,
         "te_laat": 1636,
@@ -8206,7 +8225,7 @@
         "pct_uitval": 1.5,
         "pct_op_tijd": 68.5,
         "vandaag": {
-          "gemeten": 32,
+          "gemeten": 57,
           "uitval": 0,
           "op_tijd": 0,
           "te_laat": 0,
@@ -8217,14 +8236,14 @@
         "dagen": [
           {
             "datum": "2026-12-22",
-            "ritten": 32,
+            "ritten": 57,
             "uitval": 0,
             "te_laat": 0,
             "lijnen": []
           },
           {
             "datum": "2026-12-21",
-            "ritten": 16881,
+            "ritten": 16882,
             "uitval": 195,
             "te_laat": 60,
             "lijnen": [
@@ -12119,7 +12138,7 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 40,
-            "gemeten": 68772,
+            "gemeten": 68789,
             "uitval": 587,
             "op_tijd": 351,
             "te_laat": 236,
@@ -12132,7 +12151,7 @@
             "vervoerder": "GVB",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 59,
-            "gemeten": 142234,
+            "gemeten": 142238,
             "uitval": 3215,
             "op_tijd": 2219,
             "te_laat": 996,
@@ -12158,7 +12177,7 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Provincie Noord-Holland",
             "lijnen_gemeten": 24,
-            "gemeten": 26086,
+            "gemeten": 26087,
             "uitval": 364,
             "op_tijd": 254,
             "te_laat": 110,
@@ -12171,7 +12190,7 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Provincie Noord-Holland",
             "lijnen_gemeten": 57,
-            "gemeten": 36353,
+            "gemeten": 36354,
             "uitval": 156,
             "op_tijd": 84,
             "te_laat": 72,
@@ -12184,7 +12203,7 @@
             "vervoerder": "EBS",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 46,
-            "gemeten": 58590,
+            "gemeten": 58593,
             "uitval": 794,
             "op_tijd": 626,
             "te_laat": 168,
@@ -12265,7 +12284,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 6065,
+            "gemeten": 6066,
             "uitval": 130,
             "op_tijd": 96,
             "te_laat": 34,
@@ -12419,7 +12438,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 4327,
+            "gemeten": 4328,
             "uitval": 84,
             "op_tijd": 56,
             "te_laat": 28,
@@ -12643,7 +12662,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2605,
+            "gemeten": 2606,
             "uitval": 49,
             "op_tijd": 41,
             "te_laat": 8,
@@ -12727,7 +12746,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2358,
+            "gemeten": 2359,
             "uitval": 45,
             "op_tijd": 13,
             "te_laat": 32,
@@ -12811,7 +12830,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 3218,
+            "gemeten": 3219,
             "uitval": 43,
             "op_tijd": 32,
             "te_laat": 11,
@@ -12839,7 +12858,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 3223,
+            "gemeten": 3224,
             "uitval": 42,
             "op_tijd": 31,
             "te_laat": 11,
@@ -12951,7 +12970,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 4461,
+            "gemeten": 4467,
             "uitval": 31,
             "op_tijd": 17,
             "te_laat": 14,
@@ -12993,7 +13012,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2381,
+            "gemeten": 2382,
             "uitval": 28,
             "op_tijd": 10,
             "te_laat": 18,
@@ -13217,7 +13236,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1290,
+            "gemeten": 1291,
             "uitval": 19,
             "op_tijd": 16,
             "te_laat": 3,
@@ -13399,7 +13418,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 3110,
+            "gemeten": 3111,
             "uitval": 14,
             "op_tijd": 12,
             "te_laat": 2,
@@ -13413,7 +13432,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1954,
+            "gemeten": 1956,
             "uitval": 13,
             "op_tijd": 10,
             "te_laat": 3,
@@ -13567,7 +13586,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 854,
+            "gemeten": 855,
             "uitval": 10,
             "op_tijd": 8,
             "te_laat": 2,
@@ -13623,7 +13642,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 849,
+            "gemeten": 851,
             "uitval": 9,
             "op_tijd": 7,
             "te_laat": 2,
@@ -13749,7 +13768,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1648,
+            "gemeten": 1649,
             "uitval": 7,
             "op_tijd": 3,
             "te_laat": 4,
@@ -13861,7 +13880,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 294,
+            "gemeten": 295,
             "uitval": 5,
             "op_tijd": 5,
             "te_laat": 0,
@@ -14771,7 +14790,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 814,
+            "gemeten": 815,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -14799,7 +14818,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1900,
+            "gemeten": 1901,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
@@ -15359,7 +15378,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 199,
+            "gemeten": 200,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -15373,12 +15392,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 40,
+            "gemeten": 41,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
             "ingekort": 0,
-            "pct_uitval": 5.0,
+            "pct_uitval": 4.9,
             "pct_op_tijd": 50.0,
             "lijn": "247",
             "naam": "",
@@ -15629,7 +15648,7 @@
       {
         "naam": "Zuidoost-Brabant",
         "lijnen_gemeten": 72,
-        "gemeten": 63502,
+        "gemeten": 63503,
         "uitval": 961,
         "op_tijd": 596,
         "te_laat": 365,
@@ -15642,15 +15661,22 @@
         "norm": false,
         "haltes_sinds": "2026-12-04",
         "vandaag": {
-          "gemeten": 0,
+          "gemeten": 1,
           "uitval": 0,
           "op_tijd": 0,
           "te_laat": 0,
           "ingekort": 0,
-          "pct_uitval": null,
+          "pct_uitval": 0.0,
           "pct_op_tijd": null
         },
         "dagen": [
+          {
+            "datum": "2026-12-22",
+            "ritten": 1,
+            "uitval": 0,
+            "te_laat": 0,
+            "lijnen": []
+          },
           {
             "datum": "2026-12-21",
             "ritten": 3031,
@@ -16722,7 +16748,7 @@
             "vervoerder": "Hermes",
             "opdrachtgever": "Provincie Noord-Brabant",
             "lijnen_gemeten": 72,
-            "gemeten": 63502,
+            "gemeten": 63503,
             "uitval": 961,
             "op_tijd": 596,
             "te_laat": 365,
@@ -16776,7 +16802,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 3381,
+            "gemeten": 3382,
             "uitval": 58,
             "op_tijd": 44,
             "te_laat": 14,
