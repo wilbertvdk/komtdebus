@@ -226,7 +226,12 @@ table.meld-tabel { margin-top: 8px; }
 table.meld-tabel th, table.meld-tabel td { text-align: left; vertical-align: top; padding: 8px 6px; }
 table.meld-tabel td.wanneer { white-space: nowrap; }
 table.meld-tabel .toel { display: block; font-style: italic; color: var(--muted); }
-table.meld-tabel .kaart img { display: block; width: 100%; max-width: 420px; height: auto; border: 1px solid var(--border); border-radius: 8px; }
+table.meld-tabel tr.met-kaart, table.meld-tabel tr.met-kaart td { border-bottom: 0; }
+table.meld-tabel tr.kaartrij td { padding-top: 0; }
+table.meld-tabel .kaart { margin: 0; }
+table.meld-tabel .kaart a { display: block; width: 100%; max-width: 640px; }
+table.meld-tabel .kaart img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; cursor: zoom-in; }
+table.meld-tabel .kaart a span { display: block; padding: 6px 0; font-size: 0.9rem; }
 table.meld-tabel .app { display: block; color: var(--muted); font-size: 0.85rem; }
 @media (max-width: 600px) {
   table.meld-tabel thead { display: none; }
@@ -963,13 +968,23 @@ function meldingRij(m) {
       app ? el("span", { cls: "app", text: "App of scherm: " + app }) : null,
       m.toelichting ? el("span", { cls: "toel", text: "“" + m.toelichting + "”" }) : null,
     ]),
-    el("td", { cls: "data" }, [
-      document.createTextNode(meldingData(m.data)),
-      // Kaart van de rit, met de hand gemaakt en nagekeken (meldingkaart.py). Pas laden als iemand hem openklapt.
-      m.kaart ? el("details", { cls: "kaart" }, [
+    el("td", { cls: "data", text: meldingData(m.data) }),
+  ]);
+}
+
+// Kaart van de rit, met de hand gemaakt en nagekeken (meldingkaart.py): een eigen rij onder de melding, over de hele breedte.
+// Pas laden als iemand hem openklapt; een klik op de kaart opent hem op volle grootte.
+function kaartRij(k) {
+  const pad = "fotos/" + k.bestand;
+  return el("tr", { cls: "kaartrij" }, [
+    el("td", { attrs: { colspan: 5 } }, [
+      el("details", { cls: "kaart" }, [
         el("summary", { text: "Bekijk de rit op de kaart" }),
-        el("img", { attrs: { loading: "lazy", width: m.kaart.breed, height: m.kaart.hoog, alt: m.kaart.alt, src: "fotos/" + m.kaart.bestand } }),
-      ]) : null,
+        el("a", { attrs: { href: pad, target: "_blank", rel: "noopener", title: "Open de kaart op volle grootte" } }, [
+          el("img", { attrs: { loading: "lazy", width: k.breed, height: k.hoog, alt: k.alt, src: pad } }),
+          el("span", { text: "Open de kaart op volle grootte" }),
+        ]),
+      ]),
     ]),
   ]);
 }
@@ -977,7 +992,11 @@ function meldingRij(m) {
 function meldTabel(lijst) {
   return el("table", { cls: "meld-tabel" }, [
     el("thead", null, [el("tr", null, ["Wanneer", "Lijn", "Halte", "Melding", "Ritdata"].map(function (k) { return el("th", { text: k }); }))]),
-    el("tbody", null, lijst.map(meldingRij)),
+    el("tbody", null, lijst.reduce(function (rijen, m) {
+      const rij = meldingRij(m);
+      if (m.kaart) rij.className = "met-kaart";
+      return rijen.concat(m.kaart ? [rij, kaartRij(m.kaart)] : [rij]);
+    }, [])),
   ]);
 }
 
