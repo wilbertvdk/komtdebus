@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-25T06:35:43+01:00",
+  "bijgewerkt": "2026-12-25T06:50:40+01:00",
   "meetperiode": {
     "van": "2026-12-01",
     "tot": "2026-12-24"
@@ -981,9 +981,9 @@
   "stakingsdagen": {},
   "meetdekking": {
     "van": "2026-12-01T00:00:58+01:00",
-    "tot": "2026-12-25T06:34:55+01:00",
-    "gelukt": 17296,
-    "verwacht": 17477,
+    "tot": "2026-12-25T06:48:55+01:00",
+    "gelukt": 17303,
+    "verwacht": 17484,
     "aandeel": 0.9896
   },
   "haltesluitingen": [
@@ -7477,29 +7477,47 @@
       {
         "naam": "Noord-Holland (met Amsterdam)",
         "lijnen_gemeten": 245,
-        "gemeten": 399301,
-        "uitval": 5677,
+        "gemeten": 399324,
+        "uitval": 5679,
         "op_tijd": 3880,
-        "te_laat": 1797,
+        "te_laat": 1799,
         "ingekort": 2544,
         "pct_uitval": 1.4,
         "pct_op_tijd": 68.3,
         "vandaag": {
-          "gemeten": 148,
-          "uitval": 3,
+          "gemeten": 171,
+          "uitval": 5,
           "op_tijd": 1,
-          "te_laat": 2,
+          "te_laat": 4,
           "ingekort": 0,
-          "pct_uitval": 2.0,
-          "pct_op_tijd": 33.3
+          "pct_uitval": 2.9,
+          "pct_op_tijd": 20.0
         },
         "dagen": [
           {
             "datum": "2026-12-25",
-            "ritten": 148,
-            "uitval": 3,
-            "te_laat": 2,
+            "ritten": 171,
+            "uitval": 5,
+            "te_laat": 4,
             "lijnen": [
+              {
+                "lijn": "245",
+                "naam": "",
+                "soort": "bus",
+                "deel": "Amsterdam",
+                "ritten": 3,
+                "uitval": 1,
+                "te_laat": 1
+              },
+              {
+                "lijn": "300",
+                "naam": "Haarlem Station – Amsterdam Bijlmer ArenA",
+                "soort": "bus",
+                "deel": "Amstelland-Meerlanden",
+                "ritten": 5,
+                "uitval": 1,
+                "te_laat": 1
+              },
               {
                 "lijn": "N82",
                 "naam": "Lijn 282",
@@ -7514,7 +7532,7 @@
                 "naam": "Lijn 283",
                 "soort": "bus",
                 "deel": "Amsterdam",
-                "ritten": 12,
+                "ritten": 13,
                 "uitval": 1,
                 "te_laat": 1
               }
@@ -11030,23 +11048,23 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 40,
-            "gemeten": 79840,
-            "uitval": 716,
+            "gemeten": 79853,
+            "uitval": 717,
             "op_tijd": 437,
-            "te_laat": 279,
+            "te_laat": 280,
             "ingekort": 671,
             "pct_uitval": 0.9,
-            "pct_op_tijd": 61.0
+            "pct_op_tijd": 60.9
           },
           {
             "naam": "Amsterdam",
             "vervoerder": "GVB",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 59,
-            "gemeten": 162111,
-            "uitval": 3450,
+            "gemeten": 162120,
+            "uitval": 3451,
             "op_tijd": 2373,
-            "te_laat": 1077,
+            "te_laat": 1078,
             "ingekort": 1277,
             "pct_uitval": 2.1,
             "pct_op_tijd": 68.8
@@ -11069,7 +11087,7 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Provincie Noord-Holland",
             "lijnen_gemeten": 24,
-            "gemeten": 30031,
+            "gemeten": 30032,
             "uitval": 422,
             "op_tijd": 292,
             "te_laat": 130,
@@ -11274,7 +11292,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 6255,
+            "gemeten": 6256,
             "uitval": 104,
             "op_tijd": 67,
             "te_laat": 37,
@@ -11344,7 +11362,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 4956,
+            "gemeten": 4957,
             "uitval": 89,
             "op_tijd": 61,
             "te_laat": 28,
@@ -11484,7 +11502,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 3218,
+            "gemeten": 3219,
             "uitval": 59,
             "op_tijd": 40,
             "te_laat": 19,
@@ -11540,7 +11558,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 6267,
+            "gemeten": 6269,
             "uitval": 57,
             "op_tijd": 33,
             "te_laat": 24,
@@ -11551,6 +11569,20 @@
             "naam": "",
             "soort": "bus",
             "deel": "Amsterdam",
+            "weinig_ritten": false
+          },
+          {
+            "gemeten": 7608,
+            "uitval": 57,
+            "op_tijd": 38,
+            "te_laat": 19,
+            "ingekort": 100,
+            "pct_uitval": 0.7,
+            "pct_op_tijd": 66.7,
+            "lijn": "300",
+            "naam": "Haarlem Station – Amsterdam Bijlmer ArenA",
+            "soort": "bus",
+            "deel": "Amstelland-Meerlanden",
             "weinig_ritten": false
           },
           {
@@ -11579,20 +11611,6 @@
             "naam": "",
             "soort": "bus",
             "deel": "Amsterdam",
-            "weinig_ritten": false
-          },
-          {
-            "gemeten": 7605,
-            "uitval": 56,
-            "op_tijd": 38,
-            "te_laat": 18,
-            "ingekort": 100,
-            "pct_uitval": 0.7,
-            "pct_op_tijd": 67.9,
-            "lijn": "300",
-            "naam": "Haarlem Station – Amsterdam Bijlmer ArenA",
-            "soort": "bus",
-            "deel": "Amstelland-Meerlanden",
             "weinig_ritten": false
           },
           {
@@ -11708,7 +11726,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2769,
+            "gemeten": 2770,
             "uitval": 45,
             "op_tijd": 18,
             "te_laat": 27,
@@ -11778,7 +11796,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 5145,
+            "gemeten": 5148,
             "uitval": 43,
             "op_tijd": 25,
             "te_laat": 18,
@@ -12100,7 +12118,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1811,
+            "gemeten": 1812,
             "uitval": 24,
             "op_tijd": 13,
             "te_laat": 11,
@@ -12142,7 +12160,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 3559,
+            "gemeten": 3561,
             "uitval": 21,
             "op_tijd": 18,
             "te_laat": 3,
@@ -12366,7 +12384,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2258,
+            "gemeten": 2259,
             "uitval": 13,
             "op_tijd": 10,
             "te_laat": 3,
@@ -12562,7 +12580,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 3050,
+            "gemeten": 3051,
             "uitval": 10,
             "op_tijd": 6,
             "te_laat": 4,
@@ -12590,7 +12608,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1886,
+            "gemeten": 1887,
             "uitval": 9,
             "op_tijd": 5,
             "te_laat": 4,
@@ -12786,7 +12804,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 172,
+            "gemeten": 173,
             "uitval": 5,
             "op_tijd": 4,
             "te_laat": 1,
@@ -13248,7 +13266,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 121,
+            "gemeten": 122,
             "uitval": 3,
             "op_tijd": 3,
             "te_laat": 0,
@@ -13416,7 +13434,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 100,
+            "gemeten": 101,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
@@ -13500,7 +13518,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 407,
+            "gemeten": 408,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
@@ -13567,6 +13585,20 @@
             "naam": "Uithoorn – Amstelveen KLM Hoofdkantoor",
             "soort": "bus",
             "deel": "Amstelland-Meerlanden",
+            "weinig_ritten": false
+          },
+          {
+            "gemeten": 70,
+            "uitval": 1,
+            "op_tijd": 0,
+            "te_laat": 1,
+            "ingekort": 0,
+            "pct_uitval": 1.4,
+            "pct_op_tijd": 0.0,
+            "lijn": "245",
+            "naam": "",
+            "soort": "bus",
+            "deel": "Amsterdam",
             "weinig_ritten": false
           },
           {
@@ -13945,20 +13977,6 @@
             "naam": "Den Oever Busstation – Hoorn Station",
             "soort": "bus",
             "deel": "Noord-Holland Noord",
-            "weinig_ritten": false
-          },
-          {
-            "gemeten": 69,
-            "uitval": 0,
-            "op_tijd": 0,
-            "te_laat": 0,
-            "ingekort": 0,
-            "pct_uitval": 0.0,
-            "pct_op_tijd": null,
-            "lijn": "245",
-            "naam": "",
-            "soort": "bus",
-            "deel": "Amsterdam",
             "weinig_ritten": false
           },
           {
