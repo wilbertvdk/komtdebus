@@ -1,8 +1,8 @@
 {
-  "bijgewerkt": "2026-12-25T07:06:21+01:00",
+  "bijgewerkt": "2026-12-25T07:21:07+01:00",
   "meetperiode": {
     "van": "2026-12-01",
-    "tot": "2026-12-24"
+    "tot": "2026-12-25"
   },
   "telperiode": {
     "sinds": "2026-12-01",
@@ -49,10 +49,10 @@
       "dicht": []
     },
     "302": {
-      "gepland": 2796,
-      "gemeten": 2796,
+      "gepland": 2797,
+      "gemeten": 2797,
       "aantal": {
-        "gereden": 2665,
+        "gereden": 2666,
         "ingekort": 20,
         "uitval, op tijd": 46,
         "uitval, te laat": 8,
@@ -83,7 +83,7 @@
       },
       "meetperiode": {
         "van": "2026-12-01",
-        "tot": "2026-12-24"
+        "tot": "2026-12-25"
       },
       "dicht": []
     },
@@ -976,14 +976,24 @@
       "uitval, te laat": 0,
       "niet gemeld": 6,
       "geen meting": 0
+    },
+    {
+      "datum": "2026-12-25",
+      "lijn": "302",
+      "gereden": 1,
+      "ingekort": 0,
+      "uitval, op tijd": 0,
+      "uitval, te laat": 0,
+      "niet gemeld": 0,
+      "geen meting": 0
     }
   ],
   "stakingsdagen": {},
   "meetdekking": {
     "van": "2026-12-01T00:00:58+01:00",
-    "tot": "2026-12-25T07:05:02+01:00",
-    "gelukt": 17309,
-    "verwacht": 17493,
+    "tot": "2026-12-25T07:21:02+01:00",
+    "gelukt": 17317,
+    "verwacht": 17501,
     "aandeel": 0.9895
   },
   "haltesluitingen": [
@@ -1109,6 +1119,16 @@
   ],
   "provincie": {
     "dagen": [
+      {
+        "datum": "2026-12-25",
+        "lijnen_gemeten": 1,
+        "totaal": {
+          "ritten": 1,
+          "uitval": 0,
+          "te_laat": 0
+        },
+        "lijnen": []
+      },
       {
         "datum": "2026-12-24",
         "lijnen_gemeten": 99,
@@ -3775,7 +3795,7 @@
       {
         "naam": "Utrecht",
         "lijnen_gemeten": 118,
-        "gemeten": 141060,
+        "gemeten": 141061,
         "uitval": 1962,
         "op_tijd": 1276,
         "te_laat": 686,
@@ -3787,15 +3807,22 @@
         "pct_norm": 84.0,
         "norm": true,
         "vandaag": {
-          "gemeten": 0,
+          "gemeten": 1,
           "uitval": 0,
           "op_tijd": 0,
           "te_laat": 0,
           "ingekort": 0,
-          "pct_uitval": null,
+          "pct_uitval": 0.0,
           "pct_op_tijd": null
         },
         "dagen": [
+          {
+            "datum": "2026-12-25",
+            "ritten": 1,
+            "uitval": 0,
+            "te_laat": 0,
+            "lijnen": []
+          },
           {
             "datum": "2026-12-24",
             "ritten": 6129,
@@ -5334,7 +5361,7 @@
             "vervoerder": "Keolis",
             "opdrachtgever": "Provincie Utrecht",
             "lijnen_gemeten": 66,
-            "gemeten": 74620,
+            "gemeten": 74621,
             "uitval": 1191,
             "op_tijd": 926,
             "te_laat": 265,
@@ -5439,7 +5466,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2739,
+            "gemeten": 2740,
             "uitval": 54,
             "op_tijd": 46,
             "te_laat": 8,
@@ -7477,27 +7504,27 @@
       {
         "naam": "Noord-Holland (met Amsterdam)",
         "lijnen_gemeten": 245,
-        "gemeten": 399351,
-        "uitval": 5679,
-        "op_tijd": 3880,
+        "gemeten": 399378,
+        "uitval": 5680,
+        "op_tijd": 3881,
         "te_laat": 1799,
         "ingekort": 2544,
         "pct_uitval": 1.4,
         "pct_op_tijd": 68.3,
         "vandaag": {
-          "gemeten": 198,
-          "uitval": 5,
-          "op_tijd": 1,
+          "gemeten": 225,
+          "uitval": 6,
+          "op_tijd": 2,
           "te_laat": 4,
           "ingekort": 0,
-          "pct_uitval": 2.5,
-          "pct_op_tijd": 20.0
+          "pct_uitval": 2.7,
+          "pct_op_tijd": 33.3
         },
         "dagen": [
           {
             "datum": "2026-12-25",
-            "ritten": 198,
-            "uitval": 5,
+            "ritten": 225,
+            "uitval": 6,
             "te_laat": 4,
             "lijnen": [
               {
@@ -7514,7 +7541,7 @@
                 "naam": "Haarlem Station – Amsterdam Bijlmer ArenA",
                 "soort": "bus",
                 "deel": "Amstelland-Meerlanden",
-                "ritten": 9,
+                "ritten": 11,
                 "uitval": 1,
                 "te_laat": 1
               },
@@ -7535,6 +7562,15 @@
                 "ritten": 13,
                 "uitval": 1,
                 "te_laat": 1
+              },
+              {
+                "lijn": "N84",
+                "naam": "Lijn 284",
+                "soort": "bus",
+                "deel": "Amsterdam",
+                "ritten": 13,
+                "uitval": 1,
+                "te_laat": 0
               }
             ]
           },
@@ -11048,7 +11084,7 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 40,
-            "gemeten": 79868,
+            "gemeten": 79885,
             "uitval": 717,
             "op_tijd": 437,
             "te_laat": 280,
@@ -11061,9 +11097,9 @@
             "vervoerder": "GVB",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 59,
-            "gemeten": 162130,
-            "uitval": 3451,
-            "op_tijd": 2373,
+            "gemeten": 162138,
+            "uitval": 3452,
+            "op_tijd": 2374,
             "te_laat": 1078,
             "ingekort": 1277,
             "pct_uitval": 2.1,
@@ -11113,7 +11149,7 @@
             "vervoerder": "EBS",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 46,
-            "gemeten": 66971,
+            "gemeten": 66973,
             "uitval": 833,
             "op_tijd": 661,
             "te_laat": 172,
@@ -11292,7 +11328,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 6258,
+            "gemeten": 6260,
             "uitval": 104,
             "op_tijd": 67,
             "te_laat": 37,
@@ -11362,7 +11398,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 4958,
+            "gemeten": 4960,
             "uitval": 89,
             "op_tijd": 61,
             "te_laat": 28,
@@ -11558,7 +11594,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 6270,
+            "gemeten": 6272,
             "uitval": 57,
             "op_tijd": 33,
             "te_laat": 24,
@@ -11572,7 +11608,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 7612,
+            "gemeten": 7614,
             "uitval": 57,
             "op_tijd": 38,
             "te_laat": 19,
@@ -11614,7 +11650,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2743,
+            "gemeten": 2744,
             "uitval": 53,
             "op_tijd": 17,
             "te_laat": 36,
@@ -11726,7 +11762,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2771,
+            "gemeten": 2772,
             "uitval": 45,
             "op_tijd": 18,
             "te_laat": 27,
@@ -11796,7 +11832,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 5150,
+            "gemeten": 5152,
             "uitval": 43,
             "op_tijd": 25,
             "te_laat": 18,
@@ -12160,7 +12196,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 3563,
+            "gemeten": 3565,
             "uitval": 21,
             "op_tijd": 18,
             "te_laat": 3,
@@ -12272,7 +12308,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 5735,
+            "gemeten": 5737,
             "uitval": 17,
             "op_tijd": 9,
             "te_laat": 8,
@@ -12384,7 +12420,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2260,
+            "gemeten": 2262,
             "uitval": 13,
             "op_tijd": 10,
             "te_laat": 3,
@@ -12608,7 +12644,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1887,
+            "gemeten": 1889,
             "uitval": 9,
             "op_tijd": 5,
             "te_laat": 4,
@@ -12661,6 +12697,20 @@
             "naam": "Zaandijk – Zaandam Kogerveld",
             "soort": "bus",
             "deel": "Zaanstreek-Waterland",
+            "weinig_ritten": false
+          },
+          {
+            "gemeten": 117,
+            "uitval": 7,
+            "op_tijd": 7,
+            "te_laat": 0,
+            "ingekort": 0,
+            "pct_uitval": 6.0,
+            "pct_op_tijd": 100.0,
+            "lijn": "N84",
+            "naam": "Lijn 284",
+            "soort": "bus",
+            "deel": "Amsterdam",
             "weinig_ritten": false
           },
           {
@@ -12720,21 +12770,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 116,
-            "uitval": 6,
-            "op_tijd": 6,
-            "te_laat": 0,
-            "ingekort": 0,
-            "pct_uitval": 5.2,
-            "pct_op_tijd": 100.0,
-            "lijn": "N84",
-            "naam": "Lijn 284",
-            "soort": "bus",
-            "deel": "Amsterdam",
-            "weinig_ritten": false
-          },
-          {
-            "gemeten": 128,
+            "gemeten": 129,
             "uitval": 6,
             "op_tijd": 4,
             "te_laat": 2,
@@ -12972,12 +13008,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 135,
+            "gemeten": 136,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
             "ingekort": 0,
-            "pct_uitval": 3.0,
+            "pct_uitval": 2.9,
             "pct_op_tijd": 100.0,
             "lijn": "N93",
             "naam": "Lijn 293",
@@ -13434,7 +13470,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 101,
+            "gemeten": 102,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
@@ -13476,20 +13512,6 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 266,
-            "uitval": 2,
-            "op_tijd": 0,
-            "te_laat": 2,
-            "ingekort": 0,
-            "pct_uitval": 0.8,
-            "pct_op_tijd": 0.0,
-            "lijn": "N94",
-            "naam": "Amsterdam Centraal via Zaandam – Krommenie",
-            "soort": "bus",
-            "deel": "Zaanstreek-Waterland",
-            "weinig_ritten": false
-          },
-          {
             "gemeten": 294,
             "uitval": 2,
             "op_tijd": 1,
@@ -13501,6 +13523,20 @@
             "naam": "Hoorn Station – Wieringerwerf Badweg",
             "soort": "bus",
             "deel": "Noord-Holland Noord",
+            "weinig_ritten": false
+          },
+          {
+            "gemeten": 267,
+            "uitval": 2,
+            "op_tijd": 0,
+            "te_laat": 2,
+            "ingekort": 0,
+            "pct_uitval": 0.7,
+            "pct_op_tijd": 0.0,
+            "lijn": "N94",
+            "naam": "Amsterdam Centraal via Zaandam – Krommenie",
+            "soort": "bus",
+            "deel": "Zaanstreek-Waterland",
             "weinig_ritten": false
           },
           {
@@ -13574,7 +13610,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 2185,
+            "gemeten": 2186,
             "uitval": 2,
             "op_tijd": 0,
             "te_laat": 2,
@@ -13658,7 +13694,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 274,
+            "gemeten": 275,
             "uitval": 1,
             "op_tijd": 0,
             "te_laat": 1,
