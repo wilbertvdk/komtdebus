@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-27T02:20:39+01:00",
+  "bijgewerkt": "2026-12-27T02:35:38+01:00",
   "meetperiode": {
     "van": "2026-12-01",
     "tot": "2026-12-26"
@@ -1021,9 +1021,9 @@
   "stakingsdagen": {},
   "meetdekking": {
     "van": "2026-12-01T00:00:58+01:00",
-    "tot": "2026-12-27T02:20:37+01:00",
-    "gelukt": 18595,
-    "verwacht": 18790,
+    "tot": "2026-12-27T02:34:37+01:00",
+    "gelukt": 18602,
+    "verwacht": 18797,
     "aandeel": 0.9896
   },
   "haltesluitingen": [
@@ -6999,35 +6999,53 @@
       {
         "naam": "Noord-Holland (met Amsterdam)",
         "lijnen_gemeten": 245,
-        "gemeten": 422582,
-        "uitval": 5827,
-        "op_tijd": 3990,
-        "te_laat": 1837,
+        "gemeten": 422595,
+        "uitval": 5829,
+        "op_tijd": 3991,
+        "te_laat": 1838,
         "ingekort": 2589,
         "pct_uitval": 1.4,
         "pct_op_tijd": 68.5,
         "vandaag": {
-          "gemeten": 28,
-          "uitval": 1,
-          "op_tijd": 1,
-          "te_laat": 0,
+          "gemeten": 36,
+          "uitval": 3,
+          "op_tijd": 2,
+          "te_laat": 1,
           "ingekort": 0,
-          "pct_uitval": 3.6,
-          "pct_op_tijd": 100.0
+          "pct_uitval": 8.3,
+          "pct_op_tijd": 66.7
         },
         "dagen": [
           {
             "datum": "2026-12-27",
-            "ritten": 28,
-            "uitval": 1,
-            "te_laat": 0,
+            "ritten": 36,
+            "uitval": 3,
+            "te_laat": 1,
             "lijnen": [
+              {
+                "lijn": "N83",
+                "naam": "Lijn 283",
+                "soort": "bus",
+                "deel": "Amsterdam",
+                "ritten": 4,
+                "uitval": 1,
+                "te_laat": 0
+              },
+              {
+                "lijn": "N84",
+                "naam": "Lijn 284",
+                "soort": "bus",
+                "deel": "Amsterdam",
+                "ritten": 3,
+                "uitval": 1,
+                "te_laat": 1
+              },
               {
                 "lijn": "N88",
                 "naam": "Lijn 288",
                 "soort": "bus",
                 "deel": "Amsterdam",
-                "ritten": 3,
+                "ritten": 4,
                 "uitval": 1,
                 "te_laat": 0
               }
@@ -7035,7 +7053,7 @@
           },
           {
             "datum": "2026-12-26",
-            "ritten": 11670,
+            "ritten": 11675,
             "uitval": 100,
             "te_laat": 24,
             "lijnen": [
@@ -10030,7 +10048,7 @@
             "vervoerder": "Connexxion",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 40,
-            "gemeten": 84275,
+            "gemeten": 84280,
             "uitval": 748,
             "op_tijd": 460,
             "te_laat": 288,
@@ -10043,10 +10061,10 @@
             "vervoerder": "GVB",
             "opdrachtgever": "Vervoerregio Amsterdam",
             "lijnen_gemeten": 59,
-            "gemeten": 172688,
-            "uitval": 3522,
-            "op_tijd": 2421,
-            "te_laat": 1101,
+            "gemeten": 172696,
+            "uitval": 3524,
+            "op_tijd": 2422,
+            "te_laat": 1102,
             "ingekort": 1302,
             "pct_uitval": 2.0,
             "pct_op_tijd": 68.7
@@ -11618,6 +11636,20 @@
             "weinig_ritten": false
           },
           {
+            "gemeten": 132,
+            "uitval": 8,
+            "op_tijd": 7,
+            "te_laat": 1,
+            "ingekort": 0,
+            "pct_uitval": 6.1,
+            "pct_op_tijd": 87.5,
+            "lijn": "N84",
+            "naam": "Lijn 284",
+            "soort": "bus",
+            "deel": "Amsterdam",
+            "weinig_ritten": false
+          },
+          {
             "gemeten": 403,
             "uitval": 8,
             "op_tijd": 5,
@@ -11660,21 +11692,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 131,
-            "uitval": 7,
-            "op_tijd": 7,
-            "te_laat": 0,
-            "ingekort": 0,
-            "pct_uitval": 5.3,
-            "pct_op_tijd": 100.0,
-            "lijn": "N84",
-            "naam": "Lijn 284",
-            "soort": "bus",
-            "deel": "Amsterdam",
-            "weinig_ritten": false
-          },
-          {
-            "gemeten": 145,
+            "gemeten": 146,
             "uitval": 7,
             "op_tijd": 5,
             "te_laat": 2,
@@ -11744,7 +11762,21 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 353,
+            "gemeten": 200,
+            "uitval": 6,
+            "op_tijd": 5,
+            "te_laat": 1,
+            "ingekort": 0,
+            "pct_uitval": 3.0,
+            "pct_op_tijd": 83.3,
+            "lijn": "N83",
+            "naam": "Lijn 283",
+            "soort": "bus",
+            "deel": "Amsterdam",
+            "weinig_ritten": false
+          },
+          {
+            "gemeten": 354,
             "uitval": 6,
             "op_tijd": 6,
             "te_laat": 0,
@@ -11811,20 +11843,6 @@
             "naam": "Alkmaar Station – Schagen Station",
             "soort": "bus",
             "deel": "Noord-Holland Noord",
-            "weinig_ritten": false
-          },
-          {
-            "gemeten": 199,
-            "uitval": 5,
-            "op_tijd": 4,
-            "te_laat": 1,
-            "ingekort": 0,
-            "pct_uitval": 2.5,
-            "pct_op_tijd": 80.0,
-            "lijn": "N83",
-            "naam": "Lijn 283",
-            "soort": "bus",
-            "deel": "Amsterdam",
             "weinig_ritten": false
           },
           {
@@ -11982,7 +12000,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 154,
+            "gemeten": 155,
             "uitval": 4,
             "op_tijd": 4,
             "te_laat": 0,
@@ -12444,12 +12462,12 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 114,
+            "gemeten": 115,
             "uitval": 2,
             "op_tijd": 1,
             "te_laat": 1,
             "ingekort": 0,
-            "pct_uitval": 1.8,
+            "pct_uitval": 1.7,
             "pct_op_tijd": 50.0,
             "lijn": "N89",
             "naam": "Lijn 289",
@@ -12514,7 +12532,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 445,
+            "gemeten": 447,
             "uitval": 2,
             "op_tijd": 2,
             "te_laat": 0,
@@ -13270,7 +13288,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 1180,
+            "gemeten": 1183,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
@@ -13284,7 +13302,7 @@
             "weinig_ritten": false
           },
           {
-            "gemeten": 240,
+            "gemeten": 242,
             "uitval": 0,
             "op_tijd": 0,
             "te_laat": 0,
