@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wat deed mijn bus? – zoek je rit op de kaart | Komt de bus?</title>
+<meta name="description" content="Kwam je bus niet, of te laat? Zoek je lijn en halte op en zie op de kaart waar je bus was, en waar de volgende bus was. Alle U-OV-buslijnen in de provincie Utrecht. Bèta.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://komtdebus.nl/wat-deed-mijn-bus/"><meta property="og:title" content="Wat deed mijn bus?">
+<meta property="og:description" content="Zoek je lijn en halte op en zie op de kaart waar je bus was, en waar de volgende bus was."><meta property="og:locale" content="nl_NL">
+<meta property="og:image" content="https://komtdebus.nl/og-image.jpg?v=5"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://data.komtdebus.nl" crossorigin>
+<style>
+:root{--bg:#fafaf7;--surface:#fff;--text:#1c1f23;--muted:#555c66;--border:#d5d8dc;--accent:#0b5cad;--at:#fff;--warn:#fff4d6;--wb:#b7791f}
+@media (prefers-color-scheme:dark){:root{--bg:#14171a;--surface:#1d2126;--text:#e8eaed;--muted:#a9b0b8;--border:#3a4048;--accent:#7ab7f0;--at:#0d1117;--warn:#3a2f10;--wb:#d9a441}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.5 -apple-system,system-ui,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}.binnen{max-width:760px;margin:0 auto;padding-left:16px;padding-right:16px}main.binnen{padding-top:20px;padding-bottom:40px}nav.snel{border-bottom:1px solid var(--border)}nav.snel .binnen{display:flex;flex-wrap:wrap;gap:6px 22px;padding-top:14px;padding-bottom:14px;font-size:1.1rem}nav.snel a{text-decoration:none}nav.snel a[aria-current]{color:var(--text);font-weight:600;border-bottom:2px solid var(--accent)}h1{font-size:1.6rem;line-height:1.2;margin:.2em 0}p{margin:.4em 0}.k{color:var(--muted);font-size:.9rem}
+.proef{background:var(--warn);border-left:4px solid var(--wb);padding:8px 12px;font-size:.9rem;margin:10px 0}
+.keuze{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.keuze label{font-size:.85rem;color:var(--muted);display:block;min-width:0}.breed{grid-column:1/-1}
+select,button,.knop{font:inherit;min-height:44px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text);padding:8px 12px;max-width:100%}select{width:100%;display:block;margin-top:2px}
+button{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.hoofd{background:var(--accent);color:var(--at);border-color:var(--accent);text-decoration:none;display:inline-block;font-weight:600}
+.rij{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.rij.nav button{flex:1}
+#uitkomst{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:12px 14px;margin:12px 0}#uitkomst b.g{display:block;font-size:1.1rem}
+#kaart{position:relative;height:min(56vh,480px);overflow:hidden;border:1px solid var(--border);border-radius:10px;background:#e9ecef;touch-action:none;user-select:none;-webkit-user-select:none}
+#teg{position:absolute;inset:0;z-index:0;isolation:isolate}#kaart img{position:absolute;max-width:none;pointer-events:none}#kaart svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.zoom{position:absolute;right:8px;top:8px;display:grid;gap:6px;z-index:3}.zoom button{width:44px;padding:0;background:#fff;color:#1c1f23;border-color:#b8bec5;font-weight:700}
+#klok{position:absolute;left:8px;top:8px;z-index:3;background:#fffffff0;color:#1c1f23;border-radius:8px;padding:2px 12px;font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.bron{position:absolute;right:4px;bottom:2px;font-size:11px;color:#444;background:#ffffffc0;padding:0 4px;z-index:2}
+.speel{display:flex;gap:10px;align-items:center;margin:10px 0}.speel input{flex:1;min-width:0;height:44px;accent-color:var(--accent)}
+.leg{display:grid;gap:6px;margin:8px 0;padding:0;list-style:none}.leg li{display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:start}.stip{width:16px;height:16px;border-radius:50%;margin-top:5px;border:2px solid #fff;box-shadow:0 0 0 1px #0005}
+ol{padding:0;list-style:none;margin:8px 0}ol li{display:grid;grid-template-columns:5.2em 1fr;gap:8px;padding:6px 0;border-top:1px solid var(--border)}ol time{font-variant-numeric:tabular-nums;font-weight:600}
+h2{font-size:1.15rem;margin:1.2em 0 .2em}
+.beta{font-size:.8rem;font-weight:700;vertical-align:middle;border:1px solid var(--wb);background:var(--warn);border-radius:999px;padding:2px 10px;margin-left:6px;white-space:nowrap}
+.blok{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:12px 14px;margin:18px 0}.blok h2{margin-top:.1em}
+textarea{font:inherit;width:100%;min-height:96px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--text);padding:10px;display:block;margin:2px 0 8px}
+button[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}.honing{position:absolute;left:-9999px}[hidden]{display:none!important}button:disabled{opacity:.5;cursor:default}footer{color:var(--muted);font-size:.9rem;padding-bottom:30px}
+</style></head><body>
+<nav class="snel" aria-label="Site"><div class="binnen"><a href="../">Komt de bus?</a><a href="./" aria-current="page">Wat deed mijn bus?</a><a href="../zo-kan-het-ook/">Zo kan het ook</a></div></nav>
+<main class="binnen">
+<h1>Wat deed mijn bus? <span class="beta">bèta</span></h1>
+<p>Kies je lijn, je halte en de tijd. Je ziet waar je bus was, en waar de volgende bus was. Voor alle U-OV-buslijnen in de provincie Utrecht, vandaag en de dagen ervoor.</p>
+<noscript><p class="blok">Voor deze pagina is JavaScript nodig.</p></noscript>
+<p id="fout" class="proef" role="alert" hidden></p>
+<div class="keuze">
+<label>Dag<select id="dag"></select></label><label>Lijn<select id="lijn"><option value="">Kies je lijn</option></select></label>
+<label class="breed na" hidden>Richting<select id="ri"></select></label><label class="breed na" hidden>Jouw halte<select id="halte"></select></label>
+<label class="breed na" hidden>Vertrek volgens de dienstregeling<select id="rit"></select></label></div>
+<div id="alles" hidden>
+<div class="rij nav"><button id="vorige">‹ Bus ervoor</button><button id="volgende">Bus erna ›</button></div>
+<div id="uitkomst" aria-live="polite"></div>
+<div id="kaart" role="group" aria-label="Kaart met de gekozen bus en de volgende bus; het verloop staat eronder in tekst"><div id="klok"></div><div class="zoom"><button id="plus" aria-label="Inzoomen">+</button><button id="min" aria-label="Uitzoomen">−</button><button id="pas" aria-label="Hele route tonen">⤢</button></div><div id="teg"></div><svg id="svg" aria-hidden="true"></svg><span class="bron">Kaart: PDOK/BRT, Kadaster (CC BY 4.0)</span></div>
+<div class="speel"><button id="af" class="hoofd">Afspelen</button><input type="range" id="tijd" aria-label="Tijd op de kaart" step="5"></div>
+<ul class="leg" id="leg"></ul>
+<p class="k" id="stand"></p>
+<h2>Verloop</h2><ol id="verloop"></ol>
+<div class="blok"><h2>Klopt dit met wat jij zag?</h2>
+<p>Stond jij hier te wachten? Met jouw melding kan ik zien of de gegevens van de vervoerder kloppen. Het formulier is al deels ingevuld.</p>
+<p class="rij"><a class="knop hoofd" id="meld" target="_blank" rel="noopener">Meld wat jij zag</a><button id="deel">Deel deze rit</button></p></div>
+</div>
+<div class="blok" id="commentaar"><h2>Wat vind je van deze pagina?</h2>
+<p>Dit is een eerste versie. Wat mis je, wat klopt er niet, of wat is onduidelijk?</p>
+<div class="rij"><button type="button" data-o="handig" aria-pressed="false">👍 Handig</button><button type="button" data-o="niet handig" aria-pressed="false">👎 Niet handig</button></div>
+<label for="tekst" class="k">Jouw opmerking (zonder naam; zet er geen persoonlijke gegevens in)</label><textarea id="tekst" maxlength="1000"></textarea>
+<label class="honing" aria-hidden="true">Laat dit leeg<input id="web" tabindex="-1" autocomplete="off"></label>
+<button id="stuur" class="hoofd">Verstuur</button> <span id="dank" role="status"></span></div>
+<p class="k">Dit zijn de signalen en berichten van Keolis en Transdev uit de open data van het <a href="https://ndovloket.nl" rel="noopener">NDOV-loket</a>. Ik heb deze ritten niet nagekeken. Een bus zonder signaal kan toch gereden hebben. Vertrektijden komen van de bus zelf en kunnen er iets naast zitten. Buurtbussen, U-flex en de tram staan er niet bij.</p>
+</main>
+<footer class="binnen"><p><a href="../">Komt de bus?</a> · Wilbert van der Kruk · <a href="mailto:pers@komtdebus.nl">pers@komtdebus.nl</a></p>
+<p>Geen cookies. Bezoeken tel ik anoniem met <a href="https://www.goatcounter.com" rel="noopener">GoatCounter</a>. De achtergrondkaart haalt je browser op bij PDOK, van het Kadaster.</p></footer>
+<script>
+const X0=-285401.92,Y0=903401.92,R0=3440.64,$=i=>document.getElementById(i),K=["#0b5cad","#c2410c"],STIL=90;
+const hm=(t,s)=>new Date(t*1000).toLocaleTimeString("nl-NL",{timeZone:"Europe/Amsterdam",hour:"2-digit",minute:"2-digit",second:s?"2-digit":undefined});
+const verschil=t=>{const d=new Date(t*1000);return(+d.toLocaleString("en-GB",{timeZone:"Europe/Amsterdam",hour:"2-digit",hour12:false})-d.getUTCHours())*3600};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function klaar(D){for(const r of D.ritten){const t0=r.t[0];r.T=r.t.map((t,i)=>i?t0+t:t);r.h=D.patronen[r.p];r.d=r.d||r.h.map(()=>0);let v=[t0,0,0];r.P=[];for(let i=0;i<r.pos.length;i+=3){v=[v[0]+r.pos[i],v[1]+r.pos[i+1],v[2]+r.pos[i+2]];r.P.push(v)}
+ r.laatst=r.P.reduce((a,p)=>Math.max(a,p[0]),Math.max(r.e||0,...r.d.map(Math.abs)))}
+ const pl=new Set(Object.values(D.haltes).map(h=>h[1]));for(const h of Object.values(D.haltes)){h.vol=h[1]?h[0]+", "+h[1]:h[0];h.naam=pl.size>1?h.vol:h[0]}
+ const ps=[...new Set(D.ritten.map(r=>r.p))].sort((a,b)=>D.patronen[b].length-D.patronen[a].length),g=[];
+ for(const p of ps){const s=new Set(D.patronen[p]);let q=g.find(q=>q.some(o=>D.patronen[o].filter(h=>s.has(h)).length>=Math.min(3,s.size)));q?q.push(p):g.push([p])}
+ D.groep=g.map(ps=>{const rs=D.ritten.filter(r=>ps.includes(r.p)),n={};rs.forEach(r=>n[r.r]=(n[r.r]||0)+1);const hs=[...D.patronen[ps[0]]];
+  ps.slice(1).forEach(p=>D.patronen[p].forEach((h,i,a)=>{if(!hs.includes(h)){const w=hs.indexOf(a[i-1]);hs.splice(w+1,0,h)}}));
+  return{ps,rs,hs,naam:Object.keys(n).sort((a,b)=>n[b]-n[a]).slice(0,3).join(" / ")}});return D}
+let D,G,H,R,N,V={cx:0,cy:0,m:10},nu=0,loopt=0,ruit=[];
+const op=(el,xs,w)=>{el.innerHTML=xs.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join("");if(w!=null&&xs.some(x=>x[0]==w))el.value=w};
+const staat=r=>{let s=null;for(const[t,m]of r.m){if(m=="CANCEL"||m=="RT")s=t;if(m=="RECOVER")s=null}return s};
+const uitH=(r,h)=>{const x=r.m.filter(m=>m[1]=="SHORTEN"&&m[2]==h);return x.length?x[x.length-1][0]:null};
+const plan=(r,h)=>r.T[r.h.indexOf(h)];
+const lijst=()=>G.rs.filter(r=>r.h.includes(H)&&r.h.indexOf(H)<r.h.length-1).sort((a,b)=>plan(a,H)-plan(b,H));
+function kort(r){const i=r.h.indexOf(H),d=r.d[i],c=staat(r),s=uitH(r,H);if(d>0&&!c)return"vertrokken "+hm(d);if(c)return"vervallen gemeld "+hm(c);if(s)return"halte vervallen gemeld "+hm(s);if(plan(r,H)>D.stand)return"nog niet geweest";return d<0?"signaal twijfelachtig":"geen vertreksignaal"}
+function vulRi(w){op($("ri"),D.groep.map((g,i)=>[i,g.naam]),w??$("ri").value);G=D.groep[$("ri").value]}
+function vulH(w){const hs=G.hs.filter(h=>G.rs.some(r=>r.h.includes(h)&&r.h.indexOf(h)<r.h.length-1));op($("halte"),hs.map(h=>[h,D.haltes[h].naam]),w??$("halte").value);H=$("halte").value}
+function vulRit(t,blijf){const L=lijst();op($("rit"),L.map((r,i)=>[i,hm(plan(r,H))+"  ("+kort(r)+")"]));let b=0;L.forEach((r,i)=>{if(Math.abs(plan(r,H)-t)<Math.abs(plan(L[b],H)-t))b=i});$("rit").value=b;kies(blijf)}
+const min=(a,b)=>Math.abs(Math.floor(a/60)-Math.floor(b/60)),mt=n=>n==1?"1 minuut":n+" minuten";
+function zin(r){const i=r.h.indexOf(H),p=r.T[i],d=r.d[i],c=staat(r),s=uitH(r,H),u=[];let g;
+ const verder=r.laatst>Math.abs(d)+STIL;
+ if(d>0){const n=min(d,p);g=`Vertreksignaal om ${hm(d)}`;u.push(n==0?"Dat is de geplande tijd.":`Dat is ${mt(n)} ${d>p?"na":"vóór"} de geplande tijd.`);if(!verder&&D.stand-d>300)u.push("Daarna kwam er van deze rit geen signaal meer.")}
+ else if(d<0){g="Onzeker of de bus hier was";u.push(`Er was een vertreksignaal om ${hm(-d)}, maar volgens zijn eigen positie was de bus toen ergens anders.`)}
+ else if(p>D.stand&&!c){g="Deze bus moet nog komen"}
+ else if(!r.laatst){g=D.stand-p<180?"Nog geen signaal van deze bus":"Geen signaal van een bus ontvangen"}
+ else if(!s&&D.stand-r.laatst<180&&!r.d.some((q,k)=>q>0&&k>=i)){g="De bus is onderweg naar jouw halte";const n=min(D.stand,p);if(n>0)u.push(`Hij had er ${mt(n)} geleden moeten zijn.`)}
+ else{g="Geen vertreksignaal bij deze halte";u.push(r.d.some((q,k)=>q>0&&k>i)?"Bij latere haltes wel.":"")}
+ if(c){const n=min(c,p);g="Gemeld als vervallen";u.length=0;u.push(`De vervoerder heeft dat om ${hm(c)} gemeld, ${n==0?"op de geplande tijd":mt(n)+(c>p?" na":" vóór")+" de geplande tijd"}.`);
+  if(!r.laatst)u.push("Voor deze rit is geen signaal van een bus ontvangen.");else if(d>0)u.push(`Wel kwam er om ${hm(d)} een vertreksignaal bij deze halte.`+(verder?"":" Daarna kwam er geen signaal meer."));else u.push(`Het laatste signaal van de bus kwam om ${hm(r.laatst)}.`)}
+ else if(s){const n=min(s,p);u.push(`De vervoerder heeft om ${hm(s)} gemeld dat deze halte vervalt: ${mt(n)} ${s>p?"na":"vóór"} de geplande tijd.`)}
+ else if(!d&&p<D.stand-300)u.push("Er is ook geen bericht gezien dat hij vervalt.");
+ return[g,u.filter(Boolean).join(" ")]}
+function kies(blijf){const live=blijf&&!loopt&&nu>=+$("tijd").max-5,oudnu=nu;if(!blijf)stop();const L=lijst(),i=+$("rit").value;R=L[i];N=L.slice(i+1,i+2)[0]||null;const p=plan(R,H);
+ const[g,u]=zin(R);let w="";
+ if(N){const d=N.d[N.h.indexOf(H)],q=plan(N,H);w=`<p><b>Volgende bus:</b> gepland ${hm(q)}, ${d>0?`vertreksignaal om ${hm(d)}`:kort(N)}.</p>`}
+ $("uitkomst").innerHTML=`<span class="k">Lijn ${esc(D.nr)} naar ${esc(R.r)}, ${esc(D.haltes[H].naam)}, gepland ${hm(p)}</span><b class="g">${esc(g)}</b><p>${esc(u)}</p>${w}`;
+ const van=Math.min(R.T[0],R.P.length?R.P[0][0]:1e12,p)-60,nh=N?(N.d[N.h.indexOf(H)]>0?N.d[N.h.indexOf(H)]:plan(N,H)):p;
+ const tot=Math.min(D.stand,Math.max(R.laatst,nh+240,p+300));$("tijd").min=van;$("tijd").max=Math.max(tot,van+60);
+ const d=R.d[R.h.indexOf(H)];nu=blijf?(live?tot:Math.min(oudnu,tot)):p>D.stand-1200&&R.laatst>D.stand-300?tot:Math.min(Math.max(van,d>0?d:p),tot);$("tijd").value=nu;
+ const m=G.rs.filter(r=>r.p==R.p).concat(G.rs).reduce((a,b)=>b.P.length>a.P.length&&(b.p==R.p||a.p!=R.p)?b:a,R);ruit=m.P.filter(q=>q[0]>=(Math.abs(m.d[0])||0));
+ const e=[];const v=(t,x)=>e.push([t,x]);
+ v(p,`<b>Gepland vertrek</b> bij ${esc(D.haltes[H].naam)}`);
+ for(const[r,n]of[[R,"Jouw bus"],[N,"Volgende bus"]])if(r){const i=r.h.indexOf(H);if(r===N)v(plan(r,H),"Volgende bus gepland");
+  if(r.d[i])v(Math.abs(r.d[i]),`${n}: vertreksignaal bij jouw halte${r.d[i]<0?", maar de positie klopt niet":""}`);
+  let sh={};for(const[t,m,h]of r.m){if(m=="CANCEL")v(t,`${n}: vervoerder meldt dat de rit vervalt`);if(m=="RT")v(t,`${n}: rit staat als vervallen in de reisinformatie`);if(m=="RECOVER")v(t,`${n}: vervoerder meldt dat de rit toch rijdt`);if(m=="SHORTEN")sh[t]=(sh[t]||0)+1}
+  for(const t in sh)v(+t,`${n}: vervoerder meldt dat ${sh[t]==1?"1 halte vervalt":sh[t]+" haltes vervallen"}`);
+  if(r.laatst&&r.laatst<D.stand-300)v(r.laatst,`${n}: laatste signaal${r.d[r.h.length-1]>0?" (bij het eindpunt)":""}`)}
+ e.sort((a,b)=>a[0]-b[0]);$("verloop").innerHTML=e.map(([t,x])=>`<li><time>${hm(t,1)}</time><span>${x}</span></li>`).join("");
+ const f=new URL("https://docs.google.com/forms/d/e/1FAIpQLSfDzZQxWUsf0fp8VZTf10qiqXMmhV2lzkdcaB4hVhB5-Eqosg/viewform?usp=pp_url");
+ for(const[k,x]of[[1682852353,D.od],[553979254,hm(p)],[1410092131,D.nr],[501518526,D.haltes[H][1]],[704543286,R.r],[942785819,D.haltes[H][0]]])if(x)f.searchParams.set("entry."+k,x);$("meld").href=f;
+ history.replaceState(null,"","#"+new URLSearchParams({dag:D.dag,lijn:D.sleutel,halte:H,tijd:hm(p)}));
+ $("stand").textContent=D.live?`Bijgewerkt tot ${hm(D.stand,1)}. Ververst elke minuut.`:"";
+ $("vorige").disabled=i==0;$("volgende").disabled=i==L.length-1;blijf?teken():pas()}
+function waar(r,t){let a=null,b=null;for(const p of r.P){if(p[0]<=t)a=p;else{b=p;break}}if(!a)return null;if(b&&b[0]-a[0]<=STIL){const f=(t-a[0])/(b[0]-a[0]);return{x:a[1]+f*(b[1]-a[1]),y:a[2]+f*(b[2]-a[2]),ok:1,t:a[0]}}return{x:a[1],y:a[2],ok:t-a[0]<=STIL,t:a[0]}}
+function pas(){const k=$("kaart"),B=k.clientWidth,Q=k.clientHeight,xs=R.h.map(h=>D.haltes[h][2]),ys=R.h.map(h=>D.haltes[h][3]);const a=Math.min(...xs),b=Math.max(...xs),c=Math.min(...ys),d=Math.max(...ys);V={cx:(a+b)/2,cy:(c+d)/2,m:Math.max((b-a)/(B-90),(d-c)/(Q-90),1)};teken()}
+const tg=new Map();
+function tegels(B,Q){const oud=new Set(tg.keys()),z0=Math.max(4,Math.min(13,Math.round(Math.log2(R0/V.m)+.3)));
+ for(const z of[Math.max(3,z0-2),z0]){const t=256*R0/2**z,px=x=>(x-V.cx)/V.m+B/2,py=y=>(V.cy-y)/V.m+Q/2,s=t/V.m;
+  for(let a=Math.max(0,Math.floor((V.cx-B/2*V.m-X0)/t));a<=(V.cx+B/2*V.m-X0)/t;a++)for(let b=Math.max(0,Math.floor((Y0-V.cy-Q/2*V.m)/t));b<=(Y0-V.cy+Q/2*V.m)/t;b++){const k=z+"/"+a+"/"+b;let i=tg.get(k);
+   if(!i){i=new Image();i.alt="";i.onerror=()=>i.style.visibility="hidden";i.src="https://service.pdok.nl/brt/achtergrondkaart/wmts/v2_0/grijs/EPSG:28992/"+k+".png";i.style.zIndex=z;$("teg").append(i);tg.set(k,i)}
+   oud.delete(k);i.style.left=px(X0+a*t)+"px";i.style.top=py(Y0-b*t)+"px";i.style.width=i.style.height=s+.6+"px"}}
+ for(const k of oud){tg.get(k).remove();tg.delete(k)}}
+function teken(){const k=$("kaart"),B=k.clientWidth,Q=k.clientHeight,px=x=>((x-V.cx)/V.m+B/2).toFixed(1),py=y=>((V.cy-y)/V.m+Q/2).toFixed(1);tegels(B,Q);
+ const pad=(P,kl,w,x="")=>{let s="",v=null;for(const p of P){s+=(v&&p[0]-v<=STIL?"L":"M")+px(p[1])+" "+py(p[2]);v=p[0]}return`<path d="${s}" fill="none" stroke="${kl}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`};
+ let s=pad(ruit,"#6b7280",3,'stroke-dasharray="1 6"');
+ [N,R].forEach(r=>{if(r)s+=pad(r.P.filter(p=>p[0]<=nu),K[r===R?0:1],r===R?5:3,'opacity=".75"')});
+ let tk="";R.h.forEach((h,i)=>{const[,,x,y]=D.haltes[h],n=D.haltes[h][0],d=R.d[i];s+=`<circle cx="${px(x)}" cy="${py(y)}" r="${h==H?7:V.m>12?2.5:4}" fill="${d>0&&d<=nu?K[0]:"#fff"}" stroke="${h==H?"#111":"#374151"}" stroke-width="${h==H?3:V.m>12?1:1.5}"/>`;
+  if(h==H||V.m<4){const re=+px(x)>B*.6;tk+=`<text x="${+px(x)+(re?-17:17)}" y="${+py(y)+5}" text-anchor="${re?"end":"start"}" font-size="${h==H?15:12}" font-weight="${h==H?700:400}" fill="#111" stroke="#fff" stroke-width="4" paint-order="stroke">${esc(n)}</text>`}});
+ const lg=[];
+ [N,R].forEach(r=>{if(!r)return;const w=waar(r,nu),kl=K[r===R?0:1],nm=r===R?"Jouw bus":"Volgende bus",p=plan(r,H),c=staat(r);let t;
+  if(!w)t=c&&c<=nu?`vervallen gemeld om ${hm(c)}`:"nog geen signaal";else if(w.ok)t=`signaal ontvangen`+(r.d[r.h.indexOf(H)]>0&&r.d[r.h.indexOf(H)]<=nu?`, vertrokken bij jouw halte om ${hm(r.d[r.h.indexOf(H)])}`:", nog niet bij jouw halte");else t=r.d[r.h.length-1]>0&&r.d[r.h.length-1]<=nu?"rit klaar":`geen signaal meer sinds ${hm(w.t)}`+(c&&c<=nu?`, vervallen gemeld om ${hm(c)}`:"");
+  lg.unshift(`<li><span class="stip" style="background:${kl}"></span><span><b>${nm}</b> (gepland ${hm(p)}): ${t}</span></li>`);
+  if(w){const x=px(w.x),y=py(w.y),nr=r===R?"1":"2";s+=`<g opacity="${w.ok?1:.75}"><circle cx="${x}" cy="${y}" r="13" fill="${w.ok?kl:"#fff"}" stroke="${w.ok?"#fff":kl}" stroke-width="3" ${w.ok?"":'stroke-dasharray="4 3"'}/><text x="${x}" y="${+y+5}" text-anchor="middle" font-size="14" font-weight="700" fill="${w.ok?"#fff":kl}">${w.ok?nr:"?"}</text></g>`}});
+ $("svg").innerHTML=s+tk;$("klok").textContent=hm(nu);$("leg").innerHTML=lg.join("")}
+function stop(){cancelAnimationFrame(loopt);loopt=0;$("af").textContent="Afspelen"}
+$("af").onclick=()=>{if(loopt)return stop();tel("bus-afspelen");const t=$("tijd");if(nu>=+t.max-5||nu>+t.min)nu=nu>=+t.max-5?+t.min:nu;$("af").textContent="Stop";let v=performance.now();const f=n=>{nu=Math.min(+t.max,nu+(n-v)/1000*60);v=n;t.value=nu;teken();if(nu>=+t.max)return stop();loopt=requestAnimationFrame(f)};loopt=requestAnimationFrame(f)};
+$("tijd").oninput=e=>{stop();nu=+e.target.value;teken()};
+const lokaal=["localhost","127.0.0.1"].includes(location.hostname),BASIS=lokaal?"/mijn-bus/":"https://data.komtdebus.nl/mijn-bus/",OPM=lokaal?"/opmerking":"https://data.komtdebus.nl/opmerking";
+const geteld=new Set();function tel(n){if(geteld.has(n))return;geteld.add(n);try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:n,title:n,event:true})}catch(e){}}
+const fout=t=>{$("fout").hidden=!t;$("fout").textContent=t||""};
+const haal=async p=>{const r=await fetch(BASIS+p,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);return r.json()};
+let I={dagen:[],stand:0},LL=[],beurt=0;
+const wanneer=()=>R?plan(R,H)-Date.UTC(+D.dag.slice(0,4),D.dag.slice(4,6)-1,+D.dag.slice(6))/1000:null,vanaf=(w,dag)=>w==null?I.stand:w+Date.UTC(+dag.slice(0,4),dag.slice(4,6)-1,+dag.slice(6))/1000;
+async function laadLijst(dag){LL=await haal(dag+"/lijnen.json");op($("lijn"),[["","Kies je lijn"],...LL.map(l=>[l[0],l[1]+"  "+l[2]])],$("lijn").value)}
+async function laad(dag,sl){const recent=I.dagen.indexOf(dag)<2,[x,i]=await Promise.all([haal(dag+"/"+sl+".json"),recent?haal("index.json"):I]),d=klaar(x);I=i;
+ // een lijn zonder nieuws krijgt geen nieuw bestand: de stand komt dan uit index.json (dienstdag loopt tot 05:00 de dag erna)
+ const eind=Date.UTC(+dag.slice(0,4),dag.slice(4,6)-1,+dag.slice(6))/1000+28*3600;if(recent)d.stand=Math.max(d.stand,Math.min(I.stand,eind));d.dag=dag;d.od=dag.slice(0,4)+"-"+dag.slice(4,6)+"-"+dag.slice(6);d.sleutel=sl;d.live=recent&&I.stand<=eind&&Date.now()/1000-I.stand<900;return d}
+function toon(){document.querySelectorAll(".na").forEach(e=>e.hidden=false);$("alles").hidden=false}
+async function open_(dag,sl,wens={}){const b=++beurt;try{const d=await laad(dag,sl);if(b!=beurt)return;const oudH=H,w=wens.t??vanaf(wanneer(),dag);D=d;toon();fout();
+  let gi=null,hh=null;const mag=(g,h)=>g.rs.some(r=>r.h.includes(h)&&r.h.indexOf(h)<r.h.length-1);
+  const past=h=>wens.halte?h==wens.halte:wens.naam?D.haltes[h].vol==wens.naam:h==oudH;let bv=1e12;
+  D.groep.forEach((g,i)=>g.hs.forEach(h=>{if(past(h)&&mag(g,h))for(const r of g.rs)if(r.h.includes(h)&&r.h.indexOf(h)<r.h.length-1){const v=Math.abs(plan(r,h)-w)+(wens.ri&&r.r!=wens.ri?1e5:0);if(v<bv){bv=v;gi=i;hh=h}}}));
+  vulRi(gi??0);vulH(hh??G.hs[0]);vulRit(w)}catch(e){if(b==beurt)fout("De gegevens van deze lijn zijn nu niet te laden. Probeer het zo nog eens.")}}
+$("dag").onchange=async()=>{const dag=$("dag").value,sl=$("lijn").value;try{await laadLijst(dag)}catch(e){return fout("De gegevens van deze dag zijn nu niet te laden.")}if(!sl)return;if(!LL.some(l=>l[0]==sl)){fout("Deze lijn rijdt niet op deze dag. Kies een andere dag of lijn.");$("alles").hidden=true;return}open_(dag,sl)};
+$("lijn").onchange=()=>{const sl=$("lijn").value;if(sl){tel("bus-rit-gezocht");open_($("dag").value,sl)}};
+$("ri").onchange=()=>{const t=plan(R,H);vulRi();vulH(G.hs[0]);vulRit(t)};$("halte").onchange=()=>{const t=plan(R,H);H=$("halte").value;vulRit(t)};$("rit").onchange=()=>kies();
+$("vorige").onclick=()=>{$("rit").value--;kies()};$("volgende").onclick=()=>{$("rit").value++;kies()};
+$("meld").addEventListener("click",()=>tel("bus-melden"));
+$("deel").onclick=async()=>{tel("bus-delen");const u=location.href;try{if(navigator.share)await navigator.share({title:"Wat deed mijn bus?",url:u});else{await navigator.clipboard.writeText(u);$("deel").textContent="Link gekopieerd";setTimeout(()=>$("deel").textContent="Deel deze rit",2500)}}catch(e){}};
+// vandaag: elke minuut bijwerken, alleen als de pagina in beeld is
+setInterval(async()=>{if(document.hidden||!D||!D.live)return;const b=beurt,s=R;try{const d=await laad(D.dag,D.sleutel);if(b!=beurt||R!==s&&!R)return;const t=plan(R,H),gi=$("ri").value,h=H;D=d;vulRi(gi);vulH(h);vulRit(t,true)}catch(e){}},60000);
+let oordeel="";document.querySelectorAll("#commentaar [data-o]").forEach(k=>k.onclick=()=>{oordeel=oordeel==k.dataset.o?"":k.dataset.o;document.querySelectorAll("#commentaar [data-o]").forEach(q=>q.setAttribute("aria-pressed",q.dataset.o==oordeel))});
+$("stuur").onclick=async()=>{const t=$("tekst").value.trim();if(!t&&!oordeel){$("dank").textContent="Kies een duim of schrijf iets.";return}$("stuur").disabled=true;$("dank").textContent="";
+ try{const r=await fetch(OPM,{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({tekst:t,oordeel,rit:location.hash.slice(1,200),web:$("web").value})});if(!r.ok)throw 0;tel("bus-opmerking");$("dank").textContent="Dank je wel, ik lees het.";$("tekst").value=""}
+ catch(e){$("dank").textContent="Versturen lukte niet. Mailen kan ook: pers@komtdebus.nl"}$("stuur").disabled=false};
+const zoom=(f,x,y)=>{const k=$("kaart"),dx=(x??k.clientWidth/2)-k.clientWidth/2,dy=(y??k.clientHeight/2)-k.clientHeight/2,m=Math.min(160,Math.max(.5,V.m*f));V.cx+=dx*(V.m-m);V.cy-=dy*(V.m-m);V.m=m;teken()};
+$("plus").onclick=()=>zoom(.6);$("min").onclick=()=>zoom(1/.6);$("pas").onclick=pas;
+const vg=new Map(),ka=$("kaart");ka.onpointerdown=e=>{if(e.target.closest("button"))return;vg.set(e.pointerId,[e.offsetX,e.offsetY]);ka.setPointerCapture(e.pointerId)};
+ka.onpointermove=e=>{if(!vg.has(e.pointerId))return;const r=ka.getBoundingClientRect(),n=[e.clientX-r.left,e.clientY-r.top],o=vg.get(e.pointerId);
+ if(vg.size==1){V.cx-=(n[0]-o[0])*V.m;V.cy+=(n[1]-o[1])*V.m;vg.set(e.pointerId,n);teken()}else{const a=[...vg.entries()].find(q=>q[0]!=e.pointerId)[1],d0=Math.hypot(o[0]-a[0],o[1]-a[1]),d1=Math.hypot(n[0]-a[0],n[1]-a[1]);vg.set(e.pointerId,n);if(d1>5)zoom(d0/d1,(n[0]+a[0])/2,(n[1]+a[1])/2)}};
+ka.onpointerup=ka.onpointercancel=e=>vg.delete(e.pointerId);ka.addEventListener("wheel",e=>{e.preventDefault();const r=ka.getBoundingClientRect();zoom(e.deltaY>0?1.15:.87,e.clientX-r.left,e.clientY-r.top)},{passive:false});
+addEventListener("resize",()=>R&&teken());
+const NM=d=>new Date(d.slice(0,4)+"-"+d.slice(4,6)+"-"+d.slice(6)+"T12:00").toLocaleDateString("nl-NL",{weekday:"short",day:"numeric",month:"short"});
+(async()=>{try{I=await haal("index.json");const h=new URLSearchParams(location.hash.slice(1)),dag=h.get("dag"),kan=I.dagen.includes(dag);op($("dag"),I.dagen.map((d,i)=>[d,(i?"":Date.now()/1000-I.stand<43200?"vandaag, ":"")+NM(d)]),kan?dag:I.dagen[0]);await laadLijst($("dag").value);
+ if(dag&&!kan)return fout("Deze rit is ouder dan een week en staat niet meer op de kaart. Kies hieronder een andere dag.");
+ let sl=h.get("lijn"),k=LL.filter(l=>sl?l[0]==sl:l[1]==h.get("nr"));if(!k.length)return;const[u,m]=(h.get("tijd")||"").split(":").map(Number),mid=Date.UTC(+$("dag").value.slice(0,4),$("dag").value.slice(4,6)-1,+$("dag").value.slice(6))/1000;
+ const t=h.get("tijd")?mid+u*3600+m*60-verschil(mid+43200)*1:I.stand;
+ if(!sl&&k.length>1){for(const l of k){const d=await haal($("dag").value+"/"+l[0]+".json");if(Object.values(d.haltes).some(x=>(x[1]?x[0]+", "+x[1]:x[0])==h.get("naam"))){k=[l];break}}}
+ $("lijn").value=k[0][0];open_($("dag").value,k[0][0],{halte:h.get("halte"),naam:h.get("naam"),ri:h.get("ri"),t})}catch(e){fout("De gegevens zijn nu niet te laden. Probeer het zo nog eens.")}})();
+</script>
+<script data-goatcounter="https://komtdebus.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>

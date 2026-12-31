@@ -259,12 +259,13 @@ footer.binnen { margin-top: 8px; padding-top: 16px; padding-bottom: 32px; border
     <h1>Komt de bus?</h1>
     <p class="lead">In de reisinformatie staat de bus nog, maar hij komt niet. Ik meet elke busrit in Utrecht, Noord-Holland (met Amsterdam), Zuidoost-Brabant en Twente, en laat zien hoe vaak uitval te laat in de reisinformatie staat.</p>
     <a class="knop" id="meld-top-knop" href="#melden">Meld een bus die niet kwam</a>
+    <a class="knop tweede" data-teller="bus-kaart-boven" href="wat-deed-mijn-bus/">Wat deed mijn bus?</a>
     <a class="knop tweede deel-whatsapp" data-teller="whatsapp-boven" href="https://wa.me/?text=Wacht%20jij%20ook%20weleens%20op%20een%20bus%20die%20niet%20komt%3F%20Op%20deze%20site%20zie%20je%20hoe%20vaak%20dat%20gebeurt%20in%20jouw%20regio%2C%20en%20kun%20je%20het%20melden%3A%20https%3A%2F%2Fkomtdebus.nl" rel="noopener">Deel via WhatsApp</a>
   </div></div>
 </header>
 
 <nav class="snel" aria-label="Op deze pagina"><div class="binnen">
-  <a href="#lijnen" id="nav-lijnen">Vier lijnen</a><a href="#provincie" id="nav-provincie">Vandaag</a><a href="#melden">Melden</a><a href="rapport/2026-11/" id="nav-rapport" hidden>Rapport november</a><a href="zo-kan-het-ook/">Zo kan het ook</a><a href="#meer">Meer weten</a>
+  <a href="#lijnen" id="nav-lijnen">Vier lijnen</a><a href="#provincie" id="nav-provincie">Vandaag</a><a href="wat-deed-mijn-bus/">Wat deed mijn bus?</a><a href="#melden">Melden</a><a href="rapport/2026-11/" id="nav-rapport" hidden>Rapport november</a><a href="zo-kan-het-ook/">Zo kan het ook</a><a href="#meer">Meer weten</a>
 </div></nav>
 
 <main class="binnen">
@@ -957,6 +958,16 @@ function meldGemeld(m) {
   return "Ingestuurd " + (v[1] === m.datum ? "om " + v[2] : meldMoment(v[1], v[2])) + ": ";
 }
 
+// Link naar de betapagina met deze rit; alleen Utrecht, en zolang de rit daar nog op staat (een week).
+function ritOpKaart(m) {
+  const oud = (Date.now() - Date.parse(m.datum + "T00:00")) / 864e5;
+  if (m.regio !== "Utrecht" || !m.halte || !m.tijd || !(oud >= 0 && oud < 7)) return null;
+  const q = new URLSearchParams({ dag: m.datum.replace(/-/g, ""), nr: m.lijn, naam: m.halte, ri: m.richting || "", tijd: m.tijd });
+  const a = el("a", { text: "Bekijk deze rit op de kaart", attrs: { href: "wat-deed-mijn-bus/#" + q, style: "display:block;margin-top:4px" } });
+  a.addEventListener("click", function () { telKlik("bus-kaart-melding"); });
+  return a;
+}
+
 function meldingRij(m) {
   const wat = [m.wat, m.minuten ? m.minuten + (/^\d+$/.test(m.minuten) ? " min" : "") : null].filter(Boolean).join(", ");
   const app = m.scherm ? m.scherm + (m.bron ? " (" + m.bron + ")" : "") : null;
@@ -969,7 +980,7 @@ function meldingRij(m) {
       app ? el("span", { cls: "app", text: "App of scherm: " + app }) : null,
       m.toelichting ? el("span", { cls: "toel", text: "“" + m.toelichting + "”" }) : null,
     ]),
-    el("td", { cls: "data", text: meldingData(m.data) }),
+    el("td", { cls: "data" }, [el("span", { text: meldingData(m.data) }), ritOpKaart(m)]),
   ]);
 }
 
