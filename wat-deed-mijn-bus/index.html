@@ -84,6 +84,8 @@ const plan=(r,h)=>r.T[r.h.indexOf(h)];
 const lijst=()=>G.rs.filter(r=>r.h.includes(H)&&r.h.indexOf(H)<r.h.length-1).sort((a,b)=>plan(a,H)-plan(b,H));
 function kort(r){const i=r.h.indexOf(H),d=r.d[i],c=staat(r),s=uitH(r,H);if(d>0&&!c)return"vertrokken "+hm(d);if(c)return"vervallen gemeld "+hm(c);if(s)return"halte vervallen gemeld "+hm(s);if(plan(r,H)>D.stand)return"nog niet geweest";return d<0?"signaal twijfelachtig":"geen vertreksignaal"}
 function vulRi(w){op($("ri"),D.groep.map((g,i)=>[i,g.naam]),w??$("ri").value);G=D.groep[$("ri").value]}
+// eerste halte waar (bijna) de meeste ritten langskomen, niet een halte die maar een paar ritten aandoen
+function begin(){const n=h=>G.rs.filter(r=>r.h.includes(h)&&r.h.indexOf(h)<r.h.length-1).length,x=G.hs.map(n),m=Math.max(...x);return G.hs[x.findIndex(v=>v>=.9*m)]}
 function vulH(w){const hs=G.hs.filter(h=>G.rs.some(r=>r.h.includes(h)&&r.h.indexOf(h)<r.h.length-1));op($("halte"),hs.map(h=>[h,D.haltes[h].naam]),w??$("halte").value);H=$("halte").value}
 function vulRit(t,blijf){const L=lijst();op($("rit"),L.map((r,i)=>[i,hm(plan(r,H))+"  ("+kort(r)+")"]));let b=0;L.forEach((r,i)=>{if(Math.abs(plan(r,H)-t)<Math.abs(plan(L[b],H)-t))b=i});$("rit").value=b;kies(blijf)}
 const min=(a,b)=>Math.abs(Math.floor(a/60)-Math.floor(b/60)),mt=n=>n==1?"1 minuut":n+" minuten";
@@ -160,10 +162,10 @@ async function open_(dag,sl,wens={}){const b=++beurt;try{const d=await laad(dag,
   let gi=null,hh=null;const mag=(g,h)=>g.rs.some(r=>r.h.includes(h)&&r.h.indexOf(h)<r.h.length-1);
   const past=h=>wens.halte?h==wens.halte:wens.naam?D.haltes[h].vol==wens.naam:h==oudH;let bv=1e12;
   D.groep.forEach((g,i)=>g.hs.forEach(h=>{if(past(h)&&mag(g,h))for(const r of g.rs)if(r.h.includes(h)&&r.h.indexOf(h)<r.h.length-1){const v=Math.abs(plan(r,h)-w)+(wens.ri&&r.r!=wens.ri?1e5:0);if(v<bv){bv=v;gi=i;hh=h}}}));
-  vulRi(gi??0);vulH(hh??G.hs[0]);vulRit(w)}catch(e){if(b==beurt)fout("De gegevens van deze lijn zijn nu niet te laden. Probeer het zo nog eens.")}}
+  vulRi(gi??0);vulH(hh??begin());vulRit(w)}catch(e){if(b==beurt)fout("De gegevens van deze lijn zijn nu niet te laden. Probeer het zo nog eens.")}}
 $("dag").onchange=async()=>{const dag=$("dag").value,sl=$("lijn").value;try{await laadLijst(dag)}catch(e){return fout("De gegevens van deze dag zijn nu niet te laden.")}if(!sl)return;if(!LL.some(l=>l[0]==sl)){fout("Deze lijn rijdt niet op deze dag. Kies een andere dag of lijn.");$("alles").hidden=true;return}open_(dag,sl)};
 $("lijn").onchange=()=>{const sl=$("lijn").value;if(sl){tel("bus-rit-gezocht");open_($("dag").value,sl)}};
-$("ri").onchange=()=>{const t=plan(R,H);vulRi();vulH(G.hs[0]);vulRit(t)};$("halte").onchange=()=>{const t=plan(R,H);H=$("halte").value;vulRit(t)};$("rit").onchange=()=>kies();
+$("ri").onchange=()=>{const t=plan(R,H);vulRi();vulH(begin());vulRit(t)};$("halte").onchange=()=>{const t=plan(R,H);H=$("halte").value;vulRit(t)};$("rit").onchange=()=>kies();
 $("vorige").onclick=()=>{$("rit").value--;kies()};$("volgende").onclick=()=>{$("rit").value++;kies()};
 $("meld").addEventListener("click",()=>tel("bus-melden"));
 $("deel").onclick=async()=>{tel("bus-delen");const u=location.href;try{if(navigator.share)await navigator.share({title:"Wat deed mijn bus?",url:u});else{await navigator.clipboard.writeText(u);$("deel").textContent="Link gekopieerd";setTimeout(()=>$("deel").textContent="Deel deze rit",2500)}}catch(e){}};
